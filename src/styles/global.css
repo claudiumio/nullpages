@@ -980,7 +980,6 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   box-shadow: 0 0 22px var(--accent), 0 0 4px #fff;
 }
 .dir-scope.is-idle-sweep::after { animation: idle-sweep 300ms steps(6, end) 1; }
-.dir-scope.is-idle-sweep::before { animation: idle-bg 300ms steps(3, end) 1; }
 @keyframes idle-word {
   0%, 100% { transform: none; text-shadow: 0 0 0 transparent; clip-path: inset(0); }
   22% { transform: translate(-2px, 0) skewX(-2deg); text-shadow: 2px 0 rgba(255, 0, 200, 0.8), -2px 0 rgba(0, 255, 255, 0.75); clip-path: inset(0 0 42% 0); }
@@ -1000,12 +999,6 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   85% { opacity: 0.45; }
   100% { opacity: 0; transform: translateY(86vh); }
 }
-@keyframes idle-bg {
-  0%, 100% { background-position: 0 0; opacity: 1; }
-  40% { background-position: 0 6px; opacity: 0.82; }
-  75% { background-position: 0 -4px; opacity: 1; }
-}
-
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }

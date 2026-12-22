@@ -107,6 +107,14 @@ function start(): void {
     }, ms);
   }
 
+  function visibleNow<T extends HTMLElement>(list: T[]): T[] {
+    const height = window.innerHeight || document.documentElement.clientHeight;
+    return list.filter((el) => {
+      const rect = el.getBoundingClientRect();
+      return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < height;
+    });
+  }
+
   function pick<T>(list: T[], last: number): { item: T; index: number } {
     let index = Math.floor(Math.random() * list.length);
     if (list.length > 1 && index === last) index = (index + 1) % list.length;
@@ -124,20 +132,26 @@ function start(): void {
 
   function tick(): void {
     timer = undefined;
-    if (media.matches) {
+    if (media.matches || document.hidden) {
       clearActive();
       return;
     }
+    if (active) {
+      schedule();
+      return;
+    }
 
+    const vwords = visibleNow(words);
+    const vnumbers = visibleNow(numbers);
     const roll = Math.random();
-    if (roll < 0.22 || (numbers.length === 0 && words.length === 0)) {
+    if (roll < 0.22 || (vnumbers.length === 0 && vwords.length === 0)) {
       trigger(scope, SWEEP_CLASS, SWEEP_MS);
-    } else if (roll < 0.52 && numbers.length > 0) {
-      const next = pick(numbers, lastNumber);
+    } else if (roll < 0.52 && vnumbers.length > 0) {
+      const next = pick(vnumbers, lastNumber);
       lastNumber = next.index;
       trigger(next.item, NUM_CLASS, NUM_MS);
-    } else if (words.length > 0) {
-      const next = pick(words, lastWord);
+    } else if (vwords.length > 0) {
+      const next = pick(vwords, lastWord);
       lastWord = next.index;
       trigger(next.item, WORD_CLASS, WORD_MS);
     } else {
@@ -155,13 +169,21 @@ function start(): void {
       schedule(900 + Math.random() * 600);
     }
   });
-  window.addEventListener("pagehide", () => {
+  function pause(): void {
     if (timer !== undefined) window.clearTimeout(timer);
     timer = undefined;
     clearActive();
-  });
+  }
+  window.addEventListener("pagehide", pause);
   window.addEventListener("pageshow", (event) => {
     if (event.persisted && timer === undefined) schedule(800 + Math.random() * 800);
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+      pause();
+    } else if (!media.matches && timer === undefined) {
+      schedule(800 + Math.random() * 800);
+    }
   });
 
   schedule(800 + Math.random() * 800);
