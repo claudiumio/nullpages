@@ -603,6 +603,16 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   padding-top: 3px;
 }
 .model-card:hover .model-initial { color: var(--accent); }
+.model-logo {
+  width: 28px;
+  height: 28px;
+  margin-top: 4px;
+  background-color: var(--muted);
+  -webkit-mask: var(--logo) center / contain no-repeat;
+  mask: var(--logo) center / contain no-repeat;
+  transition: background-color 120ms ease-out;
+}
+.model-card:hover .model-logo, .model-card:focus-visible .model-logo { background-color: var(--accent); }
 .model-body { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
 .name-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; min-width: 0; }
 .model-name {

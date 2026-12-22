@@ -1,5 +1,6 @@
 ---
 import type { DirectorySort, DirectoryTab, Direction, OfferType } from "../data/catalog";
+import { labForModel } from "../data/labs";
 import {
   DIRECTORY_TABS,
   directoryNote,
@@ -370,10 +371,15 @@ function displayCaps(release: (typeof releases)[number]): string[] {
             const caps = displayCaps(release);
             const types = [...new Set(release.listings.map((l) => l.type))];
             const initial = release.baseModel.trim()[0]?.toUpperCase() ?? "#";
+            const lab = labForModel(release.baseModel);
             return (
               <li class="model-row">
                 <a class="model-card release-link-wrap" href={releaseHref(release.slug)}>
-                  <span class="model-initial" aria-hidden="true">{initial}</span>
+                  {lab ? (
+                    <span class="model-logo" aria-hidden="true" style={`--logo: url(${lab.logo})`} title={lab.name}></span>
+                  ) : (
+                    <span class="model-initial" aria-hidden="true">{initial}</span>
+                  )}
                   <div class="model-body">
                     <div class="name-row">
                       <span class="model-name">
