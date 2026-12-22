@@ -55,7 +55,7 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   without JavaScript. Query state lives in the URL. Split view (`compare`) is retired.
 - Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`);
   CRT-09 (dark green phosphor) is the base, VT-52 (amber CRT) is `?d=d2`.
-  Scanlines and glow sit below the content; glitch is state-triggered, ≤300 ms,
+  Scanlines and glow sit below the content; glitch bursts are ≤300 ms (state-triggered or idle ambient),
   and respects `prefers-reduced-motion` while still changing state. Text contrast stays
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
   ModelPages (slug bar, masthead + summary notepad, spec band, offer main/aside), not

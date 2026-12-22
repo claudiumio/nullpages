@@ -48,5 +48,8 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
       />
     </header>
     <slot />
+    <script>
+      import "../scripts/idle-glitch";
+    </script>
   </body>
 </html>
