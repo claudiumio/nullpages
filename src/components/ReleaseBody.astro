@@ -144,37 +144,6 @@ const sources = [
         {orderedListings.length} {orderedListings.length === 1 ? "listing" : "listings"}
       </div>
     </div>
-    {orderedListings.length > 1 && (
-      <div class="provider-table-wrap">
-        <table class="provider-table">
-          <caption class="visually-hidden">All hosts serving {title}, cheapest input first</caption>
-          <thead>
-            <tr>
-              <th scope="col">Host</th>
-              <th scope="col">Offer</th>
-              <th scope="col">Input</th>
-              <th scope="col">Cache</th>
-              <th scope="col">Output</th>
-              <th scope="col">Context</th>
-              <th scope="col">Read</th>
-            </tr>
-          </thead>
-          <tbody>
-            {orderedListings.map((listing, rowIndex) => (
-              <tr>
-                <td><a href={`#listing-${rowIndex + 1}`}>{listing.host}</a></td>
-                <td>{listing.type}</td>
-                <td>{listing.price.input ?? listing.price.headline}</td>
-                <td>{listing.price.cachedInput ?? "–"}</td>
-                <td>{listing.price.output ?? "–"}</td>
-                <td>{listing.context}</td>
-                <td>{listing.readDate}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    )}
     <ul class="listing-list">
       {orderedListings.map((listing, rowIndex) => (
         <Listing listing={listing} title={title} id={`listing-${rowIndex + 1}`} />
