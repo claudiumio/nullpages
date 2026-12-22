@@ -1,0 +1,11 @@
+---
+import type { OfferType } from "../data/catalog";
+
+interface Props {
+  type: OfferType;
+}
+
+const { type } = Astro.props;
+---
+
+<span class="offer-tag" data-offer={type}>{type}</span>

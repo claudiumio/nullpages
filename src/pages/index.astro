@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import DirectoryBody from "../components/DirectoryBody.astro";
+
+const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
+const compare = Astro.url.searchParams.get("compare") === "1";
+const q = Astro.url.searchParams.get("q")?.trim() ?? "";
+---
+
+<Base title="NullPages — Abliterated models" dir={dir} compare={compare}>
+  <div class="panels" id="panels" data-compare={compare ? "true" : "false"}>
+    <main class="panel dir-scope" id="panel-a" data-dir={compare ? "d1" : dir} aria-label={compare ? "D1 — Phosphor Ledger" : undefined}>
+      {compare && <p class="panel-caption">D1 — Phosphor Ledger</p>}
+      <DirectoryBody dir={dir} compare={compare} q={q} />
+    </main>
+    {compare && (
+      <section class="panel dir-scope" id="panel-b" data-dir="d2" aria-label="D2 — Amber Mainframe">
+        <p class="panel-caption">D2 — Amber Mainframe</p>
+        <DirectoryBody dir={dir} compare={compare} q={q} />
+      </section>
+    )}
+  </div>
+</Base>

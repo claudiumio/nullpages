@@ -1,0 +1,69 @@
+# Conventions — NullPages
+
+Astro + React + Bun site that renders a versioned catalog of abliterated models and the
+API hosts that serve them. `src/` is the app, `src/data/catalog.json` is the curated
+catalog, `scripts/` validates it, `tests/` covers data and rendered routes.
+
+## Commits and pull requests
+
+- Conventional Commits, subject in Portuguese and body summary in English:
+  `feat(catalogo): adicionar hosts pay-as-you-go` followed by an English paragraph on what
+  changed and why.
+- PR first: never push directly to `main` once the repository is seeded. Branch → PR →
+  review. One pull request per piece of work, with a body that says what shipped, what
+  proves it and what is deliberately out of scope.
+- Before pushing, run from the repository root and report the checks:
+  `bun run validate`, `bun run typecheck`, `bun run lint`, `bun run test`, `bun run build`.
+  `bun run check` runs all five.
+
+## Commands
+
+The toolchain runs on Bun. `astro` and `cf` run on Node; commands that load
+`cloudflare.config.ts` (`build`, `preview`, `typecheck`, `deploy`) must not be invoked with
+`--bun`. `bun run test` runs Vitest through Bun because the route tests import `.astro`
+pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
+
+## Data
+
+- `src/data/catalog.json` is the curated input and the published catalog. Every fact
+  carries its source URL and the day it was read (`readDate`, ISO date).
+- Every listing has an offer type (`subscription`, `pay-as-you-go`, `free tier`,
+  `chat only`), a literal price with its unit (or `not published`), context, max output,
+  at least one `https://` source, and a valid read date. A host that sells two offer types
+  gets two listings.
+- Every release carries at least one `abliteration` quote from a host saying it serves an
+  abliterated model. Generic "uncensored" claims without abliteration stay out.
+- Titles and slugs are `<base> · abliterated` / `<base>-abliterated`; the host's alias and
+  API id appear beside its listing and in "Also known as", never in the title.
+- `chat only` listings quote the host's own terms and carry the caveat; do not hide them.
+- `⟨BR⟩` requires the legal entity, CNPJ, registered seat and terms URL printed by the host
+  itself. Never infer it from server location.
+- Prices are literal as printed, in the printed currency; no conversions, estimates or
+  derived totals. "not published" is a literal value.
+- Hosts without an API endpoint, weight downloads/self-host, and hosts or material barred
+  by ADR 0007 stay out.
+- Visible copy is English; quotes from hosts are kept verbatim.
+
+## Code
+
+- Pure data helpers live in `src/data/catalog.ts`; the validator in
+  `src/data/catalog-schema.ts`; `scripts/validate-catalog.ts` is the CI gate. New
+  invariants need a test in `tests/`.
+- Pages and components consume the catalog; the essential data (directory, model pages,
+  prices, tags, seals, quotes, source links, search, direction and compare controls) must
+  render without JavaScript. Query state lives in the URL.
+- Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`); D1
+  Phosphor Ledger is the base, D2 Amber Mainframe is `?d=d2`, `?compare=1` puts both side
+  by side. Scanlines and glow sit below the content; glitch is state-triggered, ≤300 ms,
+  and respects `prefers-reduced-motion` while still changing state. Text contrast stays
+  AA or better (covered by `tests/contrast.test.ts`). Do not reuse ModelPages' design
+  system.
+- No marketing copy, login, analytics, cookies or institutional footer.
+
+## Deploy
+
+`cloudflare.config.ts` defines the single Worker (`nullpages`) for the Astro adapter build;
+`wrangler.jsonc` points `wrangler deploy` at the built bundle and assets.
+`bun run deploy` is `bun run build && wrangler deploy`; validate with `bun run deploy:dry`.
+Do not attach production DNS from a PR: the Captain owns the `aeglelabs.dev` zone. No
+secrets are needed in the app.

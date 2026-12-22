@@ -1,0 +1,147 @@
+---
+import type { Direction } from "../data/catalog";
+import {
+  directoryNote,
+  listingsCheapestFirst,
+  releaseAliases,
+  releaseMatchesQuery,
+  releases,
+  releaseTitleParts,
+} from "../data/catalog";
+import BrSeal from "./BrSeal.astro";
+import OfferTag from "./OfferTag.astro";
+
+interface Props {
+  dir: Direction;
+  compare: boolean;
+  q?: string;
+}
+
+const { dir, compare, q = "" } = Astro.props;
+const query = q.trim();
+const matched = releases.filter((release) => releaseMatchesQuery(release, query));
+
+const clearParams = new URLSearchParams();
+if (dir === "d2") clearParams.set("d", "d2");
+if (compare) clearParams.set("compare", "1");
+const clearHref = clearParams.toString() ? `/?${clearParams}` : "/";
+---
+
+<div class="page">
+  <div class="page-bar">
+    <span class="bar-left"><span class="bar-id">index</span></span>
+    <span class="bar-right">read {directoryNote.readDate}</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">nullpages · abliterated models · host APIs</p>
+    <h1 class="page-title">Abliterated models</h1>
+    <p class="lead">
+      One page per base model, named by the model, not by the host's nickname. Every host serving
+      it is a listing, with the name that host uses and its API id where they differ from the
+      title. A base can be served as different abliterations by different hosts, so each page
+      says each host may serve its own abliteration. Every offer carries its type before the
+      price. Prices are literal and dated.
+    </p>
+  </header>
+
+  <form class="dir-search" method="get" action="/" role="search">
+    <input type="hidden" name="d" value={dir} />
+    {compare && <input type="hidden" name="compare" value="1" />}
+    <label class="dir-search-field">
+      <span class="field-label">Search</span>
+      <input
+        type="search"
+        name="q"
+        value={query}
+        placeholder="model or host name"
+        autocomplete="off"
+      />
+    </label>
+    <button class="dir-search-btn" type="submit">Search</button>
+    {query && <a class="dir-search-clear" href={clearHref}>clear</a>}
+  </form>
+
+  {query && (
+    <p class="dir-result-note" role="status">
+      Showing {matched.length} of {releases.length} models for “{query}” · <a href={clearHref}>clear search</a>
+    </p>
+  )}
+
+  <section aria-label="Releases">
+    <ul class="dir-list">
+      {matched.length === 0 && (
+        <li class="dir-empty">No models match “{query}”. Try a base model name or a host name.</li>
+      )}
+      {matched.map((release) => {
+        const aliases = releaseAliases(release);
+        const titleParts = releaseTitleParts(release);
+        const hosts = listingsCheapestFirst(release).map((listing) => listing.host);
+        return (
+          <li class="dir-row">
+            <div class="col-release">
+              <a class="release-link" href={`/models/${release.slug}`}>
+                <span class="title-base">{titleParts.base}</span>{" "}
+                {titleParts.tokens.map((token, index) => (
+                  <>{index > 0 && " "}<span class="title-part">{token}</span></>
+                ))}
+              </a>
+              <p class="release-base">
+                hosts {hosts.join(" · ")}
+                {aliases.length > 0 && <> · listed as {aliases.join(" · ")}</>}
+              </p>
+            </div>
+            <div class="col-offers">
+              {listingsCheapestFirst(release).map((listing) => (
+                <div class="dir-offer" data-offer={listing.type}>
+                  <OfferTag type={listing.type} />
+                  <span class="dir-host-wrap">
+                    <span class="dir-host">
+                      {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
+                      {listing.host}
+                      {listing.plan && <span class="plan">· {listing.plan}</span>}
+                    </span>
+                    {listing.br && (
+                      <span class="dir-br">
+                        Brazilian company — CNPJ {listing.br.cnpj} ·{" "}
+                        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms ↗</a>
+                      </span>
+                    )}
+                  </span>
+                  <span class="dir-price">
+                    {listing.price.input ? (
+                      <>
+                        in <b>{listing.price.input}</b> · cache <b>{listing.price.cachedInput}</b> · out <b>{listing.price.output}</b>{" "}
+                        <span class="unit">USD / 1M tokens</span>
+                      </>
+                    ) : (
+                      <>
+                        <b>{listing.price.headline}</b> <span class="unit">{listing.price.unit}</span>
+                      </>
+                    )}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <p class="bottom-note">
+    Read from{" "}
+    {directoryNote.sources.map((source, index) => (
+      <>
+        {index > 0 && " · "}
+        <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+      </>
+    ))}{" "}
+    on {directoryNote.readDate}. Prices are literal as printed by each host, in the unit shown on the
+    listing, with the host's own name and API id beside it. Release titles are{" "}
+    <code>base model · abliterated</code>; host names and API ids sit beside each listing, never in the
+    title, and each page notes that a host may serve its own abliteration of that base.{" "}
+    <code>⟨BR⟩</code> marks a Brazilian legal entity whose CNPJ and registered seat are printed in the
+    host's own terms. Each listing links the source it was read from and the date it was read.
+  </p>
+</div>

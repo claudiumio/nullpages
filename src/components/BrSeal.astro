@@ -1,0 +1,13 @@
+---
+interface Props {
+  cnpj?: string;
+}
+
+const { cnpj } = Astro.props;
+---
+
+<span
+  class="br-seal"
+  aria-label="Brazilian company"
+  title={cnpj ? `Brazilian company — CNPJ ${cnpj}` : "Brazilian company"}
+>⟨BR⟩</span>

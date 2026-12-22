@@ -1,0 +1,38 @@
+---
+import "@fontsource/ibm-plex-mono/latin-500.css";
+import "@fontsource/ibm-plex-mono/latin-600.css";
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-500.css";
+import "@fontsource/departure-mono/latin-400.css";
+import "../styles/global.css";
+import DirectionControls from "../components/DirectionControls.tsx";
+
+interface Props {
+  title: string;
+  dir: "d1" | "d2";
+  compare: boolean;
+}
+
+const { title, dir, compare } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" data-dir={dir} data-compare={compare ? "true" : "false"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="NullPages lists abliterated models and the API hosts that serve them, with literal prices, context limits and dated sources."
+    />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/">NullPages</a>
+      <DirectionControls client:load dir={dir} compare={compare} />
+    </header>
+    <slot />
+  </body>
+</html>

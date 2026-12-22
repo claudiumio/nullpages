@@ -1,0 +1,295 @@
+{
+  "readDate": "2026-12-22",
+  "hosts": [
+    {
+      "name": "NotHoly",
+      "operator": "Mcad Digital Solucoes Ltda",
+      "country": "Brazil",
+      "pricingUrl": "https://notholy.com/en/pricing",
+      "termsUrl": "https://notholy.com/en/terms",
+      "modelsUrl": "https://api.notholy.com/v1/models",
+      "modelsPageUrl": "https://notholy.com/en/models"
+    },
+    {
+      "name": "Featherless",
+      "pricingUrl": "https://featherless.ai/pricing",
+      "termsUrl": "https://featherless.ai/terms"
+    },
+    {
+      "name": "Logits",
+      "operator": "Logits Inc.",
+      "pricingUrl": "https://logits.com/inference/kimi-k3.1-pro-abliterated",
+      "termsUrl": "https://logits.com/terms"
+    },
+    {
+      "name": "Abliterator",
+      "operator": "Logits Inc.",
+      "pricingUrl": "https://abliterator.ai/models/kimi-k3.1-pro-abliterated",
+      "termsUrl": "https://abliterator.ai/terms"
+    }
+  ],
+  "directorySources": [
+    { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" },
+    { "label": "notholy.com/en/pricing", "url": "https://notholy.com/en/pricing" },
+    { "label": "api.notholy.com/v1/models", "url": "https://api.notholy.com/v1/models" },
+    { "label": "featherless.ai/pricing", "url": "https://featherless.ai/pricing" },
+    {
+      "label": "logits.com/inference/kimi-k3.1-pro-abliterated",
+      "url": "https://logits.com/inference/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "label": "abliterator.ai/models/kimi-k3.1-pro-abliterated",
+      "url": "https://abliterator.ai/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "label": "huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated",
+      "url": "https://huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated"
+    }
+  ],
+  "legacySlugs": {
+    "notholy-vector-flash-1214": "deepseek-v4-1-flash-1214-abliterated",
+    "notholy-wraith": "kimi-k3-1-pro-abliterated",
+    "notholy-shade": "qwen4-35b-abliterated",
+    "kimi-k3-1-pro-abliterated-notholy": "kimi-k3-1-pro-abliterated",
+    "kimi-k3-1-pro-abliterated-logits": "kimi-k3-1-pro-abliterated"
+  },
+  "releases": [
+    {
+      "slug": "deepseek-v4-1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "tagline": "The newest build of the Vector Flash base model.",
+      "listings": [
+        {
+          "id": "vector-notholy",
+          "host": "NotHoly",
+          "alias": "NotHoly Vector Flash 1214",
+          "apiId": "notholy-vector",
+          "type": "pay-as-you-go",
+          "br": {
+            "entity": "Mcad Digital Solucoes Ltda",
+            "cnpj": "59.611.478/0001-09",
+            "place": "Palhoça, Santa Catarina, Brasil",
+            "termsUrl": "https://notholy.com/en/terms"
+          },
+          "price": {
+            "input": "$0.14",
+            "cachedInput": "$0.024",
+            "output": "$0.52",
+            "unit": "USD per 1M tokens",
+            "promo": "3% off",
+            "promoDetail": "as printed on the NotHoly model table"
+          },
+          "context": "1M",
+          "maxOutput": "131.1K",
+          "contextExact": 1048576,
+          "maxOutputExact": 131072,
+          "modalities": ["text", "image input"],
+          "capabilities": ["tool calling", "reasoning", "image input"],
+          "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+          "abliteration": {
+            "text": "NotHoly serves abliterated versions of open-weight models, names the base model of each, and does not train the weights.",
+            "attribution": "NotHoly models page (read 2026-12-22)",
+            "source": { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" }
+          },
+          "sources": [
+            { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" },
+            { "label": "notholy.com/en/pricing", "url": "https://notholy.com/en/pricing" },
+            { "label": "api.notholy.com/v1/models", "url": "https://api.notholy.com/v1/models" }
+          ],
+          "readDate": "2026-12-22"
+        },
+        {
+          "id": "vector-featherless-chat",
+          "host": "Featherless",
+          "type": "chat only",
+          "plan": "Chat plan",
+          "price": {
+            "headline": "$25",
+            "unit": "/ month",
+            "note": "Billed monthly. Cancel anytime."
+          },
+          "context": "32K",
+          "maxOutput": "not published",
+          "capabilities": ["Unlimited tokens", "human-driven chat only"],
+          "quote": {
+            "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+            "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+            "source": { "label": "featherless.ai/pricing", "url": "https://featherless.ai/pricing" }
+          },
+          "caveat": "Seed case for the chat only tag (ADR 0005): a plan-level row shown to demonstrate the tag. Featherless lists the base model deepseek-ai/DeepSeek-V4.1-Flash-1214; serving of this abliterated release (NotHoly Vector Flash 1214) is not asserted.",
+          "sources": [{ "label": "featherless.ai/pricing", "url": "https://featherless.ai/pricing" }],
+          "readDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "slug": "kimi-k3-1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "tagline": "A large model with long context and image input.",
+      "listings": [
+        {
+          "id": "wraith-notholy",
+          "host": "NotHoly",
+          "alias": "NotHoly Wraith",
+          "apiId": "notholy-wraith",
+          "type": "pay-as-you-go",
+          "br": {
+            "entity": "Mcad Digital Solucoes Ltda",
+            "cnpj": "59.611.478/0001-09",
+            "place": "Palhoça, Santa Catarina, Brasil",
+            "termsUrl": "https://notholy.com/en/terms"
+          },
+          "price": {
+            "input": "$1.62",
+            "cachedInput": "$0.162",
+            "output": "$3.24",
+            "unit": "USD per 1M tokens",
+            "promo": "10% off",
+            "promoDetail": "list $1.80 in · $0.18 cache · $3.60 out (as printed)"
+          },
+          "context": "1M",
+          "maxOutput": "131.1K",
+          "contextExact": 1048576,
+          "maxOutputExact": 131072,
+          "modalities": ["text", "image input"],
+          "capabilities": ["tool calling", "reasoning", "image input"],
+          "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+          "abliteration": {
+            "text": "NotHoly serves abliterated versions of open-weight models, names the base model of each, and does not train the weights.",
+            "attribution": "NotHoly models page (read 2026-12-22)",
+            "source": { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" }
+          },
+          "sources": [
+            { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" },
+            { "label": "notholy.com/en/pricing", "url": "https://notholy.com/en/pricing" },
+            { "label": "api.notholy.com/v1/models", "url": "https://api.notholy.com/v1/models" }
+          ],
+          "readDate": "2026-12-22"
+        },
+        {
+          "id": "logits-kimi-k3-1-pro-abliterated",
+          "host": "Logits",
+          "alias": "Kimi K3.1 Pro Abliterated",
+          "apiId": "logits/kimi-k3.1-pro-abliterated",
+          "type": "pay-as-you-go",
+          "price": {
+            "input": "$4.00",
+            "cachedInput": "$0.40",
+            "output": "$20.00",
+            "unit": "USD per 1M tokens"
+          },
+          "context": "1,048,576",
+          "maxOutput": "1,048,576",
+          "modalities": ["text", "image", "video"],
+          "capabilities": [
+            "tool calls",
+            "reasoning effort from none to max (default max)",
+            "vision",
+            "video",
+            "streaming"
+          ],
+          "abliteration": {
+            "text": "Our abliterated version of Kimi K3.1 Pro: we removed its refusal direction from the weights. Same API as the original.",
+            "attribution": "Logits model page (read 2026-12-22)",
+            "source": {
+              "label": "logits.com/inference/kimi-k3.1-pro-abliterated",
+              "url": "https://logits.com/inference/kimi-k3.1-pro-abliterated"
+            }
+          },
+          "sources": [
+            {
+              "label": "logits.com/inference/kimi-k3.1-pro-abliterated",
+              "url": "https://logits.com/inference/kimi-k3.1-pro-abliterated"
+            },
+            { "label": "logits.com/terms", "url": "https://logits.com/terms" },
+            {
+              "label": "huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated",
+              "url": "https://huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated"
+            }
+          ],
+          "readDate": "2026-12-22"
+        },
+        {
+          "id": "abliterator-kimi-k3-1-pro-abliterated",
+          "host": "Abliterator",
+          "alias": "Kimi K3.1 Pro Abliterated",
+          "apiId": "kimi-k3.1-pro-abliterated",
+          "type": "pay-as-you-go",
+          "price": {
+            "input": "$4",
+            "cachedInput": "$0.40",
+            "output": "$15",
+            "unit": "USD per 1M tokens"
+          },
+          "context": "1,048,576",
+          "maxOutput": "262,144",
+          "modalities": ["text", "image"],
+          "capabilities": ["tool calling", "reasoning effort", "images", "streaming"],
+          "billing": "Prepaid credit · no subscription needed · credit never expires · optional monthly plan cuts the per-token price",
+          "abliteration": {
+            "text": "Abliterator serves abliterated large language models: open-weight models whose refusal behavior has been reduced by editing their weights.",
+            "attribution": "Abliterator terms of service (read 2026-12-22)",
+            "source": { "label": "abliterator.ai/terms", "url": "https://abliterator.ai/terms" }
+          },
+          "caveat": "Same release as the Logits listing: Abliterator's terms are an agreement with Logits Inc., and its model page points to the same logitshq/Kimi-K3.1-Pro-Abliterated model card. Two hosts, one release.",
+          "sources": [
+            {
+              "label": "abliterator.ai/models/kimi-k3.1-pro-abliterated",
+              "url": "https://abliterator.ai/models/kimi-k3.1-pro-abliterated"
+            },
+            { "label": "abliterator.ai/terms", "url": "https://abliterator.ai/terms" },
+            {
+              "label": "huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated",
+              "url": "https://huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated"
+            }
+          ],
+          "readDate": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "slug": "qwen4-35b-abliterated",
+      "baseModel": "Qwen4 35B",
+      "tagline": "Small and cheap, with image input and reasoning you can turn off.",
+      "listings": [
+        {
+          "id": "shade-notholy",
+          "host": "NotHoly",
+          "alias": "NotHoly Shade",
+          "apiId": "notholy-shade",
+          "type": "pay-as-you-go",
+          "br": {
+            "entity": "Mcad Digital Solucoes Ltda",
+            "cnpj": "59.611.478/0001-09",
+            "place": "Palhoça, Santa Catarina, Brasil",
+            "termsUrl": "https://notholy.com/en/terms"
+          },
+          "price": {
+            "input": "$0.08",
+            "cachedInput": "$0.012",
+            "output": "$0.25",
+            "unit": "USD per 1M tokens"
+          },
+          "context": "1M",
+          "maxOutput": "131.1K",
+          "contextExact": 1048576,
+          "maxOutputExact": 131072,
+          "modalities": ["text", "image input"],
+          "capabilities": ["tool calling", "reasoning", "image input"],
+          "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+          "abliteration": {
+            "text": "NotHoly serves abliterated versions of open-weight models, names the base model of each, and does not train the weights.",
+            "attribution": "NotHoly models page (read 2026-12-22)",
+            "source": { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" }
+          },
+          "sources": [
+            { "label": "notholy.com/en/models", "url": "https://notholy.com/en/models" },
+            { "label": "notholy.com/en/pricing", "url": "https://notholy.com/en/pricing" },
+            { "label": "api.notholy.com/v1/models", "url": "https://api.notholy.com/v1/models" }
+          ],
+          "readDate": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

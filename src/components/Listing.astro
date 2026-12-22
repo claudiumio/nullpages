@@ -1,0 +1,109 @@
+---
+import type { Listing } from "../data/catalog";
+import BrSeal from "./BrSeal.astro";
+import OfferTag from "./OfferTag.astro";
+
+interface Props {
+  listing: Listing;
+  title: string;
+}
+
+const { listing, title } = Astro.props;
+const price = listing.price;
+const evidence = listing.quote ?? listing.abliteration;
+---
+
+<li class="listing" data-offer={listing.type}>
+  <div class="col-tag">
+    <OfferTag type={listing.type} />
+  </div>
+
+  <div class="col-host">
+    <div class="host-line">
+      {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
+      <span class="host-name">{listing.host}</span>
+      {listing.plan && <span class="plan">· {listing.plan}</span>}
+    </div>
+    {listing.alias && listing.alias !== title && <p class="alias-line">listed as {listing.alias}</p>}
+    {listing.apiId && listing.apiId !== title && (
+      <p class="api-line">API id <code>{listing.apiId}</code></p>
+    )}
+    {listing.br && (
+      <p class="br-line">
+        Brazilian company — CNPJ {listing.br.cnpj} ·{" "}
+        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms &amp; entity ↗</a>
+      </p>
+    )}
+  </div>
+
+  <div class="col-price">
+    {price.input ? (
+      <div class="price-line">
+        <span><span class="pl">input</span> <span class="price-num">{price.input}</span></span>
+        {price.cachedInput && (
+          <>
+            <span class="price-sep" aria-hidden="true">·</span>
+            <span><span class="pl">cache</span> <span class="price-num">{price.cachedInput}</span></span>
+          </>
+        )}
+        {price.output && (
+          <>
+            <span class="price-sep" aria-hidden="true">·</span>
+            <span><span class="pl">output</span> <span class="price-num">{price.output}</span></span>
+          </>
+        )}
+      </div>
+      <div class="price-unit">{price.unit}</div>
+    ) : (
+      <div class="price-line">
+        <span class="price-num price-single">{price.headline}</span>
+        <span class="price-unit">{price.unit}</span>
+      </div>
+    )}
+    {price.note && <div class="price-unit">{price.note}</div>}
+    {price.promo && (
+      <div class="price-promo">
+        <span class="promo">{price.promo}</span>
+        {price.promoDetail}
+      </div>
+    )}
+  </div>
+
+  <div class="col-stamp">
+    <span class="read-stamp">read {listing.readDate}</span>
+    <span class="source-links">
+      {listing.sources.map((source) => (
+        <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>
+      ))}
+    </span>
+  </div>
+
+  <div class="listing-meta">
+    <span class="meta-item">context <b>{listing.context}</b></span>
+    <span class="meta-item">
+      max output {listing.maxOutput === "not published" ? <span class="np">not published</span> : <b>{listing.maxOutput}</b>}
+    </span>
+    {listing.capabilities.map((capability) => (
+      <span class="meta-item">{capability}</span>
+    ))}
+    {listing.billing && <span class="meta-item meta-billing">{listing.billing}</span>}
+  </div>
+
+  {evidence && (
+    <div class="evidence">
+      <div class="evidence-head">
+        <span class="abl-seal">abliterated</span>
+        <span class="evidence-label">
+          {listing.quote ? "host terms" : "host states abliteration"}
+        </span>
+      </div>
+      <p class="quote-text">“{evidence.text}”</p>
+      <p class="quote-meta">
+        {evidence.attribution} ·{" "}
+        <a href={evidence.source.url} target="_blank" rel="noopener noreferrer">{evidence.source.label} ↗</a>
+      </p>
+    </div>
+  )}
+
+  {listing.caveat && <p class="caveat">{listing.caveat}</p>}
+</li>

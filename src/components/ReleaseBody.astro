@@ -1,0 +1,182 @@
+---
+import type { Release } from "../data/catalog";
+import {
+  listingsCheapestFirst,
+  releaseAliasEntries,
+  releaseTitle,
+  releaseTitleParts,
+} from "../data/catalog";
+import Listing from "./Listing.astro";
+
+interface Props {
+  release: Release;
+  idSuffix?: string;
+}
+
+const { release, idSuffix = "" } = Astro.props;
+const orderedListings = listingsCheapestFirst(release);
+const tokenListing = orderedListings.find((listing) => listing.price.input) ?? orderedListings[0];
+const tokenPrice = tokenListing.price;
+const title = releaseTitle(release);
+const titleParts = releaseTitleParts(release);
+const aliases = releaseAliasEntries(release);
+
+const seen = new Set<string>();
+const sources = [
+  ...orderedListings.flatMap((listing) => [
+    ...listing.sources,
+    ...(listing.br
+      ? [{ label: "notholy.com/en/terms", url: listing.br.termsUrl }]
+      : []),
+  ]),
+].filter((source) => {
+  if (seen.has(source.url)) return false;
+  seen.add(source.url);
+  return true;
+});
+---
+
+<div class="page">
+  <div class="page-bar">
+    <span class="bar-left"><a class="crumb" href="/">← all releases</a></span>
+    <span class="bar-right">read {orderedListings[0].readDate}</span>
+  </div>
+
+  <header class="identity">
+    <div class="identity-main">
+      <p class="eyebrow">abliterated release · host API</p>
+      <h1 class="page-title">
+        <span class="title-base">{titleParts.base}</span>{" "}
+        {titleParts.tokens.map((token, index) => (
+          <>{index > 0 && " "}<span class="title-part">{token}</span></>
+        ))}
+      </h1>
+      <p class="base-line">
+        <span class="field-label">base model</span>
+        <span class="base-name">{release.baseModel}</span>
+        <span class="base-sep" aria-hidden="true">·</span>
+        <span class="field-label">hosts</span>
+        <span class="base-name">{orderedListings.map((listing) => listing.host).join(" · ")}</span>
+      </p>
+      <p class="tagline">{release.tagline}</p>
+      <p class="page-note">
+        Each host may serve its own abliteration of this base; each listing shows the name that
+        host uses and its API id where they differ from the title.
+      </p>
+    </div>
+
+    <div class="metrics-wrap">
+      <p class="label metrics-caption">from {tokenListing.host} · {tokenListing.type} · USD per 1M tokens</p>
+      <dl class="metrics">
+        <div class="metric">
+          <dt>input</dt>
+          <dd><span class="metric-num">{tokenPrice.input}</span></dd>
+        </div>
+        <div class="metric">
+          <dt>cache</dt>
+          <dd><span class="metric-num">{tokenPrice.cachedInput ?? "not published"}</span></dd>
+        </div>
+        <div class="metric">
+          <dt>output</dt>
+          <dd><span class="metric-num">{tokenPrice.output}</span></dd>
+        </div>
+        <div class="metric">
+          <dt>context</dt>
+          <dd><span class="metric-num">{tokenListing.context}</span><span class="metric-unit">tokens</span></dd>
+        </div>
+        <div class="metric">
+          <dt>max output</dt>
+          <dd><span class="metric-num">{tokenListing.maxOutput}</span><span class="metric-unit">tokens</span></dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby={`hosts-title${idSuffix}`}>
+    <div class="section-head">
+      <h2 class="section-title" id={`hosts-title${idSuffix}`}>Hosts</h2>
+      <p class="section-note">One row per host serving this base, cheapest first. The offer type is the first cell, before the price; each row carries the host's own name and API id.</p>
+    </div>
+    <ul class="listing-list">
+      {orderedListings.map((listing) => <Listing listing={listing} title={title} />)}
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby={`specs-title${idSuffix}`}>
+    <div class="section-head">
+      <h2 class="section-title" id={`specs-title${idSuffix}`}>Specs &amp; provenance</h2>
+      <p class="section-note">What the host publishes, plus where every number came from.</p>
+    </div>
+
+    <div class="specs-grid">
+      <div class="spec-card">
+        <dl class="spec-list">
+          <div class="spec-row"><dt>Release</dt><dd>{title}</dd></div>
+          <div class="spec-row"><dt>Base model</dt><dd>{release.baseModel}</dd></div>
+          {aliases.length > 0 && (
+            <div class="spec-row">
+              <dt>Also known as</dt>
+              <dd>
+                {aliases.map((entry, index) => (
+                  <>
+                    {index > 0 && " · "}
+                    {entry.alias} ({entry.hosts.join(", ")})
+                  </>
+                ))}
+              </dd>
+            </div>
+          )}
+          {tokenListing.apiId && (
+            <div class="spec-row"><dt>Host API id · {tokenListing.host}</dt><dd><code>{tokenListing.apiId}</code></dd></div>
+          )}
+          <div class="spec-row">
+            <dt>Context · {tokenListing.host}</dt>
+            <dd>
+              {tokenListing.context} tokens
+              {tokenListing.contextExact && ` (API: ${tokenListing.contextExact.toLocaleString("en-US")})`}
+            </dd>
+          </div>
+          <div class="spec-row">
+            <dt>Max output · {tokenListing.host}</dt>
+            <dd>
+              {tokenListing.maxOutput}
+              {tokenListing.maxOutputExact && ` tokens (API: ${tokenListing.maxOutputExact.toLocaleString("en-US")})`}
+              {!tokenListing.maxOutputExact && " tokens"}
+            </dd>
+          </div>
+          {tokenListing.modalities && (
+            <div class="spec-row"><dt>Modalities</dt><dd>{tokenListing.modalities.join(" · ")}</dd></div>
+          )}
+          <div class="spec-row"><dt>Capabilities</dt><dd>{tokenListing.capabilities.join(" · ")}</dd></div>
+          {tokenListing.billing && (
+            <div class="spec-row"><dt>Host billing</dt><dd>{tokenListing.billing}</dd></div>
+          )}
+          {tokenListing.br && (
+            <div class="spec-row">
+              <dt>BR entity</dt>
+              <dd>
+                {tokenListing.br.entity} — CNPJ {tokenListing.br.cnpj}, {tokenListing.br.place} ·{" "}
+                <a href={tokenListing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms ↗</a>
+              </dd>
+            </div>
+          )}
+        </dl>
+      </div>
+
+      <div class="spec-card sources-block">
+        <h3 class="label">Sources · read {orderedListings[0].readDate}</h3>
+        <ul class="source-list">
+          {sources.map((source) => (
+            <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>
+          ))}
+        </ul>
+        <p class="fineprint">
+          Prices are USD per 1M tokens, literal as the host prints them and as its API serves them on {orderedListings[0].readDate}.
+          Promo percentages and plan discounts are as printed by the host. “not published” means the host does not publish the value; nothing is estimated.
+          Release titles are base model · abliterated; who abliterated the weights is not a field here. Each host’s commercial name and API id sit beside its listing and in “Also known as”. A base can have different abliterations from different hosts on this page, so each host may serve its own abliteration of that base.
+          ⟨BR⟩ marks a Brazilian legal entity whose CNPJ and registered seat are printed in the host’s own terms; it never comes from server location.
+        </p>
+      </div>
+    </div>
+  </section>
+</div>
