@@ -117,7 +117,7 @@ describe("directory route", () => {
   it("renders sort and filter links preserving q and d without JavaScript", async () => {
     const { html } = await renderIndex("/?q=Kimi&d=d2");
     expect(html).toContain("Cheapest input");
-    expect(html).toContain("Most providers");
+    expect(html).toContain("Most hosts");
     expect(html).toContain('name="sort"');
     expect(html).toContain('name="offer"');
     const cheapest = await renderIndex("/?sort=cheapest");

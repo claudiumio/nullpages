@@ -190,23 +190,23 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       <p class="eyebrow">Directory · Updated {directoryNote.readDate}</p>
       <h1 class="page-title" id="main-content">
         One model per line.<br />
-        Every host behind it.
+        Every host one click in.
       </h1>
       <p class="lead">
-        Abliterated models, one row per model. Open a model to see every host that serves it, with
-        literal prices, API ids, abliteration quotes and the dated source of each claim.
+        Abliterated models, listed by model. Open one to see every host that serves it: literal
+        prices, API ids, abliteration quotes and the dated source of each claim.
       </p>
     </div>
     <aside class="notepad" aria-label="Catalog summary">
       <div class="notepad__rows">
         <div class="notepad__row"><span>Models listed</span><b>{releases.length}</b></div>
-        <div class="notepad__row"><span>Providers tracked</span><b>{hostCount}</b></div>
+        <div class="notepad__row"><span>Hosts tracked</span><b>{hostCount}</b></div>
         <div class="notepad__row"><span>Listings read</span><b>{totalListings}</b></div>
         <div class="notepad__row"><span>Last read</span><b>{directoryNote.readDate}</b></div>
       </div>
       <div class="notepad__rule"></div>
       <p class="notepad__note">
-        Each row is a model, not a vendor. Providers, prices and sources live on the model page.
+        One row per model, never per vendor. Hosts, prices and sources live on the model page.
       </p>
     </aside>
   </header>
@@ -269,9 +269,9 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         </div>
 
         <div class="facet">
-          <label class="facet__label" for="filter-host">Provider</label>
+          <label class="facet__label" for="filter-host">Host</label>
           <select class="rail-select" id="filter-host" name="host">
-            <option value="" selected={!activeHost}>All providers</option>
+            <option value="" selected={!activeHost}>All hosts</option>
             {allHosts.map((name) => (
               <option value={name} selected={activeHost === name}>{name}</option>
             ))}
@@ -283,7 +283,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
           <select class="rail-select" id="filter-sort" name="sort">
             <option value="name" selected={activeSort === "name"}>Model A–Z</option>
             <option value="cheapest" selected={activeSort === "cheapest"}>Cheapest input</option>
-            <option value="providers" selected={activeSort === "providers"}>Most providers</option>
+            <option value="providers" selected={activeSort === "providers"}>Most hosts</option>
           </select>
         </div>
 
@@ -307,7 +307,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       </div>
 
       <div class="facet facet-links">
-        <div class="facet__label">Provider</div>
+        <div class="facet__label">Host</div>
         {allHosts.map((name) => (
           <a
             class="facet__row"
@@ -320,7 +320,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
             <span class="facet__count">{countForHost(name)}</span>
           </a>
         ))}
-        <p class="facet__note">Filtering by provider shows models it serves; providers are listed on each model page.</p>
+        <p class="facet__note">Filtering by host shows models it serves; hosts are listed on each model page.</p>
       </div>
     </aside>
 
@@ -329,7 +329,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         <div class="term-bar" aria-hidden="true">
           <span class="term-dots"><i></i><i></i><i></i></span>
           <span class="term-title">nullpages@catalog:~/models</span>
-          <span class="term-status">read-only · bundled</span>
+          <span class="term-status">read-only · no login</span>
         </div>
         <div class="term-cmd" aria-hidden="true">
           <span class="term-prompt">user@nullpages:~$</span> ls models --abliterated
@@ -344,7 +344,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         <nav class="sort-links" aria-label="Sort models">
           <a href={hrefWith({ sort: "" }, ["sort"])} aria-current={activeSort === "name" ? "true" : undefined}>A–Z</a>
           <a href={hrefWith({ sort: "cheapest" })} aria-current={activeSort === "cheapest" ? "true" : undefined}>Cheapest input</a>
-          <a href={hrefWith({ sort: "providers" })} aria-current={activeSort === "providers" ? "true" : undefined}>Most providers</a>
+          <a href={hrefWith({ sort: "providers" })} aria-current={activeSort === "providers" ? "true" : undefined}>Most hosts</a>
         </nav>
       </div>
 
@@ -360,8 +360,8 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       {matched.length === 0 ? (
         <div class="dir-empty">
           <h2>No models match these filters.</h2>
-          <p>Nothing in the directory matches this combination. Widen one of the filters or clear them all.</p>
-          <a class="rail-apply dir-empty-btn" href={clearHref}>Clear all filters</a>
+          <p>Widen a filter, or clear them all.</p>
+          <a class="rail-apply dir-empty-btn" href={clearHref}>Clear filters</a>
         </div>
       ) : (
         <ul class="dir-list">
@@ -387,7 +387,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
                         <span class="title-part">· abliterated</span>
                       </span>
                       <span class="dotline" aria-hidden="true"></span>
-                      <span class="subs"><b>{providers}</b> {providers === 1 ? "provider" : "providers"}</span>
+                      <span class="subs"><b>{providers}</b> {providers === 1 ? "host" : "hosts"}</span>
                     </div>
                     <div class="model-meta">
                       <span>{releaseContextLabel(release)}</span>
@@ -431,7 +431,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
     <summary>How to read this</summary>
     <p>
       This directory lists models only: one row per release, titled <code>base model · abliterated</code>.
-      Click a model to open its page and see every provider that serves it — literal prices as printed,
+      Click a model to open its page and see every host that serves it — literal prices as printed,
       offer type, API ids, host nicknames, abliteration quotes and dated source URLs. Titles never carry
       a host nickname; the Brazilian flag on a model page marks a Brazilian legal entity (CNPJ and
       registered seat printed in the host's own terms). Figures last read on {directoryNote.readDate}.
