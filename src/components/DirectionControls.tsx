@@ -28,7 +28,7 @@ export default function DirectionControls({
     root.dataset.dir = nextDir;
     if (main) main.dataset.dir = nextDir;
 
-    for (const form of document.querySelectorAll<HTMLFormElement>(".dir-search")) {
+    for (const form of document.querySelectorAll<HTMLFormElement>(".dir-search, .rail-form")) {
       const dirInput = form.querySelector<HTMLInputElement>('input[name="d"]');
       if (dirInput) dirInput.value = nextDir;
     }

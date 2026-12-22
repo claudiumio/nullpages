@@ -7,7 +7,7 @@ const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
 ---
 
 <Base title="Not found — NullPages" dir={dir}>
-  <div class="dir-scope" data-dir={dir}>
+  <main class="dir-scope" data-dir={dir}>
     <NotFoundBody />
-  </div>
+  </main>
 </Base>

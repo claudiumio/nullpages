@@ -132,7 +132,7 @@ describe("directory route", () => {
 
   it("preserves theme in the search form and ignores legacy compare=1", async () => {
     const { html } = await renderIndex("/?d=d2&compare=1&q=Kimi");
-    expect(html).toContain('name="d" value="d2"');
+    expect(html.match(/name="d" value="d2"/g)?.length).toBe(2);
     expect(html).not.toContain('name="compare"');
     expect(html).not.toContain('id="panel-b"');
     expect(html).not.toContain("Split view");

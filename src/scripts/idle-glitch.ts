@@ -157,7 +157,11 @@ function start(): void {
   });
   window.addEventListener("pagehide", () => {
     if (timer !== undefined) window.clearTimeout(timer);
+    timer = undefined;
     clearActive();
+  });
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted && timer === undefined) schedule(800 + Math.random() * 800);
   });
 
   schedule(800 + Math.random() * 800);

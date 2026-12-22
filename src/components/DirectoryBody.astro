@@ -212,7 +212,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
   </header>
 
   <form class="dir-search" method="get" action="/" role="search">
-    {dir === "d2" && <input type="hidden" name="d" value="d2" />}
+    <input type="hidden" name="d" value={dir} />
     {activeOffer && <input type="hidden" name="offer" value={activeOffer} />}
     {activeHost && <input type="hidden" name="host" value={activeHost} />}
     {activeSort !== "name" && <input type="hidden" name="sort" value={activeSort} />}
@@ -253,7 +253,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       </div>
 
       <form class="rail-form" method="get" action="/">
-        {dir === "d2" && <input type="hidden" name="d" value="d2" />}
+        <input type="hidden" name="d" value={dir} />
         {query && <input type="hidden" name="q" value={query} />}
         {activeTab !== "all" && <input type="hidden" name="tab" value={activeTab} />}
         {activeLetter && <input type="hidden" name="letter" value={activeLetter} />}

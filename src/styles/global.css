@@ -755,7 +755,7 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
 .metric:first-child { border-left: 0; }
 .metric dt { font-family: var(--font-label); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0; }
 .metric dd { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
-.metric-num { font-family: var(--font-data); font-size: 20px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; color: var(--text); white-space: nowrap; }
+.metric-num { font-family: var(--font-data); font-size: 20px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; color: var(--text); overflow-wrap: anywhere; }
 .metric-unit { font-family: var(--font-data); font-size: 11px; color: var(--muted); }
 
 .mods {
