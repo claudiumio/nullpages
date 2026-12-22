@@ -1,0 +1,14 @@
+---
+import { viewHref } from "../display";
+
+const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
+const homeHref = viewHref("/", Astro.url.search, { dir });
+---
+
+<div class="page">
+  <div class="not-found" id="main-content">
+    <h1 class="page-title">Not found</h1>
+    <p>This release is not in the NullPages catalog.</p>
+    <p><a class="release-link" href={homeHref}>← Back to all releases</a></p>
+  </div>
+</div>

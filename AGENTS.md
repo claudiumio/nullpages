@@ -36,8 +36,9 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
 - Titles and slugs are `<base> · abliterated` / `<base>-abliterated`; the host's alias and
   API id appear beside its listing and in "Also known as", never in the title.
 - `chat only` listings quote the host's own terms and carry the caveat; do not hide them.
-- `⟨BR⟩` requires the legal entity, CNPJ, registered seat and terms URL printed by the host
-  itself. Never infer it from server location.
+- The Brazilian flag (`BrSeal.astro`, SVG from `flag-icons`, never emoji) requires the legal
+  entity, CNPJ, registered seat and terms URL printed by the host itself. Never infer it
+  from server location, and never flag a host whose country is not verified.
 - Prices are literal as printed, in the printed currency; no conversions, estimates or
   derived totals. "not published" is a literal value.
 - Hosts without an API endpoint, weight downloads/self-host, and hosts or material barred
@@ -50,14 +51,15 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   `src/data/catalog-schema.ts`; `scripts/validate-catalog.ts` is the CI gate. New
   invariants need a test in `tests/`.
 - Pages and components consume the catalog; the essential data (directory, model pages,
-  prices, tags, seals, quotes, source links, search, direction and compare controls) must
-  render without JavaScript. Query state lives in the URL.
-- Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`); D1
-  Phosphor Ledger is the base, D2 Amber Mainframe is `?d=d2`, `?compare=1` puts both side
-  by side. Scanlines and glow sit below the content; glitch is state-triggered, ≤300 ms,
+  prices, tags, seals, quotes, source links, search and theme controls) must render
+  without JavaScript. Query state lives in the URL. Split view (`compare`) is retired.
+- Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`);
+  CRT-09 (dark green phosphor) is the base, VT-52 (amber CRT) is `?d=d2`.
+  Scanlines and glow sit below the content; glitch is state-triggered, ≤300 ms,
   and respects `prefers-reduced-motion` while still changing state. Text contrast stays
-  AA or better (covered by `tests/contrast.test.ts`). Do not reuse ModelPages' design
-  system.
+  AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
+  ModelPages (slug bar, masthead + summary notepad, spec band, offer main/aside), not
+  its light color palette or fonts.
 - No marketing copy, login, analytics, cookies or institutional footer.
 
 ## Deploy

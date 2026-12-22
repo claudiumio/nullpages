@@ -19,13 +19,11 @@ Worker.
 
 Query controls, all server-rendered so they work without JavaScript:
 
-- `?d=d1` (default, **Phosphor Ledger**) or `?d=d2` (**Amber Mainframe**) — visual direction.
-- `?compare=1` — both directions side by side on wide screens; the top-bar control toggles it
-  without a reload once React hydrates.
+- `?d=d1` (default, **CRT-09**, green phosphor) or `?d=d2` (**VT-52**, amber CRT) — visual theme.
 
 ## Commands
 
-All run from the repository root with Bun 1.4.4 and Node 22.18+ on the PATH:
+All run from the repository root with Bun 1.5.0 and Node 22.18+ on the PATH:
 
 ```bash
 bun install
@@ -90,7 +88,7 @@ Rules the validator enforces (ADR 0003–0011 in the Captain's NullPages plan):
   estimated; "not published" stays "not published".
 - Every listing has at least one `https://` source and a valid read date; every release
   carries at least one host quote stating abliteration.
-- `⟨BR⟩` marks a Brazilian legal entity only when the host's own terms print its CNPJ and
+- The Brazilian flag (SVG from `flag-icons`, not emoji) marks a Brazilian legal entity only when the host's own terms print its CNPJ and
   registered seat; the seal never comes from server location.
 - `chat only` listings quote the host terms that restrict the plan to chat; they are shown
   with the caveat, not hidden.

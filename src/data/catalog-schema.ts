@@ -2,7 +2,6 @@ import type { Catalog, Listing, Release } from "./catalog";
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const CNPJ = /^\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}$/;
-const HTTPS = /^https:\/\/\S+$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const NON_LATIN_SCRIPT =
   /[\u3000-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\u0400-\u04ff\u0590-\u05ff\u0600-\u06ff]/;
@@ -15,12 +14,31 @@ export function isValidIsoDate(value: unknown): value is string {
   return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
 }
 
+function todayIso(): string {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function slugifyBase(baseModel: string): string {
+  return baseModel
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 function isNonEmptyString(value: unknown): value is string {
   return typeof value === "string" && value.trim().length > 0;
 }
 
 function isHttpsUrl(value: unknown): value is string {
-  return typeof value === "string" && HTTPS.test(value);
+  if (typeof value !== "string" || !value.startsWith("https://") || /\s/.test(value)) return false;
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && url.hostname.length > 0;
+  } catch {
+    return false;
+  }
 }
 
 function walkStrings(value: unknown, visit: (text: string, path: string) => void, path = "catalog"): void {
@@ -94,6 +112,7 @@ function checkListing(
   errors: string[],
   listing: Listing,
   release: Release,
+  catalogReadDate: string,
   knownHosts: Set<string>,
   seenIds: Set<string>,
 ): void {
@@ -114,7 +133,18 @@ function checkListing(
   checkPrice(errors, listing, where);
   checkSources(errors, listing.sources, where);
 
-  if (!isValidIsoDate(listing.readDate)) errors.push(`${where}: invalid read date "${listing.readDate}"`);
+  if (!isValidIsoDate(listing.readDate)) {
+    errors.push(`${where}: invalid read date "${listing.readDate}"`);
+  } else {
+    if (listing.readDate > todayIso()) {
+      errors.push(`${where}: read date "${listing.readDate}" is in the future`);
+    }
+    if (isValidIsoDate(catalogReadDate) && listing.readDate > catalogReadDate) {
+      errors.push(
+        `${where}: read date "${listing.readDate}" is after catalog read date "${catalogReadDate}"`,
+      );
+    }
+  }
 
   if (listing.br) {
     if (!isNonEmptyString(listing.br.entity)) errors.push(`${where}: BR seal without legal entity`);
@@ -122,20 +152,23 @@ function checkListing(
       errors.push(`${where}: BR seal without a CNPJ in 00.000.000/0000-00 form`);
     }
     if (!isNonEmptyString(listing.br.place)) errors.push(`${where}: BR seal without registered seat`);
+    else if (/\bBrasil\b/i.test(listing.br.place)) {
+      errors.push(`${where}: BR registered seat must be written in English (Brazil)`);
+    }
     if (!isHttpsUrl(listing.br.termsUrl)) errors.push(`${where}: BR seal terms URL must be https`);
   }
 
   if (listing.abliteration) checkEvidence(errors, listing.abliteration, `${where}.abliteration`);
   if (listing.quote) checkEvidence(errors, listing.quote, `${where}.quote`);
-  if (listing.type === "chat only" && !listing.quote) {
-    errors.push(`${where}: chat only listing must quote the host terms`);
-  }
-  if (
-    listing.type === "chat only" &&
-    listing.quote &&
-    !/not for|prohibit|chat plan is for/i.test(listing.quote.text)
-  ) {
-    errors.push(`${where}: chat only quote does not state the chat-only restriction`);
+  if (listing.type === "chat only") {
+    if (!listing.quote) {
+      errors.push(`${where}: chat only listing must quote the host terms`);
+    } else if (!/not for|prohibit|chat plan is for/i.test(listing.quote.text)) {
+      errors.push(`${where}: chat only quote does not state the chat-only restriction`);
+    }
+    if (!isNonEmptyString(listing.caveat)) {
+      errors.push(`${where}: chat only listing must carry the caveat`);
+    }
   }
 }
 
@@ -144,7 +177,11 @@ export function validateCatalog(input: unknown): string[] {
   if (!input || typeof input !== "object") return ["catalog: not an object"];
   const catalog = input as Catalog;
 
-  if (!isValidIsoDate(catalog.readDate)) errors.push(`catalog: invalid read date "${catalog.readDate}"`);
+  if (!isValidIsoDate(catalog.readDate)) {
+    errors.push(`catalog: invalid read date "${catalog.readDate}"`);
+  } else if (catalog.readDate > todayIso()) {
+    errors.push(`catalog: read date "${catalog.readDate}" is in the future`);
+  }
 
   walkStrings(catalog, (text, path) => {
     if (NON_LATIN_SCRIPT.test(text)) errors.push(`${path}: visible text is not in English`);
@@ -184,12 +221,19 @@ export function validateCatalog(input: unknown): string[] {
       const where = `release/${release.slug ?? "?"}`;
       if (!isNonEmptyString(release.slug) || !SLUG.test(release.slug)) {
         errors.push(`${where}: slug must be kebab-case`);
-      } else if (seenSlugs.has(release.slug)) {
-        errors.push(`${where}: duplicate release slug`);
       } else {
+        if (seenSlugs.has(release.slug)) errors.push(`${where}: duplicate release slug`);
         seenSlugs.add(release.slug);
+        if (!release.slug.endsWith("-abliterated")) {
+          errors.push(`${where}: slug must end in -abliterated`);
+        }
+        if (
+          isNonEmptyString(release.baseModel) &&
+          release.slug !== `${slugifyBase(release.baseModel)}-abliterated`
+        ) {
+          errors.push(`${where}: slug must match base model (${slugifyBase(release.baseModel)}-abliterated)`);
+        }
       }
-      if (!release.slug?.endsWith("-abliterated")) errors.push(`${where}: slug must end in -abliterated`);
       if (!isNonEmptyString(release.baseModel)) errors.push(`${where}: missing base model`);
       if (!isNonEmptyString(release.tagline)) errors.push(`${where}: missing tagline`);
       if (!Array.isArray(release.listings) || release.listings.length === 0) {
@@ -197,7 +241,7 @@ export function validateCatalog(input: unknown): string[] {
         continue;
       }
       for (const listing of release.listings) {
-        checkListing(errors, listing, release, knownHosts, seenIds);
+        checkListing(errors, listing, release, catalog.readDate, knownHosts, seenIds);
       }
       if (!release.listings.some((listing) => listing.abliteration)) {
         errors.push(`${where}: no listing carries the host's abliteration claim`);
@@ -207,6 +251,7 @@ export function validateCatalog(input: unknown): string[] {
 
   for (const [legacy, target] of Object.entries(catalog.legacySlugs ?? {})) {
     if (!seenSlugs.has(target)) errors.push(`legacySlugs/${legacy}: target "${target}" does not exist`);
+    if (seenSlugs.has(legacy)) errors.push(`legacySlugs/${legacy}: collides with release slug`);
   }
 
   return errors;

@@ -24,19 +24,77 @@ async function renderModel(slug: string, path = `/models/${slug}`) {
   return { status: response.status, html: await response.text(), headers: response.headers };
 }
 
-describe("directory route", () => {
-  it("renders every release title, host and offer tag", async () => {
-    const { status, html } = await renderIndex();
-    expect(status).toBe(200);
-    for (const release of releases) {
-      expect(html).toContain(release.baseModel);
-    }
-    expect(html).toContain("NotHoly");
-    expect(html).toContain("pay-as-you-go");
-    expect(html).toContain("chat only");
+describe("Pedaco C — catalog truth and concise layout", () => {
+  it("keeps promos and provider offers on the model page, with a how-to-read note on home", async () => {
+    const { html } = await renderIndex();
+    expect(html).toContain('class="how-to-read"');
+    expect(html).not.toContain('class="bottom-note"');
+    const modelHtmls = await Promise.all(releases.map((release) => renderModel(release.slug)));
+    const allModelsHtml = modelHtmls.map((r) => r.html).join("\n");
+    expect(allModelsHtml).toContain("3% off");
+    expect(allModelsHtml).toContain("10% off");
   });
 
-  it("renders the D2 direction from the query without JavaScript", async () => {
+  it("lists alias and API ids under Also known as and derives metric unit from the listing", async () => {
+    const { html } = await renderModel("deepseek-v4-1-flash-1214-abliterated");
+    expect(html).toContain("notholy-vector");
+    expect(html).toContain("NotHoly Vector Flash 1214");
+    const spec = html.split("Also known as")[1]?.split("</div>")[0] ?? "";
+    expect(spec).toContain("notholy-vector");
+    expect(html).not.toContain("Prices are USD per 1M tokens, literal");
+    expect(html).toContain('class="how-to-read"');
+  });
+
+  it("keeps one h1 and one main landmark", async () => {
+    const { html } = await renderIndex();
+    expect((html.match(/<h1[\s>]/g) ?? []).length).toBe(1);
+    expect((html.match(/<main[\s>]/g) ?? []).length).toBe(1);
+    expect((await renderModel("qwen4-35b-abliterated")).html.match(/<h1[\s>]/g)?.length).toBe(1);
+  });
+});
+
+describe("directory route", () => {
+  it("renders ModelPages layout with models-only rows and links each row to its model page", async () => {
+    const { status, html } = await renderIndex();
+    expect(status).toBe(200);
+    expect(html).toContain('class="workspace"');
+    expect(html).toContain('class="rail"');
+    expect(html).toContain('class="thumb"');
+    const listHtml = html.split('class="dir-list"')[1]?.split("</ul>")[0] ?? "";
+    for (const release of releases) {
+      expect(listHtml).toContain(release.baseModel);
+      expect(listHtml).toContain(`href="/models/${release.slug}"`);
+    }
+    for (const host of new Set(releases.flatMap((r) => r.listings.map((l) => l.host)))) {
+      expect(listHtml).not.toContain(host);
+    }
+    expect(listHtml).not.toContain("offer-tag");
+    expect(listHtml).not.toContain("price-promo");
+    expect(listHtml).not.toContain("price");
+  });
+
+  it("keeps price units on model pages without leaking undefined", async () => {
+    const { html: indexHtml } = await renderIndex();
+    expect(indexHtml).not.toContain("undefined");
+    for (const release of releases) {
+      const { html } = await renderModel(release.slug);
+      expect(html).not.toContain("undefined");
+      for (const listing of release.listings) {
+        expect(html).toContain(listing.price.unit);
+      }
+    }
+  });
+
+  it("filters by quick-view tab and initial letter without JavaScript", async () => {
+    const ctx = await renderIndex("/?tab=ctx1m");
+    expect(ctx.html).toContain('href="/models/deepseek-v4-pro-abliterated"');
+    const letter = await renderIndex("/?letter=G");
+    const listHtml = letter.html.split('class="dir-list"')[1]?.split("</ul>")[0] ?? "";
+    expect(listHtml).toContain("GLM 5.3");
+    expect(listHtml).not.toContain("Kimi K3.1 Pro");
+  });
+
+  it("renders the Amber theme from the query without JavaScript", async () => {
     const { html } = await renderIndex("/?d=d2");
     expect(html).toContain('data-dir="d2"');
     expect(html).toContain('name="d" value="d2"');
@@ -56,18 +114,28 @@ describe("directory route", () => {
     expect(empty.html).toContain("No models match");
   });
 
-  it("preserves direction and compare in the search form", async () => {
-    const { html } = await renderIndex("/?d=d2&compare=1&q=Kimi");
-    expect(html).toContain('name="d" value="d2"');
-    expect(html).toContain('name="compare" value="1"');
+  it("renders sort and filter links preserving q and d without JavaScript", async () => {
+    const { html } = await renderIndex("/?q=Kimi&d=d2");
+    expect(html).toContain("Cheapest input");
+    expect(html).toContain("Most providers");
+    expect(html).toContain('name="sort"');
+    expect(html).toContain('name="offer"');
+    const cheapest = await renderIndex("/?sort=cheapest");
+    expect(cheapest.html.indexOf("Qwen4 35B")).toBeLessThan(
+      cheapest.html.indexOf("DeepSeek V4.1 Flash 1214"),
+    );
+    const byHost = await renderIndex("/?host=Logits");
+    expect(byHost.html).toContain("Kimi K3.1 Pro");
+    expect(byHost.html.match(/class="model-card /g)?.length).toBe(1);
+    expect(byHost.html).not.toContain("Qwen4 35B");
   });
 
-  it("renders both panels when compare=1", async () => {
-    const { html } = await renderIndex("/?compare=1");
-    expect(html).toContain('id="panel-a"');
-    expect(html).toContain('id="panel-b"');
-    expect(html).toContain("D1 — Phosphor Ledger");
-    expect(html).toContain("D2 — Amber Mainframe");
+  it("preserves theme in the search form and ignores legacy compare=1", async () => {
+    const { html } = await renderIndex("/?d=d2&compare=1&q=Kimi");
+    expect(html).toContain('name="d" value="d2"');
+    expect(html).not.toContain('name="compare"');
+    expect(html).not.toContain('id="panel-b"');
+    expect(html).not.toContain("Split view");
   });
 });
 
@@ -96,15 +164,21 @@ describe("model route", () => {
     expect(html).toContain("notholy-wraith");
     expect(html).toContain("logits/kimi-k3.1-pro-abliterated");
     expect(html).toContain("CNPJ 59.611.478/0001-09");
+    expect(html).toContain('class="flag-seal"');
+    expect(html).toContain('aria-label="Brazilian company"');
+    expect(html).not.toContain("⟨BR⟩");
+    const flagIds = [...html.matchAll(/<svg[^>]*\sid="([^"]+)"/g)].map((m) => m[1]);
+    expect(flagIds).toEqual([]);
   });
 
-  it("renders D2 and compare from the query", async () => {
+  it("renders D2 from the query and ignores compare=1", async () => {
     const d2 = await renderModel("qwen4-35b-abliterated", "/models/qwen4-35b-abliterated?d=d2");
     expect(d2.html).toContain('data-dir="d2"');
-    const compare = await renderModel("qwen4-35b-abliterated", "/models/qwen4-35b-abliterated?compare=1");
-    expect(compare.html).toContain('id="panel-b"');
-    expect(compare.html).toContain("D2 — Amber Mainframe");
-    const ids = [...compare.html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
+    const legacy = await renderModel("qwen4-35b-abliterated", "/models/qwen4-35b-abliterated?compare=1");
+    expect(legacy.html).not.toContain('id="panel-b"');
+    expect(legacy.html).not.toContain("compare=1");
+    expect((legacy.html.match(/<h1[\s>]/g) ?? []).length).toBe(1);
+    const ids = [...legacy.html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
     expect(ids.length).toBeGreaterThan(0);
     expect(new Set(ids).size).toBe(ids.length);
   });
@@ -121,5 +195,50 @@ describe("model route", () => {
       expect(status).toBe(301);
       expect(headers.get("location")).toBe(`/models/${target}?d=d2`);
     }
+  });
+});
+
+describe("query preservation, labels and document metadata", () => {
+  it("keeps q and d in display links without JavaScript and drops split view", async () => {
+    const { html } = await renderIndex("/?q=Kimi&d=d1");
+    expect(html).toContain('href="/?q=Kimi"');
+    expect(html).toContain('href="/?q=Kimi&amp;d=d2"');
+    expect(html).toContain('aria-label="Appearance"');
+    expect(html).toContain(">Appearance</span>");
+    expect(html).toContain("CRT-09 (green)");
+    expect(html).toContain("VT-52 (amber)");
+    expect(html).not.toContain("Split view");
+  });
+
+  it("preserves d on brand, release and breadcrumb links", async () => {
+    const index = await renderIndex("/?d=d2");
+    expect(index.html).toContain('href="/?d=d2"');
+    expect(index.html).toContain('href="/models/kimi-k3-1-pro-abliterated?d=d2"');
+
+    const model = await renderModel("qwen4-35b-abliterated", "/models/qwen4-35b-abliterated?d=d2");
+    expect(model.html).toContain('href="/?d=d2"');
+    expect(model.html).toContain("CRT-09 (green)");
+    expect(model.html).toContain("VT-52 (amber)");
+    expect(model.html).not.toContain("Phosphor Ledger");
+  });
+
+  it("renders a styled HTML 404 with home link and proper color-scheme and canonical", async () => {
+    const missing = await renderModel("does-not-exist", "/models/does-not-exist?d=d2");
+    expect(missing.status).toBe(404);
+    expect(missing.headers.get("content-type")).toContain("text/html");
+    expect(missing.html).toContain("<main");
+    expect(missing.html).toContain('href="/?d=d2"');
+    expect(missing.html).toContain('name="color-scheme" content="dark"');
+
+    const d1 = await renderIndex("/?d=d1");
+    expect(d1.html).toContain('name="color-scheme" content="dark"');
+    expect(d1.html).toContain('rel="canonical"');
+    expect(d1.html).toContain("Skip to content");
+
+    const model = await renderModel("qwen4-35b-abliterated");
+    expect(model.html).toContain(
+      'rel="canonical" href="https://nullpages.aeglelabs.dev/models/qwen4-35b-abliterated"',
+    );
+    expect(model.html).toContain("Qwen4 35B");
   });
 });

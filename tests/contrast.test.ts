@@ -39,27 +39,48 @@ function mixWithBlack(hex: string, amount: number): string {
   return `#${channels.map((channel) => channel.toString(16).padStart(2, "0")).join("")}`;
 }
 
-describe("direction tokens and AA contrast", () => {
+describe("theme tokens and AA contrast", () => {
+  it("CRT-09 (d1) is a dark green-phosphor terminal and VT-52 (d2) stays a dark amber CRT", () => {
+    for (const dir of ["d1", "d2"] as const) {
+      expect(luminance(tokens(dir).bg)).toBeLessThan(0.02);
+    }
+    const d1 = tokens("d1");
+    const green = Number.parseInt(d1.accent.slice(3, 5), 16);
+    const red = Number.parseInt(d1.accent.slice(1, 3), 16);
+    expect(green).toBeGreaterThan(red * 1.5);
+  });
+
+  it("renders scanlines below content on both terminals", () => {
+    expect(css).toContain(".dir-scope::before");
+    expect(css).not.toContain('.dir-scope[data-dir="d2"]::before');
+    expect(tokens("d1").scan).not.toBe("none");
+  });
+
   for (const dir of ["d1", "d2"] as const) {
-    it(`${dir} keeps data text at AA or better`, () => {
+    it(`${dir} keeps text, muted, links and promo accents at AA or better`, () => {
       const t = tokens(dir);
-      expect(contrast(t.text, t.bg), "text on bg").toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.text, t.panel), "text on panel").toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.text, t["panel-2"]), "text on panel-2").toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.muted, t.panel), "muted on panel").toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.muted, t["panel-2"]), "muted on panel-2").toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.accent, t.panel), "accent on panel").toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t["accent-2"], t["panel-2"]), "accent-2 on panel-2").toBeGreaterThanOrEqual(4.5);
+      for (const surface of ["bg", "panel", "panel-2"]) {
+        expect(contrast(t.text, t[surface]), `text on ${surface}`).toBeGreaterThanOrEqual(4.5);
+        expect(contrast(t.muted, t[surface]), `muted on ${surface}`).toBeGreaterThanOrEqual(4.5);
+        expect(contrast(t.accent, t[surface]), `accent on ${surface}`).toBeGreaterThanOrEqual(4.5);
+        expect(contrast(t["accent-2"], t[surface]), `accent-2 (promo) on ${surface}`).toBeGreaterThanOrEqual(
+          4.5,
+        );
+        expect(
+          contrast(t["control-border"], t[surface]),
+          `control border on ${surface}`,
+        ).toBeGreaterThanOrEqual(3);
+      }
+      expect(contrast(t.ink, t.accent), "button text on accent fill").toBeGreaterThanOrEqual(4.5);
     });
 
     it(`${dir} keeps every offer tag label readable`, () => {
       const t = tokens(dir);
-      expect(contrast(t.ink, t["tag-sub"])).toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.ink, t["tag-payg"])).toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.ink, t["tag-free"])).toBeGreaterThanOrEqual(4.5);
-      expect(contrast(t.ink, t["tag-chat"])).toBeGreaterThanOrEqual(4.5);
-      // chat only carries a 22% black hatch over the solid fill; keep AA at its darkest stripe.
-      expect(contrast(t.ink, mixWithBlack(t["tag-chat"], 0.22))).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["tag-ink"], t["tag-sub"])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["tag-ink"], t["tag-payg"])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["tag-ink"], t["tag-free"])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["tag-ink"], t["tag-chat"])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t["tag-ink"], mixWithBlack(t["tag-chat"], 0.22))).toBeGreaterThanOrEqual(4.5);
     });
   }
 });
