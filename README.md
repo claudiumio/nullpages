@@ -111,12 +111,19 @@ Rules the validator enforces (`src/data/catalog-schema.ts`):
   registered seat; the seal never comes from server location.
 - `chat only` listings quote the host terms that restrict the plan to chat; they are shown
   with the caveat, not hidden.
-- Hosts without an API endpoint, weight downloads/self-host, and categories excluded by the
-  project's legal policy stay out of the catalog.
 - Visible catalog text is English; host quotes are kept verbatim.
 
 No generated data file is edited by hand outside this flow — the JSON **is** the curated
 input and the validator is its gate.
+
+### Catalog exclusions
+
+Before proposing a listing, check the host's documentation and terms. Do not submit:
+
+- Services without an API endpoint.
+- Model weight downloads or models available only through self-hosting.
+- Services that promote child sexual exploitation or non-consensual intimate content.
+- Services explicitly designed for criminal activity.
 
 ## Contributing
 

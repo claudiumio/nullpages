@@ -41,8 +41,7 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   from server location, and never flag a host whose country is not verified.
 - Prices are literal as printed, in the printed currency; no conversions, estimates or
   derived totals. "not published" is a literal value.
-- Hosts without an API endpoint, weight downloads/self-host, and hosts or material barred
-  by the project's legal policy stay out.
+- Apply the [catalog exclusions](README.md#catalog-exclusions) before adding a listing.
 - Visible copy is English; quotes from hosts are kept verbatim.
 
 ## Code

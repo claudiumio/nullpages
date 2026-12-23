@@ -37,6 +37,8 @@ Individual steps are listed in [README.md](README.md#commands).
 
 ## Catalog changes
 
+Check the [catalog exclusions](README.md#catalog-exclusions) before proposing a listing.
+
 Follow the steps in [README.md](README.md#data). In short:
 
 - Use the host's own pages (models page or public models endpoint, pricing page, terms).
