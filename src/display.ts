@@ -6,8 +6,8 @@ export const DISPLAY_LABEL: Record<Direction, string> = {
 };
 
 export const DISPLAY_SHORT: Record<Direction, string> = {
-  d1: "CRT-09",
-  d2: "VT-52",
+  d1: "Green",
+  d2: "Amber",
 };
 
 export function viewHref(pathname: string, search: string, next: { dir: Direction }): string {

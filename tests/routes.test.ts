@@ -70,7 +70,8 @@ describe("directory route", () => {
     }
     expect(listHtml).not.toContain("offer-tag");
     expect(listHtml).not.toContain("price-promo");
-    expect(listHtml).not.toContain("price");
+    expect(listHtml).toMatch(/Kimi K3\.1 Pro[\s\S]*?from\s*<b>\$1\.35<\/b>/);
+    expect(html).toContain("input price in USD per 1M tokens");
   });
 
   it("keeps price units on model pages without leaking undefined", async () => {
@@ -118,6 +119,15 @@ describe("directory route", () => {
     const logits = await renderIndex("/?q=Logits");
     expect(logits.html).toContain("Kimi K3.1 Pro");
     expect(logits.html).not.toContain("DeepSeek V4.1 Flash 1214");
+
+    const filtered = await renderIndex("/?host=NotHoly&sort=cheapest&q=kimi");
+    expect(filtered.html).toMatch(/<b>\$1\.62<\/b>/);
+
+    const typo = await renderIndex("/?q=deepseak");
+    expect(typo.html).toContain("Did you mean");
+    expect(typo.html).toContain('href="/models/deepseek-v4-pro-abliterated"');
+    const hidden = await renderIndex("/?q=kimi&letter=G");
+    expect(hidden.html).toContain('href="/?q=kimi#browse"');
 
     const empty = await renderIndex("/?q=zzz");
     expect(empty.html).toContain("No models match");
@@ -194,8 +204,9 @@ describe("model route", () => {
 
   it("links every host on the page and the neighbouring models", async () => {
     const { html } = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2");
-    const targets = [...html.matchAll(/href="#(listing-\d+|specs)"/g)].map((match) => match[1]);
-    expect(targets).toEqual(["listing-1", "listing-2", "listing-3", "specs"]);
+    const targets = [...html.matchAll(/href="#(listing-\d+|names)"/g)].map((match) => match[1]);
+    const hosts = ["listing-1", "listing-2", "listing-3"];
+    expect(targets).toEqual([...hosts, "names", ...hosts]);
     for (const id of targets) expect(html).toContain(`id="${id}"`);
     expect(html).toContain('href="/models/deepseek-v4-1-flash-1214-abliterated?d=d2" rel="prev"');
     expect(html).toContain('href="/models/glm-5-3-cyber-abliterated?d=d2" rel="next"');

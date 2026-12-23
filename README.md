@@ -15,8 +15,8 @@ Live site: <https://nullpages.aeglelabs.dev>
 
 | Route | What it is |
 | --- | --- |
-| `/` | the directory: every release, plus a GET search over base model, host name, alias and API id (`/?q=`) |
-| `/models/<slug>` | one release: title `<base> · abliterated`, hosts ordered cheapest first by input price, specs and provenance |
+| `/` | the directory: every release, plus a GET search over base model, host name, alias, API id, context and capability (`/?q=`) |
+| `/models/<slug>` | one release: title `<base> · abliterated`, a host comparison, then one card per listing, cheapest input first |
 | `/models/<old-host-slug>` | 301 to the model-first path, keeping the query string |
 
 Query controls, all server-rendered so they work without JavaScript:

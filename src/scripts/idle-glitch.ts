@@ -9,13 +9,11 @@ const WORD_ROOTS = [
   ".lead",
   ".tagline",
   ".page-note",
-  ".notepad__note",
   ".section-title",
   ".term-title",
   ".term-cmd",
   ".brand",
   ".host-name",
-  ".mhead-note",
   ".quote-text",
   ".alias-line",
 ].join(",");
@@ -24,12 +22,8 @@ const NUMBER_SELECTOR = [
   ".subs b",
   ".facet__count",
   ".lhead-count b",
-  ".mhead-count",
-  ".metric-num",
   ".price-num",
   ".price-unit",
-  ".readstamp",
-  ".m-seal",
   ".model-meta > span",
 ].join(",");
 

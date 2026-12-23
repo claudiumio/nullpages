@@ -2,15 +2,19 @@
 import type { DirectoryFilters, DirectorySort, DirectoryTab, Direction, OfferType } from "../data/catalog";
 import { labForModel } from "../data/labs";
 import {
+  commonValue,
   DIRECTORY_TABS,
   directoryNote,
   filterDirectory,
+  listingsCheapestFirst,
+  matchingListings,
   OFFER_TYPES,
   releaseCapabilities,
   releaseContextLabel,
   releaseHostCount,
   releases,
   releaseTitleParts,
+  suggestReleases,
 } from "../data/catalog";
 
 interface Props {
@@ -141,6 +145,20 @@ if (activeHost) chips.push({ key: "host", label: activeHost, href: hrefWith({ ho
 if (activeLetter) chips.push({ key: "letter", label: `Starts with ${activeLetter}`, href: hrefWith({ letter: "" }) });
 if (activeTab !== "all") chips.push({ key: "tab", label: tabLabels[activeTab], href: hrefWith({ tab: "" }) });
 
+const rows = matched.map((release) => {
+  const priced = listingsCheapestFirst({
+    ...release,
+    listings: matchingListings(release, { offer: activeOffer, host: activeHost }),
+  });
+  return { release, price: priced[0].price, several: priced.length > 1 };
+});
+const priceUnit = commonValue(rows.map(({ price }) => price.unit));
+
+const suggestions = matched.length === 0 ? suggestReleases(query) : [];
+const queryMatches =
+  matched.length === 0 && query ? filterDirectory(releases, { query }).length : 0;
+const queryOnlyHref = hrefWith({}, ["offer", "host", "tab", "letter", "sort"]);
+
 const command = [
   "ls models --abliterated",
   query && `--grep "${query}"`,
@@ -179,8 +197,8 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         Every host one click in.
       </h1>
       <p class="lead">
-        Abliterated models, listed by model. Open one to see every host that serves it: literal
-        prices, API ids, abliteration quotes and the dated source of each claim.
+        Abliterated models have refusal behavior removed from their weights. Find who serves each
+        one by API, at what price, and the source of every claim.
       </p>
     </div>
     <aside class="notepad" aria-label="Catalog summary">
@@ -318,6 +336,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
           <b>{matched.length}</b>
           <span>{matched.length === 1 ? "model" : "models"} {isFiltered ? "matching these filters" : "in the directory"}</span>
           {isFiltered && <small>of {releases.length} listed</small>}
+          {priceUnit && <small>input price in {priceUnit}</small>}
         </div>
         <nav class="sort-links" aria-label="Sort models">
           <a href={hrefWith({ sort: "" }, ["sort"])} aria-current={activeSort === "name" ? "true" : undefined}>A–Z</a>
@@ -337,13 +356,29 @@ function displayCaps(release: (typeof releases)[number]): string[] {
 
       {matched.length === 0 ? (
         <div class="dir-empty">
-          <h2>No models match these filters.</h2>
-          <p>Widen a filter, or clear them all.</p>
-          <a class="rail-apply dir-empty-btn" href={clearHref}>Clear filters</a>
+          <h2>No models match {query && queryMatches === 0 ? `“${query}”` : "these filters"}.</h2>
+          {suggestions.length > 0 && queryMatches === 0 && (
+            <p>
+              Did you mean{" "}
+              {suggestions.map((release, index) => (
+                <>{index > 0 && ", "}<a href={releaseHref(release.slug)}>{release.baseModel}</a></>
+              ))}?
+            </p>
+          )}
+          {queryMatches > 0 ? (
+            <a class="rail-apply dir-empty-btn" href={queryOnlyHref}>
+              Search “{query}” without filters ({queryMatches})
+            </a>
+          ) : (
+            <>
+              <p>Search by model, host, API id or capability, such as “vision” or “reasoning”.</p>
+              <a class="rail-apply dir-empty-btn" href={clearHref}>Show all models</a>
+            </>
+          )}
         </div>
       ) : (
         <ul class="dir-list">
-          {matched.map((release) => {
+          {rows.map(({ release, price, several }) => {
             const parts = releaseTitleParts(release);
             const providers = releaseHostCount(release);
             const caps = displayCaps(release);
@@ -365,6 +400,10 @@ function displayCaps(release: (typeof releases)[number]): string[] {
                         <span class="title-part">· abliterated</span>
                       </span>
                       <span class="dotline" aria-hidden="true"></span>
+                      <span class="row-price">
+                        {several && price.input && "from "}<b>{price.input ?? price.headline ?? "not published"}</b>
+                        {!priceUnit && ` ${price.unit}`}
+                      </span>
                       <span class="subs"><b>{providers}</b> {providers === 1 ? "host" : "hosts"}</span>
                     </div>
                     <div class="model-meta">

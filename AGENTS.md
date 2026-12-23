@@ -57,7 +57,7 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   Scanlines and glow sit below the content; glitch bursts are ≤300 ms (state-triggered or idle ambient),
   and respects `prefers-reduced-motion` while still changing state. Text contrast stays
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
-  ModelPages (slug bar, masthead + summary notepad, spec band, offer main/aside), not
+  ModelPages (slug bar, masthead + summary notepad, host comparison, offer main/aside), not
   its light color palette or fonts.
 - No marketing copy, login, analytics, cookies or institutional footer.
 
