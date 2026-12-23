@@ -1,5 +1,5 @@
 {
-  "readDate": "2026-12-22",
+  "readDate": "2026-12-23",
   "hosts": [
     {
       "name": "NotHoly",
@@ -285,14 +285,15 @@
             "unit": "USD per 1M tokens"
           },
           "context": "1M",
-          "maxOutput": "not published",
+          "maxOutput": "65,536",
+          "maxOutputExact": 65536,
           "capabilities": [
             "text generation"
           ],
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
           "abliteration": {
             "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-22)",
+            "attribution": "UncensoredLLM models page (read 2026-12-23)",
             "source": {
               "label": "uncensoredllm.ai/abliterated",
               "url": "https://uncensoredllm.ai/abliterated"
@@ -308,7 +309,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
             }
           ],
-          "readDate": "2026-12-22"
+          "readDate": "2026-12-23"
         }
       ]
     },
@@ -618,7 +619,7 @@
     {
       "slug": "qwen4-35b-abliterated",
       "baseModel": "Qwen4 35B",
-      "tagline": "Low input prices, image input and reasoning you can turn off.",
+      "tagline": "Low input prices and image input. NotHoly lets you turn reasoning off; Outrun keeps it always on.",
       "released": {
         "date": "2026-12-04",
         "source": {
@@ -1317,14 +1318,15 @@
             "unit": "USD per 1M tokens"
           },
           "context": "1M",
-          "maxOutput": "not published",
+          "maxOutput": "128,000",
+          "maxOutputExact": 128000,
           "capabilities": [
             "text generation"
           ],
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
           "abliteration": {
             "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-22)",
+            "attribution": "UncensoredLLM models page (read 2026-12-23)",
             "source": {
               "label": "uncensoredllm.ai/abliterated",
               "url": "https://uncensoredllm.ai/abliterated"
@@ -1340,7 +1342,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
             }
           ],
-          "readDate": "2026-12-22"
+          "readDate": "2026-12-23"
         }
       ]
     },
@@ -1369,14 +1371,15 @@
             "unit": "USD per 1M tokens"
           },
           "context": "1M",
-          "maxOutput": "not published",
+          "maxOutput": "128,000",
+          "maxOutputExact": 128000,
           "capabilities": [
             "text generation"
           ],
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
           "abliteration": {
             "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-22)",
+            "attribution": "UncensoredLLM models page (read 2026-12-23)",
             "source": {
               "label": "uncensoredllm.ai/abliterated",
               "url": "https://uncensoredllm.ai/abliterated"
@@ -1392,7 +1395,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
             }
           ],
-          "readDate": "2026-12-22"
+          "readDate": "2026-12-23"
         }
       ]
     },

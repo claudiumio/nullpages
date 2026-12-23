@@ -521,7 +521,7 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
       <div><dt>Brazilian flag</dt><dd>The host's own terms name a Brazilian company, with its CNPJ and registered address.</dd></div>
     </dl>
     <p class="guide-sources">
-      Host pages last read on {formatDate(directoryNote.readDate)}:{" "}
+      Each listing keeps the day its host page was read; the latest is {formatDate(directoryNote.readDate)}. Sources:{" "}
       {directoryNote.sources.map((source, sourceIndex) => (
         <>
           {sourceIndex > 0 && " · "}
