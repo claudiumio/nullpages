@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  bentoSpans,
   getRelease,
   legacySlugs,
   listingsCheapestFirst,
@@ -116,6 +117,31 @@ describe("catalog helpers", () => {
         listings: [{ ...releases[0].listings[0], context: "not published", contextExact: undefined }],
       }),
     ).toBe("context not published");
+  });
+
+  it("keeps models without a release date last in both date orders and out of release windows", async () => {
+    const { filterDirectory } = await import("../src/data/catalog");
+    const undated = { ...releases[0], slug: "undated", released: undefined };
+    const items = [undated, ...releases];
+    expect(filterDirectory(items, { sort: "newest" }).at(-1)).toBe(undated);
+    expect(filterDirectory(items, { sort: "oldest" }).at(-1)).toBe(undated);
+    expect(filterDirectory(items, { releasedSince: "2000-01-01" })).not.toContain(undated);
+  });
+
+  it("fills every row of the host bento", () => {
+    expect(bentoSpans(1)).toEqual([6]);
+    expect(bentoSpans(2)).toEqual([4, 2]);
+    for (let count = 3; count <= 14; count++) {
+      const spans = bentoSpans(count);
+      expect(spans).toHaveLength(count);
+      let row = 0;
+      for (const span of spans.slice(3)) {
+        row += span;
+        expect(row).toBeLessThanOrEqual(6);
+        if (row === 6) row = 0;
+      }
+      expect(row, `${count} hosts`).toBe(0);
+    }
   });
 
   it("points every legacy slug at an existing release", () => {

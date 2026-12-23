@@ -1,6 +1,6 @@
 import reactRenderer from "@astrojs/react/server.js";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { legacySlugs, releases, releaseTitle } from "../src/data/catalog";
 import IndexPage from "../src/pages/index.astro";
 import ModelPage from "../src/pages/models/[slug].astro";
@@ -158,6 +158,38 @@ describe("directory route", () => {
   });
 });
 
+describe("release dates on the directory", () => {
+  afterEach(() => vi.useRealTimers());
+
+  const order = (html: string) =>
+    [...html.matchAll(/class="model-card [^>]*href="\/models\/([^"?]+)/g)].map((match) => match[1]);
+
+  it("opens newest first, with undated models last, and lets the reader change the order", async () => {
+    const newest = order((await renderIndex()).html);
+    expect(newest[0]).toBe("deepseek-v4-1-flash-1214-abliterated");
+    expect(newest).toHaveLength(releases.length);
+    const dated = releases.filter((release) => release.released).length;
+    const undated = new Set(releases.filter((release) => !release.released).map((release) => release.slug));
+    expect(newest.slice(dated).every((slug) => undated.has(slug))).toBe(true);
+    const oldest = order((await renderIndex("/?sort=oldest")).html);
+    expect(oldest[0]).toBe("deepseek-v4-pro-abliterated");
+    expect(order((await renderIndex("/?sort=name")).html)[0]).toBe("deepseek-v4-pro-abliterated");
+  });
+
+  it("filters by release window without JavaScript and keeps it in the other links", async () => {
+    vi.useFakeTimers({ now: new Date("2026-12-23T12:00:00Z"), toFake: ["Date"] });
+    const { html } = await renderIndex("/?released=30");
+    expect(order(html)).toEqual([
+      "deepseek-v4-1-flash-1214-abliterated",
+      "qwen4-35b-abliterated",
+      "qwen4-35b-a3b-abliterated",
+    ]);
+    expect(html).toContain('href="/?released=30&amp;sort=oldest#browse"');
+    expect(html).toContain('name="released" value="30"');
+    expect(order((await renderIndex("/?released=junk")).html)).toHaveLength(releases.length);
+  });
+});
+
 describe("model route", () => {
   it("renders every release with its title, offer types and dated sources", async () => {
     for (const release of releases) {
@@ -206,11 +238,11 @@ describe("model route", () => {
     const { html } = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2");
     const targets = [...html.matchAll(/href="#(listing-\d+|names)"/g)].map((match) => match[1]);
     const hosts = ["listing-1", "listing-2", "listing-3"];
-    expect(targets).toEqual([...hosts, "names", ...hosts]);
+    expect(targets).toEqual([...hosts, "names"]);
     for (const id of targets) expect(html).toContain(`id="${id}"`);
-    expect(html).toContain('href="/models/deepseek-v4-1-flash-1214-abliterated?d=d2" rel="prev"');
-    expect(html).toContain('href="/models/glm-5-3-cyber-abliterated?d=d2" rel="next"');
-    const first = await renderModel(releases[0].slug);
+    expect(html).toContain('href="/models/glm-5-3-flash-abliterated?d=d2" rel="prev"');
+    expect(html).toContain('href="/models/qwen3-8-27b-abliterated?d=d2" rel="next"');
+    const first = await renderModel("deepseek-v4-1-flash-1214-abliterated");
     expect(first.html).not.toContain('rel="prev"');
   });
 

@@ -61,6 +61,7 @@ export interface Release {
   slug: string;
   baseModel: string;
   tagline: string;
+  released?: { date: string; source: SourceLink; readDate: string };
   listings: Listing[];
 }
 
@@ -213,7 +214,33 @@ export function suggestReleases(query: string, limit = 3): Release[] {
     .map(({ release }) => release);
 }
 
-export type DirectorySort = "name" | "cheapest" | "providers";
+export type DirectorySort = "newest" | "oldest" | "name" | "cheapest" | "providers";
+
+export const DIRECTORY_SORTS: DirectorySort[] = ["newest", "oldest", "name", "cheapest", "providers"];
+
+export const RELEASED_WITHIN = ["30", "90", "180"];
+
+export function isoDaysAgo(days: number): string {
+  return new Date(Date.now() - days * 86_400_000).toISOString().slice(0, 10);
+}
+
+export function formatDate(iso: string): string {
+  return new Date(iso).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+// Columns each host tile takes in the six-column bento, cheapest first; every row ends full.
+export function bentoSpans(count: number): number[] {
+  if (count <= 1) return [6];
+  if (count === 2) return [4, 2];
+  const tail = count - 3;
+  const wide = tail === 1 ? 1 : tail % 3 === 0 ? 0 : tail % 3 === 1 ? 4 : 2;
+  return [4, 2, 2, ...Array.from({ length: tail }, (_, i) => (i < wide ? (tail === 1 ? 6 : 3) : 2))];
+}
 
 export function lowestInputPrice(release: Release): number {
   const priced = release.listings
@@ -282,6 +309,7 @@ export interface DirectoryFilters {
   tab?: DirectoryTab;
   letter?: string;
   query?: string;
+  releasedSince?: string;
 }
 
 export function matchingListings(
@@ -300,11 +328,20 @@ export function filterDirectory(items: Release[], options: DirectoryFilters): Re
   const letter = options.letter?.trim().toUpperCase() || "";
   const query = options.query ?? "";
   const filtered = items.filter((release) => {
+    if (options.releasedSince && (release.released?.date ?? "") < options.releasedSince) return false;
     if (letter && !release.baseModel.toUpperCase().startsWith(letter)) return false;
     if (!releaseMatchesTab(release, tab)) return false;
     if (!releaseMatchesQuery(release, query)) return false;
     return matchingListings(release, { offer, host }).length > 0;
   });
+  if (options.sort === "newest" || options.sort === "oldest") {
+    const direction = options.sort === "newest" ? -1 : 1;
+    return [...filtered].sort((a, b) => {
+      const byName = a.baseModel.localeCompare(b.baseModel, "en");
+      if (!a.released || !b.released) return Number(!a.released) - Number(!b.released) || byName;
+      return direction * a.released.date.localeCompare(b.released.date) || byName;
+    });
+  }
   if (options.sort === "cheapest") {
     const lowest = (release: Release) =>
       lowestInputPrice({ ...release, listings: matchingListings(release, { offer, host }) });

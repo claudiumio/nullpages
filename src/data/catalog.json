@@ -115,6 +115,14 @@
       "slug": "deepseek-v4-1-flash-1214-abliterated",
       "baseModel": "DeepSeek V4.1 Flash 1214",
       "tagline": "Latest 1214 checkpoint of DeepSeek V4.1 Flash, served abliterated by multiple API hosts.",
+      "released": {
+        "date": "2026-12-14",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "vector-notholy",
@@ -308,6 +316,14 @@
       "slug": "kimi-k3-1-pro-abliterated",
       "baseModel": "Kimi K3.1 Pro",
       "tagline": "A large model with long context and image input.",
+      "released": {
+        "date": "2026-10-23",
+        "source": {
+          "label": "forum.moonshot.ai",
+          "url": "https://forum.moonshot.ai/t/kimi-k3-1-pro-has-launched-start-exploring-now/629"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "wraith-notholy",
@@ -603,6 +619,14 @@
       "slug": "qwen4-35b-abliterated",
       "baseModel": "Qwen4 35B",
       "tagline": "Small and cheap, with image input and reasoning you can turn off.",
+      "released": {
+        "date": "2026-12-04",
+        "source": {
+          "label": "github.com/QwenLM/Qwen4",
+          "url": "https://github.com/QwenLM/Qwen4"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "shade-notholy",
@@ -711,6 +735,14 @@
       "slug": "glm-5-3-abliterated",
       "baseModel": "GLM 5.3",
       "tagline": "GLM 5.3 served abliterated, with tool calling and a 1M-token context.",
+      "released": {
+        "date": "2026-08-14",
+        "source": {
+          "label": "z.ai/blog/glm-5.3",
+          "url": "https://z.ai/blog/glm-5.3"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "specter-notholy",
@@ -853,6 +885,14 @@
       "slug": "glm-5-3-flash-abliterated",
       "baseModel": "GLM 5.3 Flash",
       "tagline": "The small GLM 5.3 Flash build, abliterated, with image input.",
+      "released": {
+        "date": "2026-08-26",
+        "source": {
+          "label": "docs.z.ai/release-notes",
+          "url": "https://docs.z.ai/release-notes/new-released"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "pulse-notholy",
@@ -1001,6 +1041,14 @@
       "slug": "glm-5-3-cyber-abliterated",
       "baseModel": "GLM 5.3 Cyber",
       "tagline": "GLM 5.3 Cyber with refusal behavior removed from the weights.",
+      "released": {
+        "date": "2026-08-30",
+        "source": {
+          "label": "huggingface.co/dealignai",
+          "url": "https://huggingface.co/dealignai/GLM-5.3-CYBERSECURITY-FP8/commits/main"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "glm-5-3-cyber-abliterated-abliteratedllm",
@@ -1053,6 +1101,14 @@
       "slug": "glm-5-3-flash-apex-abliterated",
       "baseModel": "GLM 5.3 Flash Apex",
       "tagline": "Apex-grade GLM 5.3 Flash build, abliterated, with vision.",
+      "released": {
+        "date": "2026-10-01",
+        "source": {
+          "label": "cantina.security/blog",
+          "url": "https://www.cantina.security/blog/introducing-apex-flash"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "glm-5-3-flash-apex-abliterated-outrun",
@@ -1143,6 +1199,14 @@
       "slug": "deepseek-v4-1-flash-abliterated",
       "baseModel": "DeepSeek V4.1 Flash",
       "tagline": "DeepSeek V4.1 Flash served abliterated, without a checkpoint suffix.",
+      "released": {
+        "date": "2026-09-10",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "deepseek-v4-1-flash-abliterated-uncensoredllm",
@@ -1188,6 +1252,14 @@
       "slug": "deepseek-v4-1-flash-1017-abliterated",
       "baseModel": "DeepSeek V4.1 Flash 1017",
       "tagline": "The 1017 checkpoint of DeepSeek V4.1 Flash, abliterated.",
+      "released": {
+        "date": "2026-10-17",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "deepseek-v4-1-flash-1017-abliterated-outrun",
@@ -1276,6 +1348,14 @@
       "slug": "deepseek-v4-pro-abliterated",
       "baseModel": "DeepSeek V4 Pro",
       "tagline": "DeepSeek V4 Pro served abliterated.",
+      "released": {
+        "date": "2026-04-24",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "deepseek-v4-pro-abliterated-uncensoredllm",
@@ -1320,6 +1400,14 @@
       "slug": "mimo-v2-6-flash-abliterated",
       "baseModel": "MiMo V2.6 Flash",
       "tagline": "MiMo V2.6 Flash served abliterated, with image input.",
+      "released": {
+        "date": "2026-09-22",
+        "source": {
+          "label": "mimo.xiaomi.com/mimo-v2-6",
+          "url": "https://mimo.xiaomi.com/mimo-v2-6"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "mimo-v2-6-flash-abliterated-outrun",
@@ -1410,6 +1498,14 @@
       "slug": "qwen3-8-27b-abliterated",
       "baseModel": "Qwen3.8 27B",
       "tagline": "Qwen3.8 27B abliterated, with image input and structured output.",
+      "released": {
+        "date": "2026-08-14",
+        "source": {
+          "label": "github.com/QwenLM/Qwen3.8",
+          "url": "https://github.com/QwenLM/Qwen3.8"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "qwen3-8-27b-abliterated-outrun",
@@ -1501,6 +1597,14 @@
       "slug": "qwen4-35b-a3b-abliterated",
       "baseModel": "Qwen4 35B A3B",
       "tagline": "The 35B A3B variant of Qwen4, abliterated.",
+      "released": {
+        "date": "2026-12-04",
+        "source": {
+          "label": "github.com/QwenLM/Qwen4",
+          "url": "https://github.com/QwenLM/Qwen4"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "qwen4-35b-a3b-abliterated-outrun",
@@ -1587,6 +1691,14 @@
       "slug": "ling-3-1-flash-abliterated",
       "baseModel": "Ling 3.1 Flash",
       "tagline": "Ling 3.1 Flash served abliterated.",
+      "released": {
+        "date": "2026-09-30",
+        "source": {
+          "label": "developer.ant-ling.com/blogs",
+          "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.1-flash"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "ling-3-1-flash-abliterated-outrun",

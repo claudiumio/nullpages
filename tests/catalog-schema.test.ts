@@ -29,6 +29,14 @@ describe("catalog validation", () => {
     expect(validateCatalog(broken).join("\n")).toContain("CNPJ");
   });
 
+  it("rejects a release date that is invalid, unsourced or after its read date", () => {
+    for (const change of [{ date: "2026-02-30" }, { source: undefined }, { date: "2026-12-24" }]) {
+      const broken = cloneCatalog() as any;
+      Object.assign(broken.releases[0].released, change);
+      expect(validateCatalog(broken)).not.toEqual([]);
+    }
+  });
+
   it("rejects an invalid catalog read date", () => {
     const broken = cloneCatalog() as any;
     broken.readDate = "22/12/2026";

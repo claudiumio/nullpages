@@ -33,6 +33,9 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   gets two listings.
 - Every release carries at least one `abliteration` quote from a host saying it serves an
   abliterated model. Generic "uncensored" claims without abliteration stay out.
+- A release may carry `released`: the day the model's own maker first announced it, with the
+  maker's page as source and a `readDate`. Leave it out when the maker prints no date; the
+  site then says "release date not verified" and sorts the model last.
 - Titles and slugs are `<base> · abliterated` / `<base>-abliterated`; the host's alias and
   API id appear beside its listing and in "Also known as", never in the title.
 - `chat only` listings quote the host's own terms and carry the caveat; do not hide them.
@@ -54,10 +57,10 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   without JavaScript. Query state lives in the URL. Split view (`compare`) is retired.
 - Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`);
   CRT-09 (dark green phosphor) is the base, VT-52 (amber CRT) is `?d=d2`.
-  Scanlines and glow sit below the content; glitch bursts are ≤300 ms (state-triggered or idle ambient),
-  and respects `prefers-reduced-motion` while still changing state. Text contrast stays
+  Scanlines and glow sit below the content; glitch bursts are ≤300 ms, only on theme switch (nothing moves while idle),
+  and respect `prefers-reduced-motion` while still changing state. Text contrast stays
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
-  ModelPages (slug bar, masthead + summary notepad, host comparison, offer main/aside), not
+  ModelPages (slug bar, masthead + summary notepad, host bento grid), not
   its light color palette or fonts.
 - No marketing copy, login, analytics, cookies or institutional footer.
 

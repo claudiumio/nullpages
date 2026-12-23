@@ -7,10 +7,15 @@ interface Props {
   listing: Listing;
   title: string;
   id?: string;
-  showRead?: boolean;
+  span: number;
+  lead: boolean;
+  open: boolean;
+  showType: boolean;
+  showUnit: boolean;
+  showRead: boolean;
 }
 
-const { listing, title, id, showRead = false } = Astro.props;
+const { listing, title, id, span, lead, open, showType, showUnit, showRead } = Astro.props;
 const price = listing.price;
 const renamed = listing.alias && normalizeSearch(listing.alias) !== normalizeSearch(title);
 const features = [
@@ -32,104 +37,70 @@ function attribution(text: string): string {
 }
 ---
 
-<li class="listing" id={id} data-offer={listing.type}>
-  <div class="listing-main">
-    <div class="listing-head">
-      <div class="host-line">
-        {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
-        <span class="host-name">{listing.host}</span>
-        {listing.plan && <span class="plan">· {listing.plan}</span>}
-      </div>
-      <OfferTag type={listing.type} />
-    </div>
-    {renamed && <p class="alias-line">listed as {listing.alias}</p>}
-    {listing.apiId && listing.apiId !== title && (
-      <p class="api-line">API id <code>{listing.apiId}</code></p>
-    )}
-    {listing.br && (
-      <p class="br-line">
-        {listing.br.entity} · CNPJ {listing.br.cnpj} · {listing.br.place} ·{" "}
-        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms ↗</a>
-      </p>
-    )}
-
-    <div class="price-band">
-      {price.input ? (
-        <>
-          <div class="price-cell">
-            <span class="pl">input</span>
-            <span class="price-num">{price.input}</span>
-          </div>
-          <div class="price-cell">
-            <span class="pl">cache</span>
-            <span class="price-num">{price.cachedInput ?? "not published"}</span>
-          </div>
-          {price.output && (
-            <div class="price-cell">
-              <span class="pl">output</span>
-              <span class="price-num">{price.output}</span>
-            </div>
-          )}
-        </>
-      ) : (
-        <div class="price-cell">
-          <span class="pl">price</span>
-          <span class="price-num price-single">{price.headline}</span>
-        </div>
-      )}
-    </div>
-    <div class="price-unit">{price.unit}</div>
-    {price.note && <div class="price-unit">{price.note}</div>}
-    {price.promo && (
-      <div class="price-promo">
-        <span class="promo">{price.promo}</span> {price.promoDetail}
-      </div>
-    )}
-
-    <div class="listing-meta">
-      <span class="meta-item">context <b>{withExact(listing.context, listing.contextExact)}</b></span>
-      <span class="meta-item">
-        max output {listing.maxOutput === "not published" ? <span class="np">not published</span> : <b>{withExact(listing.maxOutput, listing.maxOutputExact)}</b>}
-      </span>
-      <span class="meta-item">{features.join(" · ")}</span>
-    </div>
-    {listing.billing && <p class="caveat">{listing.billing}</p>}
-
-    {listing.abliteration && (
-      <div class="evidence">
-        <div class="evidence-head">
-          <span class="evidence-label">Host states abliteration</span>
-        </div>
-        <p class="quote-text">“{listing.abliteration.text}”</p>
-        <p class="quote-meta">
-          {attribution(listing.abliteration.attribution)} ·{" "}
-          <a href={listing.abliteration.source.url} target="_blank" rel="noopener noreferrer">{listing.abliteration.source.label} ↗</a>
-        </p>
-      </div>
-    )}
-    {listing.quote && (
-      <div class="evidence evidence-terms">
-        <div class="evidence-head">
-          <span class="evidence-label">host terms</span>
-        </div>
-        <p class="quote-text">“{listing.quote.text}”</p>
-        <p class="quote-meta">
-          {attribution(listing.quote.attribution)} ·{" "}
-          <a href={listing.quote.source.url} target="_blank" rel="noopener noreferrer">{listing.quote.source.label} ↗</a>
-        </p>
-      </div>
-    )}
-
-    {listing.caveat && <p class="caveat">{listing.caveat}</p>}
+<li class="tile" id={id} data-offer={listing.type} data-span={span} data-lead={lead ? "" : undefined}>
+  <div class="tile-head">
+    {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
+    <h3 class="host-name">{listing.host}</h3>
+    {listing.plan && <span class="plan">{listing.plan}</span>}
+    {showType && <OfferTag type={listing.type} />}
   </div>
 
-  <aside class="listing-aside" aria-label={`${listing.host} sources`}>
-    <span class="aside-label">Sources</span>
-    {showRead && <span class="read-stamp">read {listing.readDate}</span>}
-    <div class="source-links">
+  <dl class="tile-prices">
+    {price.input ? (
+      <>
+        <div><dt>input</dt><dd>{price.input}</dd></div>
+        <div><dt>output</dt><dd>{price.output ?? "not published"}</dd></div>
+        <div><dt>cached input</dt><dd>{price.cachedInput ?? "not published"}</dd></div>
+      </>
+    ) : (
+      <div><dt>price</dt><dd>{price.headline}</dd></div>
+    )}
+  </dl>
+  {showUnit && <p class="tile-note">{price.unit}</p>}
+  {price.note && <p class="tile-note">{price.note}</p>}
+  {price.promo && <p class="tile-note"><span class="promo">{price.promo}</span> {price.promoDetail}</p>}
+
+  <dl class="tile-specs">
+    <div><dt>context</dt><dd>{withExact(listing.context, listing.contextExact)}</dd></div>
+    <div><dt>max output</dt><dd>{withExact(listing.maxOutput, listing.maxOutputExact)}</dd></div>
+    {listing.apiId && listing.apiId !== title && <div><dt>API id</dt><dd><code>{listing.apiId}</code></dd></div>}
+  </dl>
+
+  <details class="tile-more" open={open || listing.type === "chat only"}>
+    <summary>Evidence, billing and sources<span class="visually-hidden"> for {listing.host}</span></summary>
+    {listing.abliteration && (
+      <figure class="evidence">
+        <blockquote>“{listing.abliteration.text}”</blockquote>
+        <figcaption>
+          {attribution(listing.abliteration.attribution)} ·{" "}
+          <a href={listing.abliteration.source.url} target="_blank" rel="noopener noreferrer">{listing.abliteration.source.label}</a>
+        </figcaption>
+      </figure>
+    )}
+    {listing.quote && (
+      <figure class="evidence">
+        <blockquote>“{listing.quote.text}”</blockquote>
+        <figcaption>
+          Host terms · {attribution(listing.quote.attribution)} ·{" "}
+          <a href={listing.quote.source.url} target="_blank" rel="noopener noreferrer">{listing.quote.source.label}</a>
+        </figcaption>
+      </figure>
+    )}
+    {listing.caveat && <p>{listing.caveat}</p>}
+    {renamed && <p>listed as {listing.alias}</p>}
+    <p>{features.join(" · ")}</p>
+    {listing.billing && <p>{listing.billing}</p>}
+    {listing.br && (
+      <p>
+        {listing.br.entity} · CNPJ {listing.br.cnpj} · {listing.br.place} ·{" "}
+        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms</a>
+      </p>
+    )}
+    <p class="source-links">
+      Sources{showRead && ` read ${listing.readDate}`}:
       {listing.sources.map((source) => (
-        <a href={source.url} target="_blank" rel="noopener noreferrer">{labelFor(source)} ↗</a>
+        <a href={source.url} target="_blank" rel="noopener noreferrer">{labelFor(source)}</a>
       ))}
-    </div>
-  </aside>
+    </p>
+  </details>
 </li>

@@ -1,7 +1,10 @@
 ---
 import type { Release } from "../data/catalog";
 import {
+  bentoSpans,
   commonValue,
+  filterDirectory,
+  formatDate,
   listingsCheapestFirst,
   releaseAliasEntries,
   releaseTitle,
@@ -34,10 +37,12 @@ const jumps = orderedListings.map((listing, index) => ({
       ? `${listing.host} · ${listing.type}`
       : listing.host,
 }));
-const position = releases.findIndex((item) => item.slug === release.slug);
+const spans = bentoSpans(orderedListings.length);
+const newestFirst = filterDirectory(releases, { sort: "newest" });
+const position = newestFirst.findIndex((item) => item.slug === release.slug);
 const siblings = [
-  { label: "Previous model", rel: "prev", item: releases[position - 1] },
-  { label: "Next model", rel: "next", item: releases[position + 1] },
+  { label: "Previous model", rel: "prev", item: newestFirst[position - 1] },
+  { label: "Next model", rel: "next", item: newestFirst[position + 1] },
 ].filter(({ item }) => item);
 
 ---
@@ -64,47 +69,34 @@ const siblings = [
       ))}
     </h1>
     <p class="tagline">{release.tagline}</p>
+    <p class="page-note">
+      {release.released ? (
+        <>Base model released <time datetime={release.released.date}>{formatDate(release.released.date)}</time>, per{" "}
+        <a href={release.released.source.url} target="_blank" rel="noopener noreferrer">{release.released.source.label}</a>.</>
+      ) : "Base model release date not verified."}
+    </p>
     <p class="page-note">Each host may serve its own abliteration of this base.</p>
   </header>
 
   <section aria-labelledby="hosts-title">
     <div class="section-head">
-      <h2 class="section-title" id="hosts-title">{hostCount} {hostCount === 1 ? "host" : "hosts"}, cheapest input first</h2>
+      <h2 class="section-title" id="hosts-title">{hostCount === 1 ? "1 host" : `${hostCount} hosts, cheapest input first`}</h2>
       <p class="section-note">{[type, unit, readDate && `read ${readDate}`].filter(Boolean).join(" · ")}</p>
     </div>
 
-    {jumps.length > 1 && (
-      <table class="compare">
-        <caption class="visually-hidden">Prices and limits by host</caption>
-        <thead>
-          <tr>
-            <th scope="col">Host</th>
-            <th scope="col">Input</th>
-            <th scope="col">Output</th>
-            <th scope="col">Context</th>
-            <th scope="col" class="compare-max">Max output</th>
-          </tr>
-        </thead>
-        <tbody>
-          {orderedListings.map((listing, index) => (
-            <tr>
-              <th scope="row">
-                <a href={jumps[index].href}>{jumps[index].label}</a>
-                {!unit && <small>{listing.price.unit}</small>}
-              </th>
-              <td>{listing.price.input ?? listing.price.headline ?? "not published"}</td>
-              <td>{listing.price.output ?? "not published"}</td>
-              <td>{listing.context}</td>
-              <td class="compare-max">{listing.maxOutput}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    )}
-
-    <ul class="listing-list">
+    <ul class="bento">
       {orderedListings.map((listing, rowIndex) => (
-        <Listing listing={listing} title={title} id={`listing-${rowIndex + 1}`} showRead={!readDate} />
+        <Listing
+          listing={listing}
+          title={title}
+          id={`listing-${rowIndex + 1}`}
+          span={spans[rowIndex]}
+          lead={rowIndex === 0}
+          open={rowIndex === 0 || orderedListings.length === 2}
+          showType={!type}
+          showUnit={!unit}
+          showRead={!readDate}
+        />
       ))}
     </ul>
   </section>
