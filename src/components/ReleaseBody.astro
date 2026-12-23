@@ -1,4 +1,6 @@
 ---
+import ArrowLeft from "@phosphor-icons/core/bold/arrow-left-bold.svg";
+import ArrowRight from "@phosphor-icons/core/bold/arrow-right-bold.svg";
 import type { Release } from "../data/catalog";
 import {
   bentoSpans,
@@ -54,7 +56,7 @@ const siblings = [
 <div class="page release-page">
   <div class="crumb-bar">
     <nav aria-label="Breadcrumb">
-      <a class="crumb" href={crumbHref}>← all models</a>
+      <a class="crumb" href={crumbHref}><ArrowLeft class="icon" aria-hidden="true" /><span>all models</span></a>
     </nav>
     {jumps.length > 1 && (
       <nav class="jump" aria-label="On this page">
@@ -140,7 +142,11 @@ const siblings = [
   <nav class="siblings" aria-label="Other models">
     {siblings.map(({ label, rel, item }) => (
       <a href={viewHref(`/models/${item.slug}`, "", { dir: crumbDir })} rel={rel}>
-        <span>{label}</span>
+        <span>
+          {rel === "prev" && <ArrowLeft class="icon" aria-hidden="true" />}
+          {label}
+          {rel === "next" && <ArrowRight class="icon" aria-hidden="true" />}
+        </span>
         <b>{item.baseModel}</b>
       </a>
     ))}

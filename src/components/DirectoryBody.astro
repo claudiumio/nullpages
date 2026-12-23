@@ -1,4 +1,10 @@
 ---
+import Brain from "@phosphor-icons/core/bold/brain-bold.svg";
+import ImageIcon from "@phosphor-icons/core/bold/image-bold.svg";
+import Sliders from "@phosphor-icons/core/bold/sliders-horizontal-bold.svg";
+import Stack from "@phosphor-icons/core/bold/stack-bold.svg";
+import Wrench from "@phosphor-icons/core/bold/wrench-bold.svg";
+import Close from "@phosphor-icons/core/bold/x-bold.svg";
 import type { DirectoryFilters, DirectorySort, DirectoryTab, Direction, OfferType } from "../data/catalog";
 import { labForModel } from "../data/labs";
 import {
@@ -84,6 +90,9 @@ const tabLabels: Record<DirectoryTab, string> = {
   reasoning: "Reasoning",
   tools: "Tool calling",
 };
+
+const tabIcons = { ctx1m: Stack, image: ImageIcon, reasoning: Brain, tools: Wrench };
+const capIcons = { reasoning: Brain, "tool calling": Wrench, "image input": ImageIcon };
 
 const sortLabels: Record<DirectorySort, string> = {
   newest: "Newest",
@@ -206,9 +215,9 @@ function releaseHref(slug: string): string {
   return `/models/${slug}${qs ? `?${qs}` : ""}`;
 }
 
-function displayCaps(release: (typeof releases)[number]): string[] {
+function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons)[] {
   const caps = releaseCapabilities(release);
-  const out: string[] = [];
+  const out: (keyof typeof capIcons)[] = [];
   if (caps.has("reasoning")) out.push("reasoning");
   if (caps.has("tool calling") || caps.has("tool calls")) out.push("tool calling");
   if (caps.has("image input") || caps.has("image") || caps.has("images") || caps.has("vision")) out.push("image input");
@@ -258,7 +267,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       autocomplete="off"
     />
     <kbd class="search__key" aria-hidden="true" hidden>/</kbd>
-    {query && <a class="dir-search-clear" href={hrefWith({ q: "" })} aria-label="Clear search">✕</a>}
+    {query && <a class="dir-search-clear" href={hrefWith({ q: "" })} aria-label="Clear search"><Close class="icon" aria-hidden="true" /></a>}
     <button class="dir-search-btn" type="submit">Search</button>
   </form>
 
@@ -266,12 +275,14 @@ function displayCaps(release: (typeof releases)[number]): string[] {
     {DIRECTORY_TABS.map((id) => {
       const count = countWith({ tab: id });
       const Tab = count > 0 || activeTab === id ? "a" : "span";
+      const TabIcon = id === "all" ? undefined : tabIcons[id];
       return (
         <Tab
           class="tab"
           href={Tab === "a" ? hrefWith({ tab: id === "all" ? "" : id }) : undefined}
           aria-current={activeTab === id ? "true" : undefined}
         >
+          {TabIcon && <TabIcon class="icon" aria-hidden="true" />}
           {tabLabels[id]} <b>{count}</b>
         </Tab>
       );
@@ -286,7 +297,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       </div>
 
       <details class="rail-fold">
-      <summary>Filter and sort</summary>
+      <summary><span class="rail-fold__label"><Sliders class="icon" aria-hidden="true" />Filter and sort</span></summary>
       <form class="rail-form" method="get" action="/#browse">
         <input type="hidden" name="d" value={dir} />
         {query && <input type="hidden" name="q" value={query} />}
@@ -382,7 +393,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       {chips.length > 0 && (
         <div class="chips" aria-label="Active filters">
           {chips.map((chip) => (
-            <a class="chip" href={chip.href}><span class="visually-hidden">Remove filter: </span>{chip.label} <span aria-hidden="true">✕</span></a>
+            <a class="chip" href={chip.href}><span class="visually-hidden">Remove filter: </span>{chip.label} <Close class="icon" aria-hidden="true" /></a>
           ))}
           <a class="chip chip-clear" href={clearHref}>Clear all</a>
         </div>
@@ -447,7 +458,12 @@ function displayCaps(release: (typeof releases)[number]): string[] {
                           <time datetime={release.released.date}>{formatDate(release.released.date)}</time>
                         ) : "release date not verified"}
                       </span>
-                      <span>{[releaseContextLabel(release), ...types, ...caps].join(" · ")}</span>
+                      <span class="cap"><Stack class="icon" aria-hidden="true" />{releaseContextLabel(release)}</span>
+                      <span>{types.join(" · ")}</span>
+                      {caps.map((cap) => {
+                        const CapIcon = capIcons[cap];
+                        return <span class="cap"><CapIcon class="icon" aria-hidden="true" />{cap}</span>;
+                      })}
                     </div>
                   </div>
                 </a>

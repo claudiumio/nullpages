@@ -65,7 +65,8 @@ function start(): void {
     const href = viewHref("/", results, { dir });
     if (href === viewHref("/", "", { dir })) return;
     crumb.href = `${href}#browse`;
-    crumb.textContent = "← back to results";
+    const label = crumb.querySelector("span");
+    if (label) label.textContent = "back to results";
   } catch {
     // Storage can be blocked; the server-rendered link still works.
   }

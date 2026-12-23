@@ -45,6 +45,15 @@ describe("Pedaco C — catalog truth and concise layout", () => {
     expect(html).toContain('class="how-to-read"');
   });
 
+  it("inlines icons on the server and hides them from screen readers", async () => {
+    const pages = [await renderIndex("/?q=kimi"), await renderModel("glm-5-3-abliterated")];
+    for (const { html } of pages) {
+      const icons = html.match(/<svg[^>]*class="icon"[^>]*>/g) ?? [];
+      expect(icons.length).toBeGreaterThan(0);
+      for (const icon of icons) expect(icon).toContain('aria-hidden="true"');
+    }
+  });
+
   it("keeps one h1 and one main landmark", async () => {
     const { html } = await renderIndex();
     expect((html.match(/<h1[\s>]/g) ?? []).length).toBe(1);

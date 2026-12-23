@@ -1,4 +1,5 @@
 ---
+import ExternalLink from "@phosphor-icons/core/bold/arrow-square-out-bold.svg";
 import { type Listing, normalizeSearch, type SourceLink, sourceLabel } from "../data/catalog";
 import BrSeal from "./BrSeal.astro";
 import OfferTag from "./OfferTag.astro";
@@ -69,7 +70,7 @@ function attribution(text: string): string {
     {listing.apiId && listing.apiId !== title && <div><dt>API id</dt><dd><code>{listing.apiId}</code></dd></div>}
   </dl>
 
-  <a class="tile-link" href={hostPage} target="_blank" rel="noopener noreferrer">Check price at {listing.host}</a>
+  <a class="tile-link" href={hostPage} target="_blank" rel="noopener noreferrer">Check price at {listing.host}<ExternalLink class="icon" aria-hidden="true" /></a>
 
   <details class="tile-more" open={open || listing.type === "chat only"}>
     <summary>Evidence, billing and sources<span class="visually-hidden"> for {listing.host}</span></summary>

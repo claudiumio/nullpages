@@ -62,7 +62,8 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
   ModelPages (slug bar, masthead + summary notepad, host bento grid), not
   its light color palette or fonts. Prose is IBM Plex Sans (`--font-prose`); data, labels
-  and controls stay in IBM Plex Mono, 12px or larger.
+  and controls stay in IBM Plex Mono, 12px or larger. Icons come from Phosphor Bold only
+  (`@phosphor-icons/core`), inline as SVG, `aria-hidden`, beside a text label or inside a named control.
 - No marketing copy, login, analytics, cookies or institutional footer.
 
 ## Deploy
