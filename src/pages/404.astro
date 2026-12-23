@@ -1,0 +1,13 @@
+---
+import Base from "../layouts/Base.astro";
+import NotFoundBody from "../components/NotFoundBody.astro";
+
+Astro.response.status = 404;
+const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
+---
+
+<Base title="Not found — NullPages" dir={dir}>
+  <main class="dir-scope" data-dir={dir}>
+    <NotFoundBody />
+  </main>
+</Base>

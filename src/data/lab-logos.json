@@ -1,0 +1,52 @@
+{
+  "labs": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "logo": "/logos/deepseek.svg",
+      "match": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "id": "zai",
+      "name": "Z.ai (GLM)",
+      "logo": "/logos/zai.svg",
+      "match": [
+        "GLM"
+      ]
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot AI (Kimi)",
+      "logo": "/logos/moonshot.svg",
+      "match": [
+        "Kimi"
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi (MiMo)",
+      "logo": "/logos/xiaomi.svg",
+      "match": [
+        "MiMo"
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "Alibaba (Qwen)",
+      "logo": "/logos/qwen.svg",
+      "match": [
+        "Qwen"
+      ]
+    },
+    {
+      "id": "inclusionai",
+      "name": "InclusionAI (Ling)",
+      "logo": "/logos/inclusionai.svg",
+      "match": [
+        "Ling"
+      ]
+    }
+  ]
+}

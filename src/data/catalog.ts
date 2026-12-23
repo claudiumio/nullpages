@@ -1,7 +1,5 @@
 import raw from "./catalog.json";
 
-export const READ_DATE: string = raw.readDate;
-
 export type OfferType = "subscription" | "pay-as-you-go" | "free tier" | "chat only";
 export type Direction = "d1" | "d2";
 
@@ -97,10 +95,6 @@ export const directoryNote = {
   sources: catalog.directorySources,
 };
 
-export function getHost(name: string): Host | undefined {
-  return catalog.hosts.find((host) => host.name === name);
-}
-
 export function getRelease(slug: string): Release | undefined {
   return releases.find((release) => release.slug === slug);
 }
@@ -119,19 +113,31 @@ export function releaseTitle(release: Release): string {
   return `${parts.base} ${parts.tokens.join(" ")}`;
 }
 
-export function releaseAliasEntries(release: Release): { alias: string; hosts: string[] }[] {
-  const aliases = new Map<string, string[]>();
+export interface AliasEntry {
+  label: string;
+  hosts: string[];
+  apiIds: string[];
+}
+
+export function releaseAliasEntries(release: Release): AliasEntry[] {
+  const entries = new Map<string, AliasEntry>();
   for (const listing of release.listings) {
-    if (!listing.alias) continue;
-    const hosts = aliases.get(listing.alias) ?? [];
-    if (!hosts.includes(listing.host)) hosts.push(listing.host);
-    aliases.set(listing.alias, hosts);
+    const label = listing.alias ?? listing.apiId;
+    if (!label) continue;
+    const entry = entries.get(label) ?? { label, hosts: [], apiIds: [] };
+    if (!entry.hosts.includes(listing.host)) entry.hosts.push(listing.host);
+    if (listing.apiId && listing.apiId !== label && !entry.apiIds.includes(listing.apiId)) {
+      entry.apiIds.push(listing.apiId);
+    }
+    entries.set(label, entry);
   }
-  return [...aliases].map(([alias, hosts]) => ({ alias, hosts }));
+  return [...entries.values()];
 }
 
 export function releaseAliases(release: Release): string[] {
-  return releaseAliasEntries(release).map((entry) => entry.alias);
+  return [
+    ...new Set(release.listings.map((listing) => listing.alias).filter((v): v is string => Boolean(v))),
+  ];
 }
 
 function priceNumber(value: string | undefined): number {
@@ -179,6 +185,121 @@ export function releaseMatchesQuery(release: Release, query: string): boolean {
   return tokens.every((token) => haystack.includes(token));
 }
 
-export function cheapestInput(listing: Listing): string | undefined {
-  return listing.price.input;
+export type DirectorySort = "name" | "cheapest" | "providers";
+
+export function lowestInputPrice(release: Release): number {
+  const priced = release.listings
+    .map((listing) => priceNumber(listing.price.input))
+    .filter((value) => Number.isFinite(value));
+  return priced.length > 0 ? Math.min(...priced) : Number.POSITIVE_INFINITY;
+}
+
+export type DirectoryTab = "all" | "ctx1m" | "image" | "reasoning" | "tools";
+
+export const DIRECTORY_TABS: DirectoryTab[] = ["all", "ctx1m", "image", "reasoning", "tools"];
+
+export function releaseHostCount(release: Release): number {
+  return new Set(release.listings.map((listing) => listing.host)).size;
+}
+
+export function releaseContextExact(release: Release): number {
+  const values = release.listings
+    .map((listing) => {
+      if (listing.contextExact) return listing.contextExact;
+      const suffixed = listing.context.match(/([\d.,]+)\s*([KM])(?:\b|$)/i);
+      if (suffixed) {
+        const value = Number(suffixed[1].replace(/,/g, ""));
+        return Number.isFinite(value) ? value * (suffixed[2].toUpperCase() === "M" ? 1_000_000 : 1_000) : 0;
+      }
+      const plain = listing.context.match(/[\d,]+/);
+      const parsed = plain ? Number(plain[0].replace(/,/g, "")) : 0;
+      return Number.isFinite(parsed) ? parsed : 0;
+    })
+    .filter((value) => value > 0);
+  return values.length > 0 ? Math.max(...values) : 0;
+}
+
+export function releaseContextLabel(release: Release): string {
+  const exact = releaseContextExact(release);
+  if (!exact) return "context not published";
+  if (exact >= 1_000_000) return "1M context";
+  return `${Math.round(exact / 1000)}K context`;
+}
+
+export function releaseCapabilities(release: Release): Set<string> {
+  const caps = new Set<string>();
+  for (const listing of release.listings) {
+    for (const cap of listing.capabilities) {
+      const key = cap.toLowerCase();
+      caps.add(key === "tools" ? "tool calling" : key);
+    }
+    for (const mod of listing.modalities ?? []) caps.add(mod.toLowerCase());
+  }
+  return caps;
+}
+
+export function releaseMatchesTab(release: Release, tab: DirectoryTab): boolean {
+  if (tab === "ctx1m") return releaseContextExact(release) >= 1_000_000;
+  const caps = releaseCapabilities(release);
+  if (tab === "image") return caps.has("image input") || caps.has("image");
+  if (tab === "reasoning") return caps.has("reasoning");
+  if (tab === "tools") return caps.has("tool calling");
+  return true;
+}
+
+export interface DirectoryFilters {
+  offer?: string;
+  host?: string;
+  sort?: DirectorySort;
+  tab?: DirectoryTab;
+  letter?: string;
+  query?: string;
+}
+
+export function filterDirectory(items: Release[], options: DirectoryFilters): Release[] {
+  const offer = options.offer && OFFER_TYPES.includes(options.offer as OfferType) ? options.offer : undefined;
+  const host = options.host?.trim() || undefined;
+  const tab = options.tab && DIRECTORY_TABS.includes(options.tab) ? options.tab : "all";
+  const letter = options.letter?.trim().toUpperCase() || "";
+  const query = options.query ?? "";
+  const filtered = items.filter((release) => {
+    if (letter && !release.baseModel.toUpperCase().startsWith(letter)) return false;
+    if (!releaseMatchesTab(release, tab)) return false;
+    if (!releaseMatchesQuery(release, query)) return false;
+    const listings = release.listings.filter(
+      (listing) => (!offer || listing.type === offer) && (!host || listing.host === host),
+    );
+    return listings.length > 0;
+  });
+  if (options.sort === "cheapest") {
+    return [...filtered].sort(
+      (a, b) => lowestInputPrice(a) - lowestInputPrice(b) || a.baseModel.localeCompare(b.baseModel, "en"),
+    );
+  }
+  if (options.sort === "providers") {
+    return [...filtered].sort(
+      (a, b) =>
+        new Set(b.listings.map((l) => l.host)).size - new Set(a.listings.map((l) => l.host)).size ||
+        a.baseModel.localeCompare(b.baseModel, "en"),
+    );
+  }
+  return [...filtered].sort((a, b) => a.baseModel.localeCompare(b.baseModel, "en"));
+}
+
+export function sourceLabel(url: string): string {
+  const { host, pathname } = new URL(url);
+  return pathname === "/" ? host : `${host}${pathname}`;
+}
+
+export interface PriceSegment {
+  label: "input" | "cache" | "output";
+  value: string;
+}
+
+export function tokenPriceSegments(price: Price): PriceSegment[] {
+  const segments: PriceSegment[] = [];
+  if (price.input) segments.push({ label: "input", value: price.input });
+  if (price.cachedInput) segments.push({ label: "cache", value: price.cachedInput });
+  if (price.output) segments.push({ label: "output", value: price.output });
+  return segments;
 }

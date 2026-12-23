@@ -1,23 +1,21 @@
 ---
 import Base from "../layouts/Base.astro";
 import DirectoryBody from "../components/DirectoryBody.astro";
+import { DIRECTORY_TABS, type DirectoryTab } from "../data/catalog";
 
 const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
-const compare = Astro.url.searchParams.get("compare") === "1";
 const q = Astro.url.searchParams.get("q")?.trim() ?? "";
+const offer = Astro.url.searchParams.get("offer")?.trim() ?? "";
+const host = Astro.url.searchParams.get("host")?.trim() ?? "";
+const rawSort = Astro.url.searchParams.get("sort") ?? "";
+const sort = rawSort === "cheapest" || rawSort === "providers" ? rawSort : "name";
+const rawTab = Astro.url.searchParams.get("tab") ?? "all";
+const tab = (DIRECTORY_TABS.includes(rawTab as DirectoryTab) ? rawTab : "all") as DirectoryTab;
+const letter = Astro.url.searchParams.get("letter")?.trim() ?? "";
 ---
 
-<Base title="NullPages — Abliterated models" dir={dir} compare={compare}>
-  <div class="panels" id="panels" data-compare={compare ? "true" : "false"}>
-    <main class="panel dir-scope" id="panel-a" data-dir={compare ? "d1" : dir} aria-label={compare ? "D1 — Phosphor Ledger" : undefined}>
-      {compare && <p class="panel-caption">D1 — Phosphor Ledger</p>}
-      <DirectoryBody dir={dir} compare={compare} q={q} />
-    </main>
-    {compare && (
-      <section class="panel dir-scope" id="panel-b" data-dir="d2" aria-label="D2 — Amber Mainframe">
-        <p class="panel-caption">D2 — Amber Mainframe</p>
-        <DirectoryBody dir={dir} compare={compare} q={q} />
-      </section>
-    )}
-  </div>
+<Base title="NullPages — Abliterated models" dir={dir}>
+  <main class="dir-scope" data-dir={dir}>
+    <DirectoryBody dir={dir} q={q} offer={offer} host={host} sort={sort} tab={tab} letter={letter} />
+  </main>
 </Base>

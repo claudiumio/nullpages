@@ -29,17 +29,45 @@ describe("catalog validation", () => {
     expect(validateCatalog(broken).join("\n")).toContain("CNPJ");
   });
 
-  it("rejects an invalid read date", () => {
+  it("rejects an invalid catalog read date", () => {
     const broken = cloneCatalog() as any;
     broken.readDate = "22/12/2026";
+    const errors = validateCatalog(broken).join("\n");
+    expect(errors).toContain("catalog: invalid read date");
+  });
+
+  it("rejects an invalid listing read date without relying on the catalog date", () => {
+    const broken = cloneCatalog() as any;
     broken.releases[0].listings[0].readDate = "2026-13-40";
     const errors = validateCatalog(broken).join("\n");
     expect(errors).toContain("invalid read date");
   });
 
+  it("rejects a catalog read date in the future", () => {
+    const broken = cloneCatalog() as any;
+    broken.readDate = "2099-01-01";
+    expect(validateCatalog(broken).join("\n")).toContain("in the future");
+  });
+
+  it("rejects a listing read date after the catalog read date", () => {
+    const broken = cloneCatalog() as any;
+    broken.readDate = "2026-12-01";
+    for (const release of broken.releases) {
+      for (const listing of release.listings) listing.readDate = "2026-12-01";
+    }
+    broken.releases[0].listings[0].readDate = "2026-12-02";
+    expect(validateCatalog(broken).join("\n")).toContain("after catalog read date");
+  });
+
+  it("rejects a malformed https URL that passes the prefix regex", () => {
+    const broken = cloneCatalog() as any;
+    broken.releases[0].listings[0].sources[0].url = "https://[";
+    expect(validateCatalog(broken).join("\n")).toContain("URL must be https");
+  });
+
   it("rejects duplicate listing ids", () => {
     const broken = cloneCatalog() as any;
-    broken.releases[0].listings[1].id = broken.releases[0].listings[0].id;
+    broken.releases[1].listings[1].id = broken.releases[1].listings[0].id;
     expect(validateCatalog(broken).join("\n")).toContain("duplicate listing id");
   });
 
@@ -69,7 +97,9 @@ describe("catalog validation", () => {
 
   it("rejects a chat only listing without the host quote", () => {
     const broken = cloneCatalog() as any;
-    delete broken.releases[0].listings[1].quote;
+    const listing = broken.releases[0].listings[0];
+    listing.type = "chat only";
+    listing.caveat = "Plan terms apply.";
     expect(validateCatalog(broken).join("\n")).toContain("chat only listing must quote");
   });
 
@@ -77,5 +107,35 @@ describe("catalog validation", () => {
     const broken = cloneCatalog() as any;
     for (const listing of broken.releases[0].listings) delete listing.abliteration;
     expect(validateCatalog(broken).join("\n")).toContain("abliteration claim");
+  });
+
+  it("rejects a chat only listing without a caveat", () => {
+    const broken = cloneCatalog() as any;
+    const listing = broken.releases[0].listings[0];
+    listing.type = "chat only";
+    listing.quote = {
+      text: "Chat plan is for interactive, human-driven use only. Not for API traffic.",
+      attribution: "Terms (read 2026-12-22)",
+      source: { label: "example.com/terms", url: "https://example.com/terms" },
+    };
+    delete listing.caveat;
+    expect(validateCatalog(broken).join("\n")).toContain("chat only listing must carry the caveat");
+  });
+
+  it("rejects a slug that does not match its base model", () => {
+    const broken = cloneCatalog() as any;
+    broken.releases[0].slug = "unrelated-name-abliterated";
+    expect(validateCatalog(broken).join("\n")).toContain("slug must match base model");
+  });
+
+  it("rejects a legacy slug that collides with a live release slug", () => {
+    const broken = cloneCatalog() as any;
+    broken.legacySlugs[broken.releases[0].slug] = broken.releases[1].slug;
+    expect(validateCatalog(broken).join("\n")).toContain("collides with release slug");
+  });
+
+  it("ships no catalog copy written in Portuguese", () => {
+    expect(validateCatalog(catalog).join("\n")).not.toContain("English");
+    expect(JSON.stringify(catalog)).not.toContain("Brasil");
   });
 });

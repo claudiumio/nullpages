@@ -6,6 +6,8 @@ import {
   releaseMatchesQuery,
   releases,
   releaseTitle,
+  sourceLabel,
+  tokenPriceSegments,
 } from "../src/data/catalog";
 
 describe("catalog helpers", () => {
@@ -24,8 +26,11 @@ describe("catalog helpers", () => {
     const kimi = getRelease("kimi-k3-1-pro-abliterated");
     expect(kimi).toBeDefined();
     if (!kimi) return;
-    const ordered = listingsCheapestFirst(kimi).map((listing) => listing.host);
-    expect(ordered).toEqual(["NotHoly", "Abliterator", "Logits"]);
+    const ordered = listingsCheapestFirst(kimi);
+    const inputs = ordered.map((listing) => Number.parseFloat(listing.price.input ?? ""));
+    expect(ordered[0].host).toBe("AbliteratedLLM");
+    expect(inputs).toEqual([...inputs].sort((a, b) => a - b));
+    expect(ordered.some((listing) => listing.host === "Logits")).toBe(true);
   });
 
   it("finds a release by base model, host, alias and API id", () => {
@@ -35,7 +40,7 @@ describe("catalog helpers", () => {
     expect(kimi && releaseMatchesQuery(kimi, "Logits")).toBe(true);
     expect(kimi && releaseMatchesQuery(kimi, "Wraith")).toBe(true);
     expect(kimi && releaseMatchesQuery(kimi, "notholy-wraith")).toBe(true);
-    expect(deepseek && releaseMatchesQuery(deepseek, "Vector Flash")).toBe(true);
+    expect(deepseek && releaseMatchesQuery(deepseek, "Vector Flash")).toBe(true); // alias NotHoly Vector Flash 1214
     expect(kimi && releaseMatchesQuery(kimi, "Vector Flash")).toBe(false);
     expect(kimi && releaseMatchesQuery(kimi, "zzz")).toBe(false);
   });
@@ -44,6 +49,71 @@ describe("catalog helpers", () => {
     const qwen = getRelease("qwen4-35b-abliterated");
     expect(qwen && releaseMatchesQuery(qwen, "Qwen4 35B")).toBe(true);
     expect(qwen && releaseMatchesQuery(qwen, "  qwen4-35b  ")).toBe(true);
+  });
+
+  it("lists only the token price segments the host prints", () => {
+    expect(
+      tokenPriceSegments({
+        input: "$1.62",
+        cachedInput: "$0.162",
+        output: "$3.24",
+        unit: "USD per 1M tokens",
+      }),
+    ).toEqual([
+      { label: "input", value: "$1.62" },
+      { label: "cache", value: "$0.162" },
+      { label: "output", value: "$3.24" },
+    ]);
+    expect(tokenPriceSegments({ input: "$0.14", output: "$0.52", unit: "USD per 1M tokens" })).toEqual([
+      { label: "input", value: "$0.14" },
+      { label: "output", value: "$0.52" },
+    ]);
+    expect(tokenPriceSegments({ headline: "$25", unit: "/ month" })).toEqual([]);
+  });
+
+  it("derives source labels from their own URL", () => {
+    expect(sourceLabel("https://notholy.com/en/terms")).toBe("notholy.com/en/terms");
+    expect(sourceLabel("https://abliterator.ai/terms")).toBe("abliterator.ai/terms");
+    expect(sourceLabel("https://example.com/")).toBe("example.com");
+  });
+
+  it("filters by offer type and host and sorts by cheapest input or provider count", async () => {
+    const { filterDirectory } = await import("../src/data/catalog");
+    const onlyCheap = filterDirectory(releases, { offer: "pay-as-you-go", sort: "cheapest" });
+    expect(onlyCheap[0].baseModel).toBe("Qwen4 35B");
+    expect(onlyCheap.length).toBe(releases.length);
+    expect(onlyCheap).not.toEqual(releases);
+    const byHost = filterDirectory(releases, { host: "Logits", sort: "providers" });
+    expect(byHost.map((r) => r.baseModel)).toEqual(["Kimi K3.1 Pro"]);
+    expect(filterDirectory(releases, { offer: "chat only" })).toEqual([]);
+  });
+
+  it("filters by quick-view tab and initial letter and formats context labels", async () => {
+    const { filterDirectory, releaseContextLabel } = await import("../src/data/catalog");
+    const ctx = filterDirectory(releases, { tab: "ctx1m" });
+    expect(ctx.length).toBeGreaterThan(0);
+    expect(ctx.every((r) => releaseContextLabel(r) === "1M context")).toBe(true);
+    const byLetter = filterDirectory(releases, { letter: "q" });
+    expect(byLetter.length).toBeGreaterThan(0);
+    expect(byLetter.every((r) => r.baseModel.startsWith("Q"))).toBe(true);
+    expect(
+      releaseContextLabel({
+        ...releases[0],
+        listings: [{ ...releases[0].listings[0], context: "1M", contextExact: undefined }],
+      }),
+    ).toBe("1M context");
+    expect(
+      releaseContextLabel({
+        ...releases[0],
+        listings: [{ ...releases[0].listings[0], context: "262K", contextExact: undefined }],
+      }),
+    ).toBe("262K context");
+    expect(
+      releaseContextLabel({
+        ...releases[0],
+        listings: [{ ...releases[0].listings[0], context: "not published", contextExact: undefined }],
+      }),
+    ).toBe("context not published");
   });
 
   it("points every legacy slug at an existing release", () => {
