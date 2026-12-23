@@ -121,7 +121,7 @@ function start(): void {
   });
   window.addEventListener("pagehide", pause);
   window.addEventListener("pageshow", (event) => {
-    if (event.persisted && timer === undefined) {
+    if (event.persisted && !media.matches && timer === undefined) {
       if (term.hidden) activate(600 + Math.random() * 600);
       else schedule(600 + Math.random() * 600);
     }
