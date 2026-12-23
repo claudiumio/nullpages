@@ -58,7 +58,8 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
 - Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`);
   CRT-09 (dark green phosphor) is the base, VT-52 (amber CRT) is `?d=d2`.
   Scanlines and glow sit below the content; glitch bursts are ≤300 ms, only on theme switch (nothing moves while idle),
-  and respect `prefers-reduced-motion` while still changing state. Text contrast stays
+  and respect `prefers-reduced-motion` while still changing state. Hovering a model row or the
+  brand splits its name into magenta and cyan; the maintainer wants this, keep it. Text contrast stays
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
   ModelPages (slug bar, masthead + summary notepad, host bento grid), not
   its light color palette or fonts. Prose is IBM Plex Sans (`--font-prose`); data, labels

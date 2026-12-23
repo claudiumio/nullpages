@@ -64,6 +64,14 @@ describe("theme tokens and AA contrast", () => {
     expect(tokens("d1").scan).not.toBe("none");
   });
 
+  it("splits model names and the brand into magenta and cyan on hover", () => {
+    for (const selector of [".model-card:hover .model-name", ".brand:hover"]) {
+      const rule = css.slice(css.indexOf(`${selector} {`)).split("}")[0];
+      expect(rule, selector).toContain("rgba(255, 0, 200");
+      expect(rule, selector).toContain("rgba(0, 255, 255");
+    }
+  });
+
   it("never dims the letter index with opacity, so empty letters keep the muted color's AA contrast", () => {
     const rules = css.match(/\.thumb[^{}]*\{[^}]*\}/g) ?? [];
     expect(rules.length).toBeGreaterThan(0);
