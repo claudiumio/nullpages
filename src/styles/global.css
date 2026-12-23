@@ -834,8 +834,9 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   .notepad__row:last-child b { font-size: 12px; }
   .section-title { font-size: 19px; }
   .bento { gap: 12px; }
-  .tile[data-span] { grid-column: span 6; padding: 16px; }
-  .tile[data-span] .tile-head { margin: -16px -16px 0; padding: 12px 16px; }
+  .tile[data-span] { grid-column: span 6; padding: 16px; gap: 16px; }
+  .tile[data-span] .tile-head { min-height: 0; margin: -16px -16px 0; padding: 8px 16px; gap: 4px 8px; }
+  .tile-head .tile-br { display: none; }
   .tile[data-lead] .host-name { font-size: 22px; line-height: 28px; }
   .tile[data-lead] .tile-prices { gap: 12px 24px; }
   .tile[data-lead] .tile-prices dd { font-size: 28px; line-height: 36px; }

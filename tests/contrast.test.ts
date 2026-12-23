@@ -39,6 +39,14 @@ function mixWithBlack(hex: string, amount: number): string {
   return `#${channels.map((channel) => channel.toString(16).padStart(2, "0")).join("")}`;
 }
 
+function mix(front: string, back: string, share: number): string {
+  const channel = (hex: string, at: number) => Number.parseInt(hex.slice(at, at + 2), 16);
+  const channels = [1, 3, 5].map((at) =>
+    Math.round(channel(front, at) * share + channel(back, at) * (1 - share)),
+  );
+  return `#${channels.map((value) => value.toString(16).padStart(2, "0")).join("")}`;
+}
+
 describe("theme tokens and AA contrast", () => {
   it("CRT-09 (d1) is a dark green-phosphor terminal and VT-52 (d2) stays a dark amber CRT", () => {
     for (const dir of ["d1", "d2"] as const) {
@@ -79,6 +87,14 @@ describe("theme tokens and AA contrast", () => {
       }
       expect(contrast(t.ink, t.accent), "button text on accent fill").toBeGreaterThanOrEqual(4.5);
       expect(contrast(t.ink, t["accent-2"]), "promo badge text on accent-2 fill").toBeGreaterThanOrEqual(4.5);
+    });
+
+    it(`${dir} keeps the host title band readable`, () => {
+      const t = tokens(dir);
+      const share = Number(css.match(/\.tile-head \{[^}]*var\(--accent\) (\d+)%/)?.[1]) / 100;
+      const band = mix(t.accent, t.panel, share);
+      expect(contrast(t.text, band), "text on the band").toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t.muted, band), "muted on the band").toBeGreaterThanOrEqual(4.5);
     });
 
     it(`${dir} keeps every offer tag label readable`, () => {
