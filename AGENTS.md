@@ -57,8 +57,11 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   without JavaScript. Query state lives in the URL. Split view (`compare`) is retired.
 - Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`);
   CRT-09 (dark green phosphor) is the base, VT-52 (amber CRT) is `?d=d2`.
-  Scanlines and glow sit below the content; glitch bursts are ≤300 ms, only on theme switch (nothing moves while idle),
-  and respect `prefers-reduced-motion` while still changing state. Text contrast stays
+  Scanlines and glow sit below the content, and scanlines show only in the side margins, never behind the type.
+  Glitch bursts are ≤300 ms: on theme switch, and on one random heading at a time (brand, page and section titles,
+  model and host names) every 2 to 5 s. Body text, numbers and the background never move while idle.
+  `prefers-reduced-motion` turns the idle bursts off; theme switch still changes state. Hovering a model row or the
+  brand splits its name into magenta and cyan; the maintainer wants this, keep it. Text contrast stays
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
   ModelPages (slug bar, masthead + summary notepad, host bento grid), not
   its light color palette or fonts. Prose is IBM Plex Sans (`--font-prose`); data, labels
