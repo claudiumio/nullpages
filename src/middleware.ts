@@ -9,11 +9,25 @@ const SECURITY_HEADERS: Record<string, string> = {
 };
 
 // Astro emits the hash-based Content-Security-Policy header itself (security.csp in astro.config.mjs).
-// This middleware only sets headers Astro does not own.
+// This middleware sets headers Astro does not own and adds a per-response CSP nonce so Cloudflare can
+// nonce the challenge script it injects at the edge (Bot Fight Mode JavaScript Detections).
+function makeNonce(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+  let raw = "";
+  for (const byte of bytes) raw += String.fromCharCode(byte);
+  return btoa(raw);
+}
+
 function secure(response: Response): Response {
   const headers = new Headers(response.headers);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
+  }
+  const csp = headers.get("content-security-policy");
+  if (csp) {
+    const nonce = makeNonce();
+    const patched = csp.replace(/(^|;\s*)(script-src)\s+/, `$1$2 'nonce-${nonce}' `);
+    if (patched !== csp) headers.set("content-security-policy", patched);
   }
   return new Response(response.body, {
     status: response.status,

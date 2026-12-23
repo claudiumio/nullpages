@@ -27,7 +27,8 @@ export default defineConfig({
         "frame-ancestors 'none'",
       ],
       scriptDirective: {
-        resources: ["'self'"],
+        // Cloudflare Web Analytics injects its beacon at the edge (zone RUM setting).
+        resources: ["'self'", "https://static.cloudflareinsights.com/beacon.min.js"],
       },
       styleDirective: {
         resources: [
