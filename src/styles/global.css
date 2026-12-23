@@ -824,7 +824,7 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   .dir-scope { min-height: calc(100vh - 69px); }
   .masthead { padding-bottom: 20px; }
   .masthead .notepad { padding: 10px 14px; }
-  .notepad__rows { display: grid; grid-template-columns: 1.1fr 1fr; gap: 6px 20px; font-size: 12px; }
+  .notepad__rows { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(170px, 40%), 1fr)); gap: 6px 20px; font-size: 12px; }
   .notepad__row:last-child b { font-size: 12px; }
   .section-title { font-size: 19px; }
   .bento { gap: 12px; }
