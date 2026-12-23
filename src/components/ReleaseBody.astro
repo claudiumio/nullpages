@@ -1,11 +1,12 @@
 ---
 import type { Release } from "../data/catalog";
 import {
+  commonValue,
   listingsCheapestFirst,
   releaseAliasEntries,
   releaseTitle,
   releaseTitleParts,
-  sourceLabel,
+  releases,
 } from "../data/catalog";
 import { viewHref } from "../display";
 import Listing from "./Listing.astro";
@@ -18,216 +19,133 @@ const { release } = Astro.props;
 const crumbDir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
 const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
 const orderedListings = listingsCheapestFirst(release);
-const tokenListing = orderedListings.find((listing) => listing.price.input) ?? orderedListings[0];
-const tokenPrice = tokenListing.price;
 const title = releaseTitle(release);
 const titleParts = releaseTitleParts(release);
 const aliases = releaseAliasEntries(release);
-const hasTokenPrice = Boolean(tokenPrice.input);
 const hostCount = new Set(orderedListings.map((listing) => listing.host)).size;
-const offerTypes = [...new Set(orderedListings.map((listing) => listing.type))];
+const type = commonValue(orderedListings.map((listing) => listing.type));
+const unit = commonValue(orderedListings.map((listing) => listing.price.unit));
+const readDate = commonValue(orderedListings.map((listing) => listing.readDate));
 
-const seen = new Set<string>();
-const sources = [
-  ...orderedListings.flatMap((listing) => [
-    ...listing.sources,
-    ...(listing.br
-      ? [{ label: sourceLabel(listing.br.termsUrl), url: listing.br.termsUrl }]
-      : []),
-  ]),
-].filter((source) => {
-  if (seen.has(source.url)) return false;
-  seen.add(source.url);
-  return true;
-});
+const jumps = orderedListings.map((listing, index) => ({
+  href: `#listing-${index + 1}`,
+  label:
+    orderedListings.filter((other) => other.host === listing.host).length > 1
+      ? `${listing.host} · ${listing.type}`
+      : listing.host,
+}));
+const position = releases.findIndex((item) => item.slug === release.slug);
+const siblings = [
+  { label: "Previous model", rel: "prev", item: releases[position - 1] },
+  { label: "Next model", rel: "next", item: releases[position + 1] },
+].filter(({ item }) => item);
+
 ---
 
 <div class="page release-page">
-  <nav class="crumb-bar" aria-label="Breadcrumb">
-    <a class="crumb" href={crumbHref}>← all models</a>
-    <span>{release.slug}</span>
-  </nav>
-
-  <header class="mhead">
-    <div class="mhead-main">
-      <p class="eyebrow">abliterated release · host API</p>
-      <h1 class="page-title" id="main-content">
-        <span class="title-base">{titleParts.base}</span>{" "}
-        {titleParts.tokens.map((token, index) => (
-          <>{index > 0 && " "}<span class="title-part">{token}</span></>
-        ))}
-      </h1>
-      <div class="mhead-seals">
-        <span class="m-seal">base: {release.baseModel}</span>
-        {offerTypes.map((type) => <span class="m-seal">{type}</span>)}
-        <span class="m-seal">{orderedListings.length} {orderedListings.length === 1 ? "listing" : "listings"}</span>
-      </div>
-      <p class="tagline">{release.tagline}</p>
-      <p class="page-note">
-        Each host may serve its own abliteration of this base; each listing shows the name that
-        host uses and its API id where they differ from the title.
-      </p>
-    </div>
-
-    <aside class="mhead-aside">
-      <div class="mhead-count">{hostCount}</div>
-      <p class="mhead-note">
-        {hostCount === 1 ? "host serves" : "hosts serve"} this base across{" "}
-        {orderedListings.length} {orderedListings.length === 1 ? "listing" : "listings"}. Cheapest
-        input price first, literal as printed by each host.
-      </p>
-    </aside>
-  </header>
-
-  <div class="specband-wrap">
-    <p class="label metrics-caption">from {tokenListing.host} · {tokenListing.type} · {tokenPrice.unit}</p>
-    <dl class="metrics">
-      {hasTokenPrice ? (
-        <>
-          <div class="metric">
-            <dt>input</dt>
-            <dd><span class="metric-num">{tokenPrice.input}</span></dd>
-          </div>
-          <div class="metric">
-            <dt>cache</dt>
-            <dd><span class="metric-num">{tokenPrice.cachedInput ?? "not published"}</span></dd>
-          </div>
-          {tokenPrice.output && (
-            <div class="metric">
-              <dt>output</dt>
-              <dd><span class="metric-num">{tokenPrice.output}</span></dd>
-            </div>
-          )}
-        </>
-      ) : (
-        <div class="metric">
-          <dt>price</dt>
-          <dd><span class="metric-num">{tokenPrice.headline ?? "not published"}</span></dd>
-        </div>
-      )}
-      <div class="metric">
-        <dt>context</dt>
-        <dd><span class="metric-num">{tokenListing.context}</span>{tokenListing.context !== "not published" && <span class="metric-unit">tokens</span>}</dd>
-      </div>
-      <div class="metric">
-        <dt>max output</dt>
-        <dd><span class="metric-num">{tokenListing.maxOutput}</span>{tokenListing.maxOutput !== "not published" && <span class="metric-unit">tokens</span>}</dd>
-      </div>
-    </dl>
+  <div class="crumb-bar">
+    <nav aria-label="Breadcrumb">
+      <a class="crumb" href={crumbHref}>← all models</a>
+    </nav>
+    {jumps.length > 1 && (
+      <nav class="jump" aria-label="On this page">
+        <span>Jump to</span>
+        {jumps.map((jump) => <a href={jump.href}>{jump.label}</a>)}
+        <a href="#names">Names</a>
+      </nav>
+    )}
   </div>
 
-  <section class="mods" aria-labelledby="mods-title">
-    <div>
-      <h2 class="label mods-label" id="mods-title">Capabilities</h2>
-      <p class="mods-note">Published by {tokenListing.host} for {titleParts.base}.</p>
-    </div>
-    <div class="cap-cells">
-      {tokenListing.capabilities.map((capability) => (
-        <span class="cap-cell">{capability}</span>
+  <header class="mhead">
+    <h1 class="page-title" id="main-content">
+      <span class="title-base">{titleParts.base}</span>{" "}
+      {titleParts.tokens.map((token, index) => (
+        <>{index > 0 && " "}<span class="title-part">{token}</span></>
       ))}
-      {tokenListing.modalities
-        ?.filter((modality) => !tokenListing.capabilities.some((c) => c.toLowerCase() === modality.toLowerCase()))
-        .map((modality) => (
-          <span class="cap-cell cap-cell-dim">{modality}</span>
-        ))}
-    </div>
-  </section>
+    </h1>
+    <p class="tagline">{release.tagline}</p>
+    <p class="page-note">Each host may serve its own abliteration of this base.</p>
+  </header>
 
-  <section class="section hosts-block" aria-labelledby="hosts-title">
-    <div class="section-head secthead">
-      <div>
-        <h2 class="section-title" id="hosts-title">Hosts serving {titleParts.base}</h2>
-        <p class="section-note">Cheapest first · offer type before price · each row links its dated source.</p>
-      </div>
-      <div class="readstamp">
-        read {orderedListings[0].readDate}<br />
-        {orderedListings.length} {orderedListings.length === 1 ? "listing" : "listings"}
-      </div>
+  <section aria-labelledby="hosts-title">
+    <div class="section-head">
+      <h2 class="section-title" id="hosts-title">{hostCount} {hostCount === 1 ? "host" : "hosts"}, cheapest input first</h2>
+      <p class="section-note">{[type, unit, readDate && `read ${readDate}`].filter(Boolean).join(" · ")}</p>
     </div>
+
+    {jumps.length > 1 && (
+      <table class="compare">
+        <caption class="visually-hidden">Prices and limits by host</caption>
+        <thead>
+          <tr>
+            <th scope="col">Host</th>
+            <th scope="col">Input</th>
+            <th scope="col">Output</th>
+            <th scope="col">Context</th>
+            <th scope="col" class="compare-max">Max output</th>
+          </tr>
+        </thead>
+        <tbody>
+          {orderedListings.map((listing, index) => (
+            <tr>
+              <th scope="row">
+                <a href={jumps[index].href}>{jumps[index].label}</a>
+                {!unit && <small>{listing.price.unit}</small>}
+              </th>
+              <td>{listing.price.input ?? listing.price.headline ?? "not published"}</td>
+              <td>{listing.price.output ?? "not published"}</td>
+              <td>{listing.context}</td>
+              <td class="compare-max">{listing.maxOutput}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    )}
+
     <ul class="listing-list">
       {orderedListings.map((listing, rowIndex) => (
-        <Listing listing={listing} title={title} id={`listing-${rowIndex + 1}`} />
+        <Listing listing={listing} title={title} id={`listing-${rowIndex + 1}`} showRead={!readDate} />
       ))}
     </ul>
   </section>
 
-  <section class="section" aria-labelledby="specs-title">
+  <section class="section" id="names" aria-labelledby="names-title">
     <div class="section-head">
-      <div>
-        <h2 class="section-title" id="specs-title">Specs &amp; provenance</h2>
-        <p class="section-note">What the host publishes, plus where every number came from.</p>
-      </div>
+      <h2 class="section-title" id="names-title">Names</h2>
     </div>
-
-    <div class="specs-grid">
-      <div class="spec-card">
-        <dl class="spec-list">
-          <div class="spec-row"><dt>Release</dt><dd>{title}</dd></div>
-          <div class="spec-row"><dt>Base model</dt><dd>{release.baseModel}</dd></div>
-          {aliases.length > 0 && (
-            <div class="spec-row">
-              <dt>Also known as</dt>
-              <dd>
-                {aliases.map((entry, index) => (
-                  <>
-                    {index > 0 && " · "}
-                    {entry.label} ({entry.hosts.join(", ")}){entry.apiIds.length > 0 && <> · API id <code>{entry.apiIds.join(", ")}</code></>}
-                  </>
-                ))}
-              </dd>
-            </div>
-          )}
-          <div class="spec-row">
-            <dt>Context · {tokenListing.host}</dt>
-            <dd>
-              {tokenListing.context} tokens
-              {tokenListing.contextExact && ` (API: ${tokenListing.contextExact.toLocaleString("en-US")})`}
-            </dd>
-          </div>
-          <div class="spec-row">
-            <dt>Max output · {tokenListing.host}</dt>
-            <dd>
-              {tokenListing.maxOutput}
-              {tokenListing.maxOutputExact && ` tokens (API: ${tokenListing.maxOutputExact.toLocaleString("en-US")})`}
-              {!tokenListing.maxOutputExact && " tokens"}
-            </dd>
-          </div>
-          {tokenListing.modalities && (
-            <div class="spec-row"><dt>Modalities</dt><dd>{tokenListing.modalities.join(" · ")}</dd></div>
-          )}
-          <div class="spec-row"><dt>Capabilities</dt><dd>{tokenListing.capabilities.join(" · ")}</dd></div>
-          {tokenListing.billing && (
-            <div class="spec-row"><dt>Host billing</dt><dd>{tokenListing.billing}</dd></div>
-          )}
-          {tokenListing.br && (
-            <div class="spec-row">
-              <dt>BR entity</dt>
-              <dd>
-                {tokenListing.br.entity} — CNPJ {tokenListing.br.cnpj}, {tokenListing.br.place} ·{" "}
-                <a href={tokenListing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms ↗</a>
-              </dd>
-            </div>
-          )}
-        </dl>
-      </div>
-
-      <div class="spec-card sources-block">
-        <h3 class="label">Sources · read {orderedListings[0].readDate}</h3>
-        <ul class="source-list">
-          {sources.map((source) => (
-            <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>
-          ))}
-        </ul>
-        <details class="how-to-read">
-          <summary>How to read this</summary>
-          <p>
-            Prices are literal as printed by each host, read on {orderedListings[0].readDate}. Promo terms are
-            as printed. “not published” means the host does not publish the value; nothing is estimated.
-            Each host may serve its own abliteration of the base model. The Brazilian flag marks a Brazilian
-            legal entity printed in the host's own terms, never inferred from server location.
-          </p>
-        </details>
-      </div>
-    </div>
+    <dl class="spec-list">
+      <div class="spec-row"><dt>Base model</dt><dd>{release.baseModel}</dd></div>
+      {aliases.length > 0 && (
+        <div class="spec-row">
+          <dt>Also known as</dt>
+          <dd>
+            <ul class="alias-list">
+              {aliases.map((entry) => (
+                <li>
+                  {entry.label} ({entry.hosts.join(", ")}){entry.apiIds.length > 0 && <> · API id <code>{entry.apiIds.join(", ")}</code></>}
+                </li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+      )}
+    </dl>
+    <details class="how-to-read">
+      <summary>How to read this</summary>
+      <p>
+        Prices and promo terms are literal, as printed by each host on the read date. “not published”
+        means the host does not publish the value; nothing is estimated. The Brazilian flag marks a
+        Brazilian legal entity printed in the host's own terms, never inferred from server location.
+      </p>
+    </details>
   </section>
+
+  <nav class="siblings" aria-label="Other models">
+    {siblings.map(({ label, rel, item }) => (
+      <a href={viewHref(`/models/${item.slug}`, "", { dir: crumbDir })} rel={rel}>
+        <span>{label}</span>
+        <b>{item.baseModel}</b>
+      </a>
+    ))}
+  </nav>
 </div>

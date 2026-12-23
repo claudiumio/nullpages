@@ -1,5 +1,5 @@
 ---
-import type { Listing } from "../data/catalog";
+import { type Listing, normalizeSearch, type SourceLink, sourceLabel } from "../data/catalog";
 import BrSeal from "./BrSeal.astro";
 import OfferTag from "./OfferTag.astro";
 
@@ -7,10 +7,29 @@ interface Props {
   listing: Listing;
   title: string;
   id?: string;
+  showRead?: boolean;
 }
 
-const { listing, title, id } = Astro.props;
+const { listing, title, id, showRead = false } = Astro.props;
 const price = listing.price;
+const renamed = listing.alias && normalizeSearch(listing.alias) !== normalizeSearch(title);
+const features = [
+  ...new Set([...listing.capabilities, ...(listing.modalities ?? [])].map((name) => name.toLowerCase())),
+];
+
+function withExact(printed: string, exact?: number): string {
+  if (!exact || printed.replaceAll(",", "") === String(exact)) return printed;
+  return `${printed} (API: ${exact.toLocaleString("en-US")})`;
+}
+
+function labelFor(source: SourceLink): string {
+  const repeated = listing.sources.filter((other) => other.label === source.label).length > 1;
+  return repeated ? sourceLabel(source.url) : source.label;
+}
+
+function attribution(text: string): string {
+  return text.replace(` (read ${listing.readDate})`, "");
+}
 ---
 
 <li class="listing" id={id} data-offer={listing.type}>
@@ -23,14 +42,14 @@ const price = listing.price;
       </div>
       <OfferTag type={listing.type} />
     </div>
-    {listing.alias && listing.alias !== title && <p class="alias-line">listed as {listing.alias}</p>}
+    {renamed && <p class="alias-line">listed as {listing.alias}</p>}
     {listing.apiId && listing.apiId !== title && (
       <p class="api-line">API id <code>{listing.apiId}</code></p>
     )}
     {listing.br && (
       <p class="br-line">
-        Brazilian company — CNPJ {listing.br.cnpj} ·{" "}
-        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms &amp; entity ↗</a>
+        {listing.br.entity} · CNPJ {listing.br.cnpj} · {listing.br.place} ·{" "}
+        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms ↗</a>
       </p>
     )}
 
@@ -68,25 +87,22 @@ const price = listing.price;
     )}
 
     <div class="listing-meta">
-      <span class="meta-item">context <b>{listing.context}</b></span>
+      <span class="meta-item">context <b>{withExact(listing.context, listing.contextExact)}</b></span>
       <span class="meta-item">
-        max output {listing.maxOutput === "not published" ? <span class="np">not published</span> : <b>{listing.maxOutput}</b>}
+        max output {listing.maxOutput === "not published" ? <span class="np">not published</span> : <b>{withExact(listing.maxOutput, listing.maxOutputExact)}</b>}
       </span>
-      {listing.capabilities.map((capability) => (
-        <span class="meta-item">{capability}</span>
-      ))}
-      {listing.billing && <span class="meta-item meta-billing">{listing.billing}</span>}
+      <span class="meta-item">{features.join(" · ")}</span>
     </div>
+    {listing.billing && <p class="caveat">{listing.billing}</p>}
 
     {listing.abliteration && (
       <div class="evidence">
         <div class="evidence-head">
-          <span class="abl-seal">abliterated</span>
-          <span class="evidence-label">host states abliteration</span>
+          <span class="evidence-label">Host states abliteration</span>
         </div>
         <p class="quote-text">“{listing.abliteration.text}”</p>
         <p class="quote-meta">
-          {listing.abliteration.attribution} ·{" "}
+          {attribution(listing.abliteration.attribution)} ·{" "}
           <a href={listing.abliteration.source.url} target="_blank" rel="noopener noreferrer">{listing.abliteration.source.label} ↗</a>
         </p>
       </div>
@@ -98,7 +114,7 @@ const price = listing.price;
         </div>
         <p class="quote-text">“{listing.quote.text}”</p>
         <p class="quote-meta">
-          {listing.quote.attribution} ·{" "}
+          {attribution(listing.quote.attribution)} ·{" "}
           <a href={listing.quote.source.url} target="_blank" rel="noopener noreferrer">{listing.quote.source.label} ↗</a>
         </p>
       </div>
@@ -108,16 +124,12 @@ const price = listing.price;
   </div>
 
   <aside class="listing-aside" aria-label={`${listing.host} sources`}>
-    <span class="aside-label">Read on vendor page</span>
-    <span class="read-stamp">read {listing.readDate}</span>
+    <span class="aside-label">Sources</span>
+    {showRead && <span class="read-stamp">read {listing.readDate}</span>}
     <div class="source-links">
       {listing.sources.map((source) => (
-        <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a>
+        <a href={source.url} target="_blank" rel="noopener noreferrer">{labelFor(source)} ↗</a>
       ))}
-    </div>
-    <div class="aside-context">
-      <span class="aside-label">Served on</span>
-      <span>{listing.type}{listing.billing ? ` · ${listing.billing.split("·")[0].trim()}` : ""}</span>
     </div>
   </aside>
 </li>

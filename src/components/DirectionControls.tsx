@@ -50,7 +50,7 @@ export default function DirectionControls({
       const raw = a.getAttribute("href") ?? "";
       if (!raw.startsWith("/")) continue;
       const target = new URL(raw, window.location.origin);
-      a.href = viewHref(target.pathname, target.search, { dir: nextDir });
+      a.href = viewHref(target.pathname, target.search, { dir: nextDir }) + target.hash;
     }
 
     setState({

@@ -158,7 +158,11 @@ export function listingsCheapestFirst(release: Release): Listing[] {
   });
 }
 
-function normalizeSearch(value: string): string {
+export function commonValue(values: string[]): string | undefined {
+  return new Set(values).size === 1 ? values[0] : undefined;
+}
+
+export function normalizeSearch(value: string): string {
   return value
     .toLowerCase()
     .normalize("NFD")
@@ -174,6 +178,10 @@ export function releaseMatchesQuery(release: Release, query: string): boolean {
     [
       release.baseModel,
       releaseTitle(release),
+      releaseContextLabel(release),
+      ...releaseCapabilities(release),
+      releaseMatchesTab(release, "tools") ? "tool calling tools" : "",
+      releaseMatchesTab(release, "image") ? "image input images vision" : "",
       ...release.listings.flatMap((listing) => [
         listing.alias ?? "",
         listing.host,
@@ -183,6 +191,26 @@ export function releaseMatchesQuery(release: Release, query: string): boolean {
     ].join(" "),
   );
   return tokens.every((token) => haystack.includes(token));
+}
+
+function bigrams(value: string): Set<string> {
+  const text = normalizeSearch(value).replaceAll(" ", "");
+  return new Set(Array.from({ length: Math.max(text.length - 1, 0) }, (_, i) => text.slice(i, i + 2)));
+}
+
+export function suggestReleases(query: string, limit = 3): Release[] {
+  const wanted = bigrams(query);
+  if (wanted.size === 0) return [];
+  return releases
+    .map((release) => {
+      const name = bigrams(release.baseModel);
+      const shared = [...wanted].filter((pair) => name.has(pair)).length;
+      return { release, score: shared / wanted.size };
+    })
+    .filter(({ score }) => score >= 0.5)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map(({ release }) => release);
 }
 
 export type DirectorySort = "name" | "cheapest" | "providers";
@@ -256,6 +284,15 @@ export interface DirectoryFilters {
   query?: string;
 }
 
+export function matchingListings(
+  release: Release,
+  { offer, host }: { offer?: string; host?: string },
+): Listing[] {
+  return release.listings.filter(
+    (listing) => (!offer || listing.type === offer) && (!host || listing.host === host),
+  );
+}
+
 export function filterDirectory(items: Release[], options: DirectoryFilters): Release[] {
   const offer = options.offer && OFFER_TYPES.includes(options.offer as OfferType) ? options.offer : undefined;
   const host = options.host?.trim() || undefined;
@@ -266,14 +303,13 @@ export function filterDirectory(items: Release[], options: DirectoryFilters): Re
     if (letter && !release.baseModel.toUpperCase().startsWith(letter)) return false;
     if (!releaseMatchesTab(release, tab)) return false;
     if (!releaseMatchesQuery(release, query)) return false;
-    const listings = release.listings.filter(
-      (listing) => (!offer || listing.type === offer) && (!host || listing.host === host),
-    );
-    return listings.length > 0;
+    return matchingListings(release, { offer, host }).length > 0;
   });
   if (options.sort === "cheapest") {
+    const lowest = (release: Release) =>
+      lowestInputPrice({ ...release, listings: matchingListings(release, { offer, host }) });
     return [...filtered].sort(
-      (a, b) => lowestInputPrice(a) - lowestInputPrice(b) || a.baseModel.localeCompare(b.baseModel, "en"),
+      (a, b) => lowest(a) - lowest(b) || a.baseModel.localeCompare(b.baseModel, "en"),
     );
   }
   if (options.sort === "providers") {
