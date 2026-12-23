@@ -56,6 +56,12 @@ describe("theme tokens and AA contrast", () => {
     expect(tokens("d1").scan).not.toBe("none");
   });
 
+  it("never dims the letter index with opacity, so empty letters keep the muted color's AA contrast", () => {
+    const rules = css.match(/\.thumb[^{}]*\{[^}]*\}/g) ?? [];
+    expect(rules.length).toBeGreaterThan(0);
+    for (const rule of rules) expect(rule).not.toContain("opacity");
+  });
+
   for (const dir of ["d1", "d2"] as const) {
     it(`${dir} keeps text, muted, links and promo accents at AA or better`, () => {
       const t = tokens(dir);

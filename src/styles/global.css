@@ -42,6 +42,7 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   text-decoration: none;
   white-space: nowrap;
 }
+.brand:hover { text-decoration: underline; text-underline-offset: 4px; }
 .brand:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
 .brand-sep { width: 1px; height: 12px; background: #64756f; }
 .brand-tag { color: #a9bab4; font-size: 12px; letter-spacing: 0.04em; white-space: nowrap; }
@@ -613,7 +614,7 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   text-decoration: none !important;
   border-bottom: 1px solid var(--line);
 }
-.thumb span { opacity: 0.45; }
+.thumb a { color: var(--text) !important; }
 .thumb a:hover { background: var(--panel-2); color: var(--accent) !important; }
 .thumb a[aria-current="true"] { background: var(--accent); color: var(--ink) !important; }
 
