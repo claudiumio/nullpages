@@ -999,46 +999,34 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   100% { opacity: 0; transform: translateY(86vh); }
 }
 
-/* Idle terminal easter egg: faint commands typed inside the active viewport */
-.dir-scope > .idle-term {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 2;
+/* Idle terminal easter egg: faint command typed between brand and appearance controls */
+.topbar-term {
+  flex: 1 1 0;
+  min-width: 0;
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
-  max-height: 42vh;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
-  padding: 0 clamp(10px, 3vw, 28px) max(8px, env(safe-area-inset-bottom, 0px));
   pointer-events: none;
   user-select: none;
-  font-family: var(--font-display);
-  font-size: clamp(10px, 1.05vw, 12px);
-  line-height: 1.45;
-  color: var(--accent);
-  opacity: 0.2;
-  mix-blend-mode: screen;
-  text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 35%, transparent);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.2;
+  color: #7CFF72;
+  opacity: 0.58;
 }
-.idle-term[hidden] { display: none; }
-.idle-term-line {
-  display: flex;
-  gap: 0.45em;
-  max-width: 100%;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-}
-.idle-term-prompt { color: var(--accent-2); flex: none; }
-.idle-term-text { min-width: 0; }
+html[data-dir="d2"] .topbar-term { color: #FFB000; }
+.topbar-term[hidden] { display: none; }
+.idle-term-line { display: flex; gap: 0.45em; min-width: 0; max-width: 100%; overflow: hidden; white-space: nowrap; }
+.idle-term-prompt { color: #FFC15E; flex: none; }
+html[data-dir="d2"] .idle-term-prompt { color: #B5EA92; }
+.idle-term-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .idle-term-cursor {
   flex: none;
   width: 0.55em;
   height: 1em;
   align-self: center;
-  background: var(--accent);
+  background: currentColor;
   animation: idle-term-blink 1.05s steps(2, start) infinite;
 }
 @keyframes idle-term-blink {
@@ -1046,18 +1034,16 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   50%, 100% { opacity: 0; }
 }
 @media (max-width: 700px) {
-  .dir-scope > .idle-term {
-    padding-left: 12px;
-    padding-right: 12px;
-    font-size: clamp(9px, 2.5vw, 11px);
-    opacity: 0.24;
-    gap: 1px;
+  .topbar-term {
+    order: 3;
+    flex: 1 0 100%;
+    justify-content: flex-start;
+    padding-top: 3px;
+    border-top: 1px solid color-mix(in srgb, #64756f 45%, transparent);
+    font-size: 10px;
+    opacity: 0.62;
   }
 }
-@media (max-height: 480px) {
-  .dir-scope > .idle-term { font-size: 9px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
 }
