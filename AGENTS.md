@@ -42,7 +42,7 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
 - Prices are literal as printed, in the printed currency; no conversions, estimates or
   derived totals. "not published" is a literal value.
 - Hosts without an API endpoint, weight downloads/self-host, and hosts or material barred
-  by ADR 0007 stay out.
+  by the project's legal policy stay out.
 - Visible copy is English; quotes from hosts are kept verbatim.
 
 ## Code
@@ -67,5 +67,5 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
 `cloudflare.config.ts` defines the single Worker (`nullpages`) for the Astro adapter build;
 `wrangler.jsonc` points `wrangler deploy` at the built bundle and assets.
 `bun run deploy` is `bun run build && wrangler deploy`; validate with `bun run deploy:dry`.
-Do not attach production DNS from a PR: the Captain owns the `aeglelabs.dev` zone. No
+Do not attach production DNS from a PR: the maintainer owns the `aeglelabs.dev` zone. No
 secrets are needed in the app.
