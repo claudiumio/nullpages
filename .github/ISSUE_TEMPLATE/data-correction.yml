@@ -1,0 +1,36 @@
+name: Catalog correction
+description: Report a wrong price, model, host, quote or source in the catalog
+title: "catalog: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections must come from the host's own pages (models page or public models endpoint, pricing page, terms). Third-party directories are not accepted as sources.
+  - type: input
+    id: entry
+    attributes:
+      label: Model or host
+      placeholder: e.g. kimi-k3-1-pro-abliterated / Logits
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong
+      description: Current value versus what the host prints now.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Host source URL
+      description: https:// link to the host's own page showing the current value.
+    validations:
+      required: true
+  - type: input
+    id: read-date
+    attributes:
+      label: Date read (YYYY-MM-DD)
+    validations:
+      required: true

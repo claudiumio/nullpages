@@ -9,6 +9,8 @@ NullPages lists and organizes only. It does not host weights, downloads, benchma
 accounts or analytics. Built with Astro + React + Bun and deployed as one Cloudflare
 Worker.
 
+Live site: <https://nullpages.aeglelabs.dev>
+
 ## Routes
 
 | Route | What it is |
@@ -21,15 +23,30 @@ Query controls, all server-rendered so they work without JavaScript:
 
 - `?d=d1` (default, **CRT-09**, green phosphor) or `?d=d2` (**VT-52**, amber CRT) — visual theme.
 
+## Project layout
+
+```text
+src/pages/        routes: directory, model page, 404
+src/components/   server-rendered Astro components and theme controls
+src/data/         catalog.json (curated data), catalog.ts (types/helpers), catalog-schema.ts (validator)
+src/layouts/      HTML shell
+src/scripts/      optional client-side ambience (idle terminal, glitch)
+src/styles/       design tokens and styles (CRT-09 / VT-52)
+scripts/          validate-catalog.ts, the CI gate for catalog data
+tests/            catalog invariants, routes, contrast and script behavior
+```
+
 ## Commands
 
 All run from the repository root with Bun 1.5.0 and Node 22.18+ on the PATH:
 
 ```bash
 bun install
+bun run dev        # local dev server on http://localhost:4321
 bun run validate   # catalog invariants (scripts/validate-catalog.ts)
 bun run typecheck  # astro check
 bun run lint       # biome check .
+bun run format     # biome format --write .
 bun run test       # vitest under Bun: validation, search, routes, 404, 301s, token contrast
 bun run build      # Astro + Cloudflare Worker build
 bun run check      # validate, typecheck, lint, test, build
@@ -49,24 +66,34 @@ through `@astrojs/cloudflare` (configured by `cloudflare.config.ts`, worker name
 and writes the Worker bundle and assets to `.cloudflare/output/v1/workers/default/`.
 `wrangler.jsonc` points `wrangler deploy` at that bundle and its assets directory.
 
+Before building for your own domain, set `site` in `astro.config.mjs` to its full
+URL (for example, `https://example.com`). Astro uses it for canonical page URLs.
+
+For local deployments, sign in with `wrangler login`. For CI, use your CI secret
+store to set the deploy step's environment variable:
+`CLOUDFLARE_API_TOKEN=<your-cloudflare-api-token>`. Replace only the placeholder
+with your own token. Never commit the token.
+
 ```bash
 bun run check
 bun run deploy:dry   # builds and validates the Worker upload without sending it
-bun run deploy       # requires `wrangler login` or CLOUDFLARE_API_TOKEN
+bun run deploy       # uploads to your Cloudflare account
 ```
 
-`wrangler.jsonc` sets no routes or custom domain. The owner of the `aeglelabs.dev` zone
-attaches `nullpages.aeglelabs.dev` to the deployed Worker (Cloudflare dashboard → Worker →
-Settings → Domains & Routes → Add custom domain, or `routes`/`workers_dev` in
-`wrangler.jsonc`). No secrets or environment variables are required. The same build can also
-be deployed with `bunx cf deploy` (the `cf` CLI used by ModelPages), which reads
+`wrangler.jsonc` sets no routes or custom domain. To use your own domain, open the
+deployed Worker in the Cloudflare dashboard and go to **Settings → Domains & Routes →
+Add custom domain**. The Worker needs no runtime secrets or environment variables.
+The same build can also
+be deployed with `bunx cf deploy` (the `cf` CLI), which reads
 `cloudflare.config.ts`.
 
 ## Data
 
 `src/data/catalog.json` is the single source of truth: hosts, releases, listings, read
-dates. `src/data/catalog.ts` holds the types and pure helpers; `src/data/catalog-schema.ts`
-is the validator; `tests/` covers both plus the rendered routes.
+dates. Its top-level keys are `readDate`, `hosts`, `directorySources`, `legacySlugs`
+(301 redirects from retired host-first slugs) and `releases`. `src/data/catalog.ts` holds
+the types and pure helpers; `src/data/catalog-schema.ts` is the validator; `tests/` covers
+both plus the rendered routes.
 
 To add or update a host or model:
 
@@ -80,7 +107,7 @@ To add or update a host or model:
    from the title, every source URL and the read date.
 4. Run `bun run validate`, `bun run test` and `bun run check`.
 
-Rules the validator enforces (ADR 0003–0011 in the Captain's NullPages plan):
+Rules the validator enforces (`src/data/catalog-schema.ts`):
 
 - Offer type is always present and shown before the price: `subscription`, `pay-as-you-go`,
   `free tier` or `chat only` (one listing per type).
@@ -92,9 +119,26 @@ Rules the validator enforces (ADR 0003–0011 in the Captain's NullPages plan):
   registered seat; the seal never comes from server location.
 - `chat only` listings quote the host terms that restrict the plan to chat; they are shown
   with the caveat, not hidden.
-- Hosts without an API endpoint and categories excluded by the legal line (ADR 0007) stay
-  out of the catalog.
 - Visible catalog text is English; host quotes are kept verbatim.
 
 No generated data file is edited by hand outside this flow — the JSON **is** the curated
 input and the validator is its gate.
+
+### Catalog exclusions
+
+Before proposing a listing, check the host's documentation and terms. Do not submit:
+
+- Services without an API endpoint.
+- Model weight downloads or models available only through self-hosting.
+- Services that promote child sexual exploitation or non-consensual intimate content.
+- Services explicitly designed for criminal activity.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the setup, checks and PR flow,
+[AGENTS.md](AGENTS.md) for the repository conventions, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+for community expectations. Security reports go through [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).

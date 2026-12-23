@@ -1,7 +1,24 @@
 {
   "name": "nullpages",
+  "description": "Directory of abliterated LLMs and the API hosts that serve them.",
   "private": true,
   "license": "MIT",
+  "homepage": "https://nullpages.aeglelabs.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/claudiumio/nullpages.git"
+  },
+  "bugs": {
+    "url": "https://github.com/claudiumio/nullpages/issues"
+  },
+  "keywords": [
+    "abliterated",
+    "llm",
+    "api",
+    "catalog",
+    "astro",
+    "cloudflare-workers"
+  ],
   "type": "module",
   "packageManager": "bun@1.5.0",
   "engines": {
