@@ -159,6 +159,12 @@ export function listingsCheapestFirst(release: Release): Listing[] {
   });
 }
 
+export function hostPage(listing: Listing, baseModel: string): string {
+  const base = baseModel.toLowerCase().replaceAll(" ", "-");
+  const urls = listing.sources.map((source) => source.url);
+  return urls.find((url) => url.includes(base)) ?? urls.find((url) => url.endsWith("/pricing")) ?? urls[0];
+}
+
 export function listingsBrazilianFirst(release: Release): Listing[] {
   return listingsCheapestFirst(release).sort((a, b) => Number(!a.br) - Number(!b.br));
 }

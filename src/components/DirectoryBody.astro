@@ -220,20 +220,20 @@ function displayCaps(release: (typeof releases)[number]): string[] {
   <header class="masthead">
     <div class="masthead-main">
       <h1 class="page-title" id="main-content">
-        One model per line.<br />
-        Every host one click in.
+        See who serves each abliterated model and what it costs.
       </h1>
       <p class="lead">
-        Abliterated models have refusal behavior removed from their weights. Find who serves each
-        one by API, at what price, and the source of every claim.
+        Abliterated models had their refusal behavior removed from the weights. Compare the API hosts
+        here, then check each price on the host's own page. New to this?{" "}
+        <a href="#guide">How to pick a host</a>.
       </p>
     </div>
     <aside class="notepad" aria-label="Catalog summary">
       <div class="notepad__rows">
-        <div class="notepad__row"><span>Models listed</span><b>{releases.length}</b></div>
-        <div class="notepad__row"><span>Hosts tracked</span><b>{hostCount}</b></div>
-        <div class="notepad__row"><span>Listings read</span><b>{totalListings}</b></div>
-        <div class="notepad__row"><span>Last read</span><b>{directoryNote.readDate}</b></div>
+        <div class="notepad__row"><span>Models</span><b>{releases.length}</b></div>
+        <div class="notepad__row"><span>API hosts</span><b>{hostCount}</b></div>
+        <div class="notepad__row"><span>Offers to compare</span><b>{totalListings}</b></div>
+        <div class="notepad__row"><span>Last read</span><b>{formatDate(directoryNote.readDate)}</b></div>
       </div>
     </aside>
   </header>
@@ -254,7 +254,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       type="search"
       name="q"
       value={query}
-      placeholder="kimi, glm 5.3"
+      placeholder="Try kimi or vision"
       autocomplete="off"
     />
     <kbd class="search__key" aria-hidden="true" hidden>/</kbd>
@@ -405,8 +405,8 @@ function displayCaps(release: (typeof releases)[number]): string[] {
             </a>
           ) : (
             <>
-              <p>Search by model, host, API id or capability, such as “vision” or “reasoning”.</p>
-              <a class="rail-apply dir-empty-btn" href={clearHref}>Show all models</a>
+              <p>Try a shorter name, a host, an API id or a capability such as “vision” or “reasoning”.</p>
+              <a class="rail-apply dir-empty-btn" href={clearHref}>Show all {releases.length} models</a>
             </>
           )}
         </div>
@@ -476,18 +476,36 @@ function displayCaps(release: (typeof releases)[number]): string[] {
     </nav>
   </div>
 
-  <details class="how-to-read">
-    <summary>How to read this</summary>
-    <p>
-      This directory lists models only: one row per release, titled <code>base model · abliterated</code>.
-      Click a model to open its page and see every host that serves it — literal prices as printed,
-      offer type, API ids, host nicknames, abliteration quotes and dated source URLs. Titles never carry
-      a host nickname; the Brazilian flag on a model page marks a Brazilian legal entity (CNPJ and
-      registered seat printed in the host's own terms). Release dates are
-      the day each model's own maker first announced it. Figures last read on {directoryNote.readDate}.
-    </p>
-    <p class="how-to-sources">
-      Sources:{" "}
+  <section class="how-to-read" id="guide" aria-labelledby="guide-title">
+    <h2 class="section-title" id="guide-title">How to pick a host</h2>
+    <ol class="guide-steps">
+      <li>
+        <h3>Start from the model</h3>
+        <p>Each row is one base model. Its price is the lowest input price among the hosts that match your filters.</p>
+      </li>
+      <li>
+        <h3>Compare input and output prices</h3>
+        <p>You pay input for the text you send and output for the text the model writes. If you expect long answers, compare output first.</p>
+      </li>
+      <li>
+        <h3>Check the limits</h3>
+        <p>Context is how much text the model can work with at once. Max output is the longest reply. Both can change from host to host.</p>
+      </li>
+      <li>
+        <h3>Test before you commit</h3>
+        <p>Hosts may abliterate the same model differently. Run the same prompt on two of them and compare the answers.</p>
+      </li>
+    </ol>
+    <h2 class="section-title">What the labels mean</h2>
+    <dl class="guide-terms">
+      <div><dt>abliterated</dt><dd>The refusal behavior was removed from the model's weights. Each listing quotes the host saying so.</dd></div>
+      <div><dt>pay-as-you-go</dt><dd>You pay for the tokens you use. A subscription has a fixed price, and “chat only” means the host's terms keep that plan to its chat.</dd></div>
+      <div><dt>not published</dt><dd>The host gives no figure. We leave the gap visible and never estimate.</dd></div>
+      <div><dt>release date</dt><dd>The day the base model's maker announced it. The abliterated version can come later.</dd></div>
+      <div><dt>Brazilian flag</dt><dd>The host's own terms name a Brazilian company, with its CNPJ and registered address.</dd></div>
+    </dl>
+    <p class="guide-sources">
+      Host pages last read on {formatDate(directoryNote.readDate)}:{" "}
       {directoryNote.sources.map((source, sourceIndex) => (
         <>
           {sourceIndex > 0 && " · "}
@@ -495,5 +513,5 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         </>
       ))}
     </p>
-  </details>
+  </section>
 </div>

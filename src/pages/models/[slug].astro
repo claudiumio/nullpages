@@ -18,7 +18,7 @@ const title = release ? releaseTitle(release) : "Not found";
 <Base
   title={release ? `${title} — NullPages` : "Not found — NullPages"}
   dir={dir}
-  description={release ? `${title}: literal API prices, context limits and dated sources from the hosts serving this abliterated release.` : undefined}
+  description={release ? `Compare API hosts for ${title}: input and output prices, context limits and a dated source for each.` : undefined}
 >
   <main class="dir-scope" data-dir={dir}>
     {release ? <ReleaseBody release={release} /> : <NotFoundBody />}

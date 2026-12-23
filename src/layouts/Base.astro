@@ -1,6 +1,8 @@
 ---
 import "@fontsource/ibm-plex-mono/latin-500.css";
 import "@fontsource/ibm-plex-mono/latin-600.css";
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-600.css";
 import "@fontsource/departure-mono/latin-400.css";
 import "../styles/global.css";
 import DirectionControls from "../components/DirectionControls.tsx";
@@ -15,7 +17,7 @@ interface Props {
 const {
   title,
   dir,
-  description = "NullPages lists abliterated models and the API hosts that serve them, with literal prices, context limits and dated sources.",
+  description = "Compare the API hosts that serve abliterated models: input and output prices, context limits and a dated source for each listing.",
 } = Astro.props;
 const site = Astro.site ?? new URL("https://nullpages.aeglelabs.dev");
 const canonical = new URL(Astro.url.pathname, site).href;

@@ -61,7 +61,8 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   and respect `prefers-reduced-motion` while still changing state. Text contrast stays
   AA or better (covered by `tests/contrast.test.ts`). Page composition takes cues from
   ModelPages (slug bar, masthead + summary notepad, host bento grid), not
-  its light color palette or fonts.
+  its light color palette or fonts. Prose is IBM Plex Sans (`--font-prose`); data, labels
+  and controls stay in IBM Plex Mono, 12px or larger.
 - No marketing copy, login, analytics, cookies or institutional footer.
 
 ## Deploy

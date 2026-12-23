@@ -6,6 +6,7 @@ import OfferTag from "./OfferTag.astro";
 interface Props {
   listing: Listing;
   title: string;
+  hostPage: string;
   id?: string;
   span: number;
   lead: boolean;
@@ -16,7 +17,7 @@ interface Props {
   showRead: boolean;
 }
 
-const { listing, title, id, span, lead, cheapest, open, showType, showUnit, showRead } = Astro.props;
+const { listing, title, hostPage, id, span, lead, cheapest, open, showType, showUnit, showRead } = Astro.props;
 const price = listing.price;
 const renamed = listing.alias && normalizeSearch(listing.alias) !== normalizeSearch(title);
 const features = [
@@ -67,6 +68,8 @@ function attribution(text: string): string {
     <div><dt>max output</dt><dd>{withExact(listing.maxOutput, listing.maxOutputExact)}</dd></div>
     {listing.apiId && listing.apiId !== title && <div><dt>API id</dt><dd><code>{listing.apiId}</code></dd></div>}
   </dl>
+
+  <a class="tile-link" href={hostPage} target="_blank" rel="noopener noreferrer">Check price at {listing.host}</a>
 
   <details class="tile-more" open={open || listing.type === "chat only"}>
     <summary>Evidence, billing and sources<span class="visually-hidden"> for {listing.host}</span></summary>

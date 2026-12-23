@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   bentoSpans,
   getRelease,
+  hostPage,
   legacySlugs,
   listingsCheapestFirst,
   releaseMatchesQuery,
@@ -15,6 +16,23 @@ describe("catalog helpers", () => {
   it("titles every release as <base> · abliterated", () => {
     for (const release of releases) {
       expect(releaseTitle(release)).toBe(`${release.baseModel} · abliterated`);
+    }
+  });
+
+  it("sends the price link to the host's own model or pricing page", () => {
+    const pageOf = (slug: string, host: string) => {
+      const release = getRelease(slug);
+      const listing = release?.listings.find((item) => item.host === host);
+      return release && listing && hostPage(listing, release.baseModel);
+    };
+    expect(pageOf("glm-5-3-abliterated", "NotHoly")).toBe("https://notholy.com/en/pricing");
+    expect(pageOf("glm-5-3-abliterated", "UncensoredLLM")).toBe(
+      "https://uncensoredllm.ai/models/glm-5.3-abliterated",
+    );
+    for (const release of releases) {
+      for (const listing of release.listings) {
+        expect(hostPage(listing, release.baseModel)).not.toMatch(/huggingface|\/terms$|^https:\/\/api\./);
+      }
     }
   });
 

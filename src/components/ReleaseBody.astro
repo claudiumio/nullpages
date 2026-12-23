@@ -5,6 +5,7 @@ import {
   commonValue,
   filterDirectory,
   formatDate,
+  hostPage,
   listingsBrazilianFirst,
   listingsCheapestFirst,
   releaseAliasEntries,
@@ -78,7 +79,10 @@ const siblings = [
         <a href={release.released.source.url} target="_blank" rel="noopener noreferrer">{release.released.source.label}</a>.</>
       ) : "Base model release date not verified."}
     </p>
-    <p class="page-note">Each host may serve its own abliteration of this base.</p>
+    <p class="page-note">
+      Each host may serve its own abliteration, so answers can differ. Test your own prompts before you commit.{" "}
+      <a href={`${crumbHref}#guide`}>How to pick a host</a>
+    </p>
   </header>
 
   <section aria-labelledby="hosts-title">
@@ -95,6 +99,7 @@ const siblings = [
           id={`listing-${rowIndex + 1}`}
           span={spans[rowIndex]}
           lead={rowIndex === 0}
+          hostPage={hostPage(listing, release.baseModel)}
           cheapest={hostCount > 1 && listing === cheapest}
           open={rowIndex === 0 || orderedListings.length === 2}
           showType={!type}
@@ -107,7 +112,7 @@ const siblings = [
 
   <section class="section" id="names" aria-labelledby="names-title">
     <div class="section-head">
-      <h2 class="section-title" id="names-title">Names</h2>
+      <h2 class="section-title" id="names-title">Names and API ids</h2>
     </div>
     <dl class="spec-list">
       <div class="spec-row"><dt>Base model</dt><dd>{release.baseModel}</dd></div>
@@ -126,14 +131,10 @@ const siblings = [
         </div>
       )}
     </dl>
-    <details class="how-to-read">
-      <summary>How to read this</summary>
-      <p>
-        Prices and promo terms are literal, as printed by each host on the read date. “not published”
-        means the host does not publish the value; nothing is estimated. The Brazilian flag marks a
-        Brazilian legal entity printed in the host's own terms, never inferred from server location.
-      </p>
-    </details>
+    <p class="how-to-read">
+      Prices and promos are copied exactly as each host prints them. “Not published” means the host gives no figure;
+      we never estimate one.
+    </p>
   </section>
 
   <nav class="siblings" aria-label="Other models">

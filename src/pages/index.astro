@@ -15,7 +15,7 @@ const tab = (DIRECTORY_TABS.includes(rawTab as DirectoryTab) ? rawTab : "all") a
 const letter = Astro.url.searchParams.get("letter")?.trim() ?? "";
 ---
 
-<Base title="NullPages — Abliterated models" dir={dir}>
+<Base title="Abliterated models by API: hosts and prices — NullPages" dir={dir}>
   <main class="dir-scope" data-dir={dir}>
     <DirectoryBody dir={dir} q={q} offer={offer} host={host} sort={sort} tab={tab} letter={letter} released={released} />
   </main>
