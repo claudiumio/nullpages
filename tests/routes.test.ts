@@ -189,6 +189,22 @@ describe("model route", () => {
     expect(html).toContain("Not found");
   });
 
+  it("does not redirect Object.prototype keys as legacy slugs", async () => {
+    for (const slug of ["__proto__", "constructor", "toString"]) {
+      const { status, headers } = await renderModel(slug);
+      expect(status).toBe(404);
+      expect(headers.get("location")).toBeNull();
+    }
+  });
+
+  it("does not resolve Object.prototype keys as legacy slugs", async () => {
+    for (const slug of ["__proto__", "constructor", "toString"]) {
+      const { status, headers } = await renderModel(slug);
+      expect(status).toBe(404);
+      expect(headers.get("location")).toBeNull();
+    }
+  });
+
   it("answers 301 for every legacy slug and keeps the query", async () => {
     for (const [legacy, target] of Object.entries(legacySlugs)) {
       const { status, headers } = await renderModel(legacy, `/models/${legacy}?d=d2`);
