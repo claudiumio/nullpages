@@ -94,6 +94,15 @@ describe("directory route", () => {
     expect(listHtml).not.toContain("Kimi K3.1 Pro");
   });
 
+  it("links only the filters that lead to results", async () => {
+    const { html } = await renderIndex("/?host=Logits");
+    const letters = html.split('class="thumb"')[1]?.split("</nav>")[0] ?? "";
+    expect(letters).toMatch(/<a[^>]*>K<\/a>/);
+    expect(letters).toMatch(/<span[^>]*>G<\/span>/);
+    expect(html).toContain('href="/?host=Logits&amp;offer=pay-as-you-go#browse"');
+    expect(html).toContain('id="browse"');
+  });
+
   it("renders the Amber theme from the query without JavaScript", async () => {
     const { html } = await renderIndex("/?d=d2");
     expect(html).toContain('data-dir="d2"');
@@ -181,6 +190,17 @@ describe("model route", () => {
     const ids = [...legacy.html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
     expect(ids.length).toBeGreaterThan(0);
     expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("links every host on the page and the neighbouring models", async () => {
+    const { html } = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2");
+    const targets = [...html.matchAll(/href="#(listing-\d+|specs)"/g)].map((match) => match[1]);
+    expect(targets).toEqual(["listing-1", "listing-2", "listing-3", "specs"]);
+    for (const id of targets) expect(html).toContain(`id="${id}"`);
+    expect(html).toContain('href="/models/deepseek-v4-1-flash-1214-abliterated?d=d2" rel="prev"');
+    expect(html).toContain('href="/models/glm-5-3-cyber-abliterated?d=d2" rel="next"');
+    const first = await renderModel(releases[0].slug);
+    expect(first.html).not.toContain('rel="prev"');
   });
 
   it("answers 404 for an unknown slug", async () => {

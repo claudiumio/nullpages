@@ -28,7 +28,9 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#07090a" />
     <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href={canonical} />
     <title>{title}</title>
   </head>
@@ -52,6 +54,7 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
     <script>
       import "../scripts/idle-glitch";
       import "../scripts/idle-terminal";
+      import "../scripts/browse";
     </script>
   </body>
 </html>

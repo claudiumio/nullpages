@@ -5,6 +5,7 @@ import {
   releaseAliasEntries,
   releaseTitle,
   releaseTitleParts,
+  releases,
   sourceLabel,
 } from "../data/catalog";
 import { viewHref } from "../display";
@@ -27,6 +28,19 @@ const hasTokenPrice = Boolean(tokenPrice.input);
 const hostCount = new Set(orderedListings.map((listing) => listing.host)).size;
 const offerTypes = [...new Set(orderedListings.map((listing) => listing.type))];
 
+const jumps = orderedListings.map((listing, index) => ({
+  href: `#listing-${index + 1}`,
+  label:
+    orderedListings.filter((other) => other.host === listing.host).length > 1
+      ? `${listing.host} · ${listing.type}`
+      : listing.host,
+}));
+const position = releases.findIndex((item) => item.slug === release.slug);
+const siblings = [
+  { label: "Previous model", rel: "prev", item: releases[position - 1] },
+  { label: "Next model", rel: "next", item: releases[position + 1] },
+].filter(({ item }) => item);
+
 const seen = new Set<string>();
 const sources = [
   ...orderedListings.flatMap((listing) => [
@@ -43,10 +57,16 @@ const sources = [
 ---
 
 <div class="page release-page">
-  <nav class="crumb-bar" aria-label="Breadcrumb">
-    <a class="crumb" href={crumbHref}>← all models</a>
-    <span>{release.slug}</span>
-  </nav>
+  <div class="crumb-bar">
+    <nav aria-label="Breadcrumb">
+      <a class="crumb" href={crumbHref}>← all models</a>
+    </nav>
+    <nav class="jump" aria-label="On this page">
+      <span>Jump to</span>
+      {jumps.map((jump) => <a href={jump.href}>{jump.label}</a>)}
+      <a href="#specs">Specs</a>
+    </nav>
+  </div>
 
   <header class="mhead">
     <div class="mhead-main">
@@ -151,7 +171,7 @@ const sources = [
     </ul>
   </section>
 
-  <section class="section" aria-labelledby="specs-title">
+  <section class="section" id="specs" aria-labelledby="specs-title">
     <div class="section-head">
       <div>
         <h2 class="section-title" id="specs-title">Specs &amp; provenance</h2>
@@ -230,4 +250,13 @@ const sources = [
       </div>
     </div>
   </section>
+
+  <nav class="siblings" aria-label="Other models">
+    {siblings.map(({ label, rel, item }) => (
+      <a href={viewHref(`/models/${item.slug}`, "", { dir: crumbDir })} rel={rel}>
+        <span>{label}</span>
+        <b>{item.baseModel}</b>
+      </a>
+    ))}
+  </nav>
 </div>
