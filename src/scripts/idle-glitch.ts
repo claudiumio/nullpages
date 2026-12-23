@@ -108,10 +108,21 @@ function start(): void {
   }
 
   function visibleNow<T extends HTMLElement>(list: T[]): T[] {
-    const height = window.innerHeight || document.documentElement.clientHeight;
+    const vv = window.visualViewport;
+    const left = vv?.offsetLeft ?? 0;
+    const top = vv?.offsetTop ?? 0;
+    const width = vv?.width ?? (window.innerWidth || document.documentElement.clientWidth);
+    const height = vv?.height ?? (window.innerHeight || document.documentElement.clientHeight);
     return list.filter((el) => {
       const rect = el.getBoundingClientRect();
-      return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < height;
+      return (
+        rect.width > 0 &&
+        rect.height > 0 &&
+        rect.right > left &&
+        rect.left < left + width &&
+        rect.bottom > top &&
+        rect.top < top + height
+      );
     });
   }
 

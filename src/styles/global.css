@@ -73,7 +73,6 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   isolation: isolate;
   overflow-x: clip;
   min-height: calc(100vh - 40px);
-  container-type: inline-size;
   color: var(--text);
   background: var(--bg);
 }
@@ -877,7 +876,7 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
 }
 .dir-scope.is-glitching::after {
   content: "";
-  position: absolute;
+  position: fixed;
   left: 0;
   right: 0;
   top: 0;
@@ -998,6 +997,65 @@ html[data-dir="d2"] body { background: #0b0906; color: #f2e6d0; }
   55% { opacity: 0.3; transform: translateY(46vh); }
   85% { opacity: 0.45; }
   100% { opacity: 0; transform: translateY(86vh); }
+}
+
+/* Idle terminal easter egg: faint commands typed inside the active viewport */
+.dir-scope > .idle-term {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  max-height: 42vh;
+  overflow: hidden;
+  padding: 0 clamp(10px, 3vw, 28px) max(8px, env(safe-area-inset-bottom, 0px));
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-display);
+  font-size: clamp(10px, 1.05vw, 12px);
+  line-height: 1.45;
+  color: var(--accent);
+  opacity: 0.2;
+  mix-blend-mode: screen;
+  text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+.idle-term[hidden] { display: none; }
+.idle-term-line {
+  display: flex;
+  gap: 0.45em;
+  max-width: 100%;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.idle-term-prompt { color: var(--accent-2); flex: none; }
+.idle-term-text { min-width: 0; }
+.idle-term-cursor {
+  flex: none;
+  width: 0.55em;
+  height: 1em;
+  align-self: center;
+  background: var(--accent);
+  animation: idle-term-blink 1.05s steps(2, start) infinite;
+}
+@keyframes idle-term-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@media (max-width: 700px) {
+  .dir-scope > .idle-term {
+    padding-left: 12px;
+    padding-right: 12px;
+    font-size: clamp(9px, 2.5vw, 11px);
+    opacity: 0.24;
+    gap: 1px;
+  }
+}
+@media (max-height: 480px) {
+  .dir-scope > .idle-term { font-size: 9px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
