@@ -78,6 +78,7 @@ describe("theme tokens and AA contrast", () => {
         ).toBeGreaterThanOrEqual(3);
       }
       expect(contrast(t.ink, t.accent), "button text on accent fill").toBeGreaterThanOrEqual(4.5);
+      expect(contrast(t.ink, t["accent-2"]), "promo badge text on accent-2 fill").toBeGreaterThanOrEqual(4.5);
     });
 
     it(`${dir} keeps every offer tag label readable`, () => {

@@ -63,7 +63,8 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   ModelPages (slug bar, masthead + summary notepad, host bento grid), not
   its light color palette or fonts. Prose is IBM Plex Sans (`--font-prose`); data, labels
   and controls stay in IBM Plex Mono, 12px or larger. Icons come from Phosphor Bold only
-  (`@phosphor-icons/core`), inline as SVG, `aria-hidden`, beside a text label or inside a named control.
+  (`@phosphor-icons/core`), inline as SVG, `aria-hidden`, beside a text label or inside a named control. Host names use Departure Mono in the tile header,
+  and indicators (cheapest input, Brazilian company, promo) are badges, cheapest input the filled one.
 - No marketing copy, login, analytics, cookies or institutional footer.
 
 ## Deploy

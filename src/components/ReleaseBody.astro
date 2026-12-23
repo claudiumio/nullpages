@@ -125,7 +125,7 @@ const siblings = [
             <ul class="alias-list">
               {aliases.map((entry) => (
                 <li>
-                  {entry.label} ({entry.hosts.join(", ")}){entry.apiIds.length > 0 && <> · API id <code>{entry.apiIds.join(", ")}</code></>}
+                  {entry.label} (<b>{entry.hosts.join(", ")}</b>){entry.apiIds.length > 0 && <> · API id <code>{entry.apiIds.join(", ")}</code></>}
                 </li>
               ))}
             </ul>
