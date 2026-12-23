@@ -5,7 +5,7 @@ import NotFoundBody from "../../components/NotFoundBody.astro";
 import { getRelease, legacySlugs, releaseTitle } from "../../data/catalog";
 
 const { slug } = Astro.params;
-if (slug && legacySlugs[slug]) {
+if (slug && Object.hasOwn(legacySlugs, slug)) {
   return Astro.redirect(`/models/${legacySlugs[slug]}${Astro.url.search}`, 301);
 }
 const release = slug ? getRelease(slug) : undefined;
