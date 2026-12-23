@@ -1,5 +1,5 @@
 {
-  "readDate": "2026-12-22",
+  "readDate": "2026-12-23",
   "hosts": [
     {
       "name": "NotHoly",
@@ -114,7 +114,15 @@
     {
       "slug": "deepseek-v4-1-flash-1214-abliterated",
       "baseModel": "DeepSeek V4.1 Flash 1214",
-      "tagline": "Latest 1214 checkpoint of DeepSeek V4.1 Flash, served abliterated by multiple API hosts.",
+      "tagline": "The 1214 checkpoint of DeepSeek V4.1 Flash. Most hosts add tool calling and image input.",
+      "released": {
+        "date": "2026-12-14",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "vector-notholy",
@@ -277,14 +285,15 @@
             "unit": "USD per 1M tokens"
           },
           "context": "1M",
-          "maxOutput": "not published",
+          "maxOutput": "65,536",
+          "maxOutputExact": 65536,
           "capabilities": [
             "text generation"
           ],
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
           "abliteration": {
             "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-22)",
+            "attribution": "UncensoredLLM models page (read 2026-12-23)",
             "source": {
               "label": "uncensoredllm.ai/abliterated",
               "url": "https://uncensoredllm.ai/abliterated"
@@ -297,17 +306,25 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/deepseek-v4.1-flash-1214-abliterated"
+              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
             }
           ],
-          "readDate": "2026-12-22"
+          "readDate": "2026-12-23"
         }
       ]
     },
     {
       "slug": "kimi-k3-1-pro-abliterated",
       "baseModel": "Kimi K3.1 Pro",
-      "tagline": "A large model with long context and image input.",
+      "tagline": "Long context and image input. Input prices differ sharply between hosts, so compare before you pick.",
+      "released": {
+        "date": "2026-10-23",
+        "source": {
+          "label": "forum.moonshot.ai",
+          "url": "https://forum.moonshot.ai/t/kimi-k3-1-pro-has-launched-start-exploring-now/629"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "wraith-notholy",
@@ -592,7 +609,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/kimi-k3.1-pro-abliterated"
+              "url": "https://uncensoredllm.ai/models/kimi-k3.1-pro-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -602,7 +619,15 @@
     {
       "slug": "qwen4-35b-abliterated",
       "baseModel": "Qwen4 35B",
-      "tagline": "Small and cheap, with image input and reasoning you can turn off.",
+      "tagline": "Low input prices and image input. NotHoly lets you turn reasoning off; Outrun keeps it always on.",
+      "released": {
+        "date": "2026-12-04",
+        "source": {
+          "label": "github.com/QwenLM/Qwen4",
+          "url": "https://github.com/QwenLM/Qwen4"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "shade-notholy",
@@ -710,7 +735,15 @@
     {
       "slug": "glm-5-3-abliterated",
       "baseModel": "GLM 5.3",
-      "tagline": "GLM 5.3 served abliterated, with tool calling and a 1M-token context.",
+      "tagline": "GLM 5.3 with tool calling. Context depends on the host, from 131K to 1M tokens.",
+      "released": {
+        "date": "2026-08-14",
+        "source": {
+          "label": "z.ai/blog/glm-5.3",
+          "url": "https://z.ai/blog/glm-5.3"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "specter-notholy",
@@ -842,7 +875,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/glm-5.3-abliterated"
+              "url": "https://uncensoredllm.ai/models/glm-5.3-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -852,7 +885,15 @@
     {
       "slug": "glm-5-3-flash-abliterated",
       "baseModel": "GLM 5.3 Flash",
-      "tagline": "The small GLM 5.3 Flash build, abliterated, with image input.",
+      "tagline": "The smaller GLM 5.3, with image input and a 1M-token context.",
+      "released": {
+        "date": "2026-08-26",
+        "source": {
+          "label": "docs.z.ai/release-notes",
+          "url": "https://docs.z.ai/release-notes/new-released"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "pulse-notholy",
@@ -990,7 +1031,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/glm-5.3-flash-abliterated"
+              "url": "https://uncensoredllm.ai/models/glm-5.3-flash-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -1000,7 +1041,15 @@
     {
       "slug": "glm-5-3-cyber-abliterated",
       "baseModel": "GLM 5.3 Cyber",
-      "tagline": "GLM 5.3 Cyber with refusal behavior removed from the weights.",
+      "tagline": "The Cyber variant of GLM 5.3, with tool calling and reasoning.",
+      "released": {
+        "date": "2026-08-30",
+        "source": {
+          "label": "huggingface.co/dealignai",
+          "url": "https://huggingface.co/dealignai/GLM-5.3-CYBERSECURITY-FP8/commits/main"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "glm-5-3-cyber-abliterated-abliteratedllm",
@@ -1052,7 +1101,15 @@
     {
       "slug": "glm-5-3-flash-apex-abliterated",
       "baseModel": "GLM 5.3 Flash Apex",
-      "tagline": "Apex-grade GLM 5.3 Flash build, abliterated, with vision.",
+      "tagline": "The Apex build of GLM 5.3 Flash, with image input and tool calling.",
+      "released": {
+        "date": "2026-10-01",
+        "source": {
+          "label": "cantina.security/blog",
+          "url": "https://www.cantina.security/blog/introducing-apex-flash"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "glm-5-3-flash-apex-abliterated-outrun",
@@ -1132,7 +1189,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/glm-5.3-flash-apex-abliterated"
+              "url": "https://uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -1142,7 +1199,15 @@
     {
       "slug": "deepseek-v4-1-flash-abliterated",
       "baseModel": "DeepSeek V4.1 Flash",
-      "tagline": "DeepSeek V4.1 Flash served abliterated, without a checkpoint suffix.",
+      "tagline": "DeepSeek V4.1 Flash as the host lists it, with no checkpoint named.",
+      "released": {
+        "date": "2026-09-10",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "deepseek-v4-1-flash-abliterated-uncensoredllm",
@@ -1176,7 +1241,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/deepseek-v4.1-flash-abliterated"
+              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated"
             }
           ],
           "readDate": "2026-12-22",
@@ -1187,7 +1252,15 @@
     {
       "slug": "deepseek-v4-1-flash-1017-abliterated",
       "baseModel": "DeepSeek V4.1 Flash 1017",
-      "tagline": "The 1017 checkpoint of DeepSeek V4.1 Flash, abliterated.",
+      "tagline": "The 1017 checkpoint of DeepSeek V4.1 Flash, with a 1M-token context.",
+      "released": {
+        "date": "2026-10-17",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "deepseek-v4-1-flash-1017-abliterated-outrun",
@@ -1245,14 +1318,15 @@
             "unit": "USD per 1M tokens"
           },
           "context": "1M",
-          "maxOutput": "not published",
+          "maxOutput": "128,000",
+          "maxOutputExact": 128000,
           "capabilities": [
             "text generation"
           ],
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
           "abliteration": {
             "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-22)",
+            "attribution": "UncensoredLLM models page (read 2026-12-23)",
             "source": {
               "label": "uncensoredllm.ai/abliterated",
               "url": "https://uncensoredllm.ai/abliterated"
@@ -1265,17 +1339,25 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/deepseek-v4.1-flash-1017-abliterated"
+              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
             }
           ],
-          "readDate": "2026-12-22"
+          "readDate": "2026-12-23"
         }
       ]
     },
     {
       "slug": "deepseek-v4-pro-abliterated",
       "baseModel": "DeepSeek V4 Pro",
-      "tagline": "DeepSeek V4 Pro served abliterated.",
+      "tagline": "The Pro model of DeepSeek V4, with a 1M-token context.",
+      "released": {
+        "date": "2026-04-24",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "deepseek-v4-pro-abliterated-uncensoredllm",
@@ -1289,14 +1371,15 @@
             "unit": "USD per 1M tokens"
           },
           "context": "1M",
-          "maxOutput": "not published",
+          "maxOutput": "128,000",
+          "maxOutputExact": 128000,
           "capabilities": [
             "text generation"
           ],
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
           "abliteration": {
             "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-22)",
+            "attribution": "UncensoredLLM models page (read 2026-12-23)",
             "source": {
               "label": "uncensoredllm.ai/abliterated",
               "url": "https://uncensoredllm.ai/abliterated"
@@ -1309,17 +1392,25 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/deepseek-v4-pro-abliterated"
+              "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
             }
           ],
-          "readDate": "2026-12-22"
+          "readDate": "2026-12-23"
         }
       ]
     },
     {
       "slug": "mimo-v2-6-flash-abliterated",
       "baseModel": "MiMo V2.6 Flash",
-      "tagline": "MiMo V2.6 Flash served abliterated, with image input.",
+      "tagline": "MiMo V2.6 Flash with image input, tool calling and a 1M-token context.",
+      "released": {
+        "date": "2026-09-22",
+        "source": {
+          "label": "mimo.xiaomi.com/mimo-v2-6",
+          "url": "https://mimo.xiaomi.com/mimo-v2-6"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "mimo-v2-6-flash-abliterated-outrun",
@@ -1399,7 +1490,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/mimo-v2.6-flash-abliterated"
+              "url": "https://uncensoredllm.ai/models/mimo-v2.6-flash-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -1409,7 +1500,15 @@
     {
       "slug": "qwen3-8-27b-abliterated",
       "baseModel": "Qwen3.8 27B",
-      "tagline": "Qwen3.8 27B abliterated, with image input and structured output.",
+      "tagline": "A 27B Qwen3.8 with image input and structured output. Context depends on the host.",
+      "released": {
+        "date": "2026-08-14",
+        "source": {
+          "label": "github.com/QwenLM/Qwen3.8",
+          "url": "https://github.com/QwenLM/Qwen3.8"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "qwen3-8-27b-abliterated-outrun",
@@ -1490,7 +1589,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/qwen3.8-27b-abliterated"
+              "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -1500,7 +1599,15 @@
     {
       "slug": "qwen4-35b-a3b-abliterated",
       "baseModel": "Qwen4 35B A3B",
-      "tagline": "The 35B A3B variant of Qwen4, abliterated.",
+      "tagline": "The A3B variant of Qwen4 35B, with tool calling and structured output.",
+      "released": {
+        "date": "2026-12-04",
+        "source": {
+          "label": "github.com/QwenLM/Qwen4",
+          "url": "https://github.com/QwenLM/Qwen4"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "qwen4-35b-a3b-abliterated-outrun",
@@ -1576,7 +1683,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/qwen4-35b-a3b-abliterated"
+              "url": "https://uncensoredllm.ai/models/qwen4-35b-a3b-abliterated"
             }
           ],
           "readDate": "2026-12-22"
@@ -1586,7 +1693,15 @@
     {
       "slug": "ling-3-1-flash-abliterated",
       "baseModel": "Ling 3.1 Flash",
-      "tagline": "Ling 3.1 Flash served abliterated.",
+      "tagline": "Ling 3.1 Flash with tool calling, reasoning and structured output.",
+      "released": {
+        "date": "2026-09-30",
+        "source": {
+          "label": "developer.ant-ling.com/blogs",
+          "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.1-flash"
+        },
+        "readDate": "2026-12-23"
+      },
       "listings": [
         {
           "id": "ling-3-1-flash-abliterated-outrun",
@@ -1663,7 +1778,7 @@
             },
             {
               "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated/ling-3.1-flash-abliterated"
+              "url": "https://uncensoredllm.ai/models/ling-3.1-flash-abliterated"
             }
           ],
           "readDate": "2026-12-22"

@@ -27,14 +27,18 @@ function start(): void {
   const jumps = [...(bar?.querySelectorAll<HTMLAnchorElement>("a") ?? [])];
   if (bar && jumps.length > 0) {
     let current: HTMLAnchorElement | undefined;
+    const oneColumn = window.matchMedia("(max-width: 700px)");
     const mark = () => {
       const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-      const next = atEnd
-        ? jumps.at(-1)
-        : jumps.findLast((link) => {
-            const target = document.getElementById(link.hash.slice(1));
-            return target !== null && target.getBoundingClientRect().top <= window.innerHeight * 0.35;
-          });
+      // Side-by-side tiles have no single current host; there :target outlines the chosen one.
+      const next = !oneColumn.matches
+        ? undefined
+        : atEnd
+          ? jumps.at(-1)
+          : jumps.findLast((link) => {
+              const target = document.getElementById(link.hash.slice(1));
+              return target !== null && target.getBoundingClientRect().top <= window.innerHeight * 0.35;
+            });
       if (next === current) return;
       current?.removeAttribute("aria-current");
       next?.setAttribute("aria-current", "location");
@@ -61,7 +65,8 @@ function start(): void {
     const href = viewHref("/", results, { dir });
     if (href === viewHref("/", "", { dir })) return;
     crumb.href = `${href}#browse`;
-    crumb.textContent = "← back to results";
+    const label = crumb.querySelector("span");
+    if (label) label.textContent = "back to results";
   } catch {
     // Storage can be blocked; the server-rendered link still works.
   }

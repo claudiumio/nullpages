@@ -15,8 +15,8 @@ Live site: <https://nullpages.aeglelabs.dev>
 
 | Route | What it is |
 | --- | --- |
-| `/` | the directory: every release, plus a GET search over base model, host name, alias, API id, context and capability (`/?q=`) |
-| `/models/<slug>` | one release: title `<base> · abliterated`, a host comparison, then one card per listing, cheapest input first |
+| `/` | the directory: every release, newest first, with sort and release-window filters, plus a GET search over base model, host name, alias, API id, context and capability (`/?q=`) |
+| `/models/<slug>` | one release: title `<base> · abliterated`, release date, then a bento grid with one tile per listing, the Brazilian company first and largest, then cheapest input |
 | `/models/<old-host-slug>` | 301 to the model-first path, keeping the query string |
 
 Query controls, all server-rendered so they work without JavaScript:
@@ -30,7 +30,7 @@ src/pages/        routes: directory, model page, 404
 src/components/   server-rendered Astro components and theme controls
 src/data/         catalog.json (curated data), catalog.ts (types/helpers), catalog-schema.ts (validator)
 src/layouts/      HTML shell
-src/scripts/      optional client-side ambience (idle terminal, glitch)
+src/scripts/      optional client-side navigation aids
 src/styles/       design tokens and styles (CRT-09 / VT-52)
 scripts/          validate-catalog.ts, the CI gate for catalog data
 tests/            catalog invariants, routes, contrast and script behavior

@@ -44,6 +44,7 @@
     "@fontsource/departure-mono": "^5.2.2",
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@phosphor-icons/core": "^2.1.1",
     "astro": "^7.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

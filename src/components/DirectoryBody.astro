@@ -1,4 +1,10 @@
 ---
+import Brain from "@phosphor-icons/core/bold/brain-bold.svg";
+import ImageIcon from "@phosphor-icons/core/bold/image-bold.svg";
+import Sliders from "@phosphor-icons/core/bold/sliders-horizontal-bold.svg";
+import Stack from "@phosphor-icons/core/bold/stack-bold.svg";
+import Wrench from "@phosphor-icons/core/bold/wrench-bold.svg";
+import Close from "@phosphor-icons/core/bold/x-bold.svg";
 import type { DirectoryFilters, DirectorySort, DirectoryTab, Direction, OfferType } from "../data/catalog";
 import { labForModel } from "../data/labs";
 import {
@@ -6,9 +12,12 @@ import {
   DIRECTORY_TABS,
   directoryNote,
   filterDirectory,
+  formatDate,
+  isoDaysAgo,
   listingsCheapestFirst,
   matchingListings,
   OFFER_TYPES,
+  RELEASED_WITHIN,
   releaseCapabilities,
   releaseContextLabel,
   releaseHostCount,
@@ -25,6 +34,7 @@ interface Props {
   sort?: DirectorySort;
   tab?: DirectoryTab;
   letter?: string;
+  released?: string;
 }
 
 const {
@@ -32,9 +42,10 @@ const {
   q = "",
   offer = "",
   host = "",
-  sort = "name",
+  sort = "newest",
   tab = "all",
   letter = "",
+  released = "",
 } = Astro.props;
 
 const query = q.trim();
@@ -42,8 +53,9 @@ const activeOffer = OFFER_TYPES.includes(offer as OfferType) ? offer : "";
 const activeHost = host.trim();
 const activeTab: DirectoryTab = DIRECTORY_TABS.includes(tab) ? tab : "all";
 const activeLetter = letter.trim().toUpperCase();
-const activeSort: DirectorySort =
-  sort === "cheapest" || sort === "providers" ? sort : "name";
+const activeSort = sort;
+const activeReleased = RELEASED_WITHIN.includes(released) ? released : "";
+const releasedLabel = (days: string) => `Last ${days} days`;
 
 const matched = filterDirectory(releases, {
   query,
@@ -52,6 +64,7 @@ const matched = filterDirectory(releases, {
   sort: activeSort,
   tab: activeTab,
   letter: activeLetter,
+  releasedSince: activeReleased && isoDaysAgo(Number(activeReleased)),
 });
 
 const allHosts = [
@@ -65,6 +78,7 @@ function countWith(overrides: DirectoryFilters): number {
     host: activeHost,
     tab: activeTab,
     letter: activeLetter,
+    releasedSince: activeReleased && isoDaysAgo(Number(activeReleased)),
     ...overrides,
   }).length;
 }
@@ -75,6 +89,17 @@ const tabLabels: Record<DirectoryTab, string> = {
   image: "Reads images",
   reasoning: "Reasoning",
   tools: "Tool calling",
+};
+
+const tabIcons = { ctx1m: Stack, image: ImageIcon, reasoning: Brain, tools: Wrench };
+const capIcons = { reasoning: Brain, "tool calling": Wrench, "image input": ImageIcon };
+
+const sortLabels: Record<DirectorySort, string> = {
+  newest: "Newest",
+  oldest: "Oldest",
+  name: "A–Z",
+  cheapest: "Cheapest input",
+  providers: "Most hosts",
 };
 
 const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
@@ -89,7 +114,7 @@ if (!thumbLetters.includes("#")) {
 
 const hostCount = allHosts.length;
 const totalListings = releases.reduce((sum, release) => sum + release.listings.length, 0);
-const isFiltered = Boolean(query || activeOffer || activeHost || activeLetter || activeTab !== "all" || activeSort !== "name");
+const isFiltered = Boolean(query || activeOffer || activeHost || activeLetter || activeReleased || activeTab !== "all" || activeSort !== "newest");
 
 function hrefWith(overrides: Record<string, string>, clear: string[] = []): string {
   const params = new URLSearchParams();
@@ -97,9 +122,10 @@ function hrefWith(overrides: Record<string, string>, clear: string[] = []): stri
   if (query) params.set("q", query);
   if (activeOffer) params.set("offer", activeOffer);
   if (activeHost) params.set("host", activeHost);
-  if (activeSort !== "name") params.set("sort", activeSort);
+  if (activeSort !== "newest") params.set("sort", activeSort);
   if (activeTab !== "all") params.set("tab", activeTab);
   if (activeLetter) params.set("letter", activeLetter);
+  if (activeReleased) params.set("released", activeReleased);
   for (const key of clear) params.delete(key);
   for (const [key, value] of Object.entries(overrides)) {
     if (value) params.set(key, value);
@@ -112,6 +138,15 @@ function hrefWith(overrides: Record<string, string>, clear: string[] = []): stri
 const clearHref = dir === "d2" ? "/?d=d2#browse" : "/#browse";
 
 const facets = [
+  {
+    label: "Released",
+    options: RELEASED_WITHIN.map((days) => ({
+      name: releasedLabel(days),
+      active: activeReleased === days,
+      count: countWith({ releasedSince: isoDaysAgo(Number(days)) }),
+      href: hrefWith({ released: activeReleased === days ? "" : days }),
+    })),
+  },
   {
     label: "Offer type",
     options: OFFER_TYPES.map((name) => ({
@@ -143,6 +178,7 @@ if (query) chips.push({ key: "q", label: `Search: ${query}`, href: hrefWith({ q:
 if (activeOffer) chips.push({ key: "offer", label: activeOffer, href: hrefWith({ offer: "" }) });
 if (activeHost) chips.push({ key: "host", label: activeHost, href: hrefWith({ host: "" }) });
 if (activeLetter) chips.push({ key: "letter", label: `Starts with ${activeLetter}`, href: hrefWith({ letter: "" }) });
+if (activeReleased) chips.push({ key: "released", label: `Released: ${releasedLabel(activeReleased).toLowerCase()}`, href: hrefWith({ released: "" }) });
 if (activeTab !== "all") chips.push({ key: "tab", label: tabLabels[activeTab], href: hrefWith({ tab: "" }) });
 
 const rows = matched.map((release) => {
@@ -157,7 +193,7 @@ const priceUnit = commonValue(rows.map(({ price }) => price.unit));
 const suggestions = matched.length === 0 ? suggestReleases(query) : [];
 const queryMatches =
   matched.length === 0 && query ? filterDirectory(releases, { query }).length : 0;
-const queryOnlyHref = hrefWith({}, ["offer", "host", "tab", "letter", "sort"]);
+const queryOnlyHref = hrefWith({}, ["offer", "host", "tab", "letter", "released", "sort"]);
 
 const command = [
   "ls models --abliterated",
@@ -166,7 +202,8 @@ const command = [
   activeHost && `--host ${activeHost}`,
   activeTab !== "all" && `--${activeTab}`,
   activeLetter && `--letter ${activeLetter}`,
-  activeSort !== "name" && `--sort ${activeSort}`,
+  activeReleased && `--released ${activeReleased}d`,
+  activeSort !== "newest" && `--sort ${activeSort}`,
 ]
   .filter(Boolean)
   .join(" ");
@@ -178,9 +215,9 @@ function releaseHref(slug: string): string {
   return `/models/${slug}${qs ? `?${qs}` : ""}`;
 }
 
-function displayCaps(release: (typeof releases)[number]): string[] {
+function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons)[] {
   const caps = releaseCapabilities(release);
-  const out: string[] = [];
+  const out: (keyof typeof capIcons)[] = [];
   if (caps.has("reasoning")) out.push("reasoning");
   if (caps.has("tool calling") || caps.has("tool calls")) out.push("tool calling");
   if (caps.has("image input") || caps.has("image") || caps.has("images") || caps.has("vision")) out.push("image input");
@@ -191,22 +228,21 @@ function displayCaps(release: (typeof releases)[number]): string[] {
 <div class="page dir-page">
   <header class="masthead">
     <div class="masthead-main">
-      <p class="eyebrow">Directory · Updated {directoryNote.readDate}</p>
       <h1 class="page-title" id="main-content">
-        One model per line.<br />
-        Every host one click in.
+        See who serves each abliterated model and what it costs.
       </h1>
       <p class="lead">
-        Abliterated models have refusal behavior removed from their weights. Find who serves each
-        one by API, at what price, and the source of every claim.
+        Abliterated models had their refusal behavior removed from the weights. Compare the API hosts
+        here, then check each price on the host's own page. New to this?{" "}
+        <a href="#guide">How to pick a host</a>.
       </p>
     </div>
     <aside class="notepad" aria-label="Catalog summary">
       <div class="notepad__rows">
-        <div class="notepad__row"><span>Models listed</span><b>{releases.length}</b></div>
-        <div class="notepad__row"><span>Hosts tracked</span><b>{hostCount}</b></div>
-        <div class="notepad__row"><span>Listings read</span><b>{totalListings}</b></div>
-        <div class="notepad__row"><span>Last read</span><b>{directoryNote.readDate}</b></div>
+        <div class="notepad__row"><span>Models</span><b>{releases.length}</b></div>
+        <div class="notepad__row"><span>API hosts</span><b>{hostCount}</b></div>
+        <div class="notepad__row"><span>Offers to compare</span><b>{totalListings}</b></div>
+        <div class="notepad__row"><span>Last read</span><b>{formatDate(directoryNote.readDate)}</b></div>
       </div>
     </aside>
   </header>
@@ -215,9 +251,10 @@ function displayCaps(release: (typeof releases)[number]): string[] {
     <input type="hidden" name="d" value={dir} />
     {activeOffer && <input type="hidden" name="offer" value={activeOffer} />}
     {activeHost && <input type="hidden" name="host" value={activeHost} />}
-    {activeSort !== "name" && <input type="hidden" name="sort" value={activeSort} />}
+    {activeSort !== "newest" && <input type="hidden" name="sort" value={activeSort} />}
     {activeTab !== "all" && <input type="hidden" name="tab" value={activeTab} />}
     {activeLetter && <input type="hidden" name="letter" value={activeLetter} />}
+    {activeReleased && <input type="hidden" name="released" value={activeReleased} />}
     <span class="search__icon" aria-hidden="true">&gt;_</span>
     <label class="visually-hidden" for="directory-q">Search models</label>
     <input
@@ -226,11 +263,11 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       type="search"
       name="q"
       value={query}
-      placeholder="kimi, glm 5.3"
+      placeholder="Try kimi or vision"
       autocomplete="off"
     />
     <kbd class="search__key" aria-hidden="true" hidden>/</kbd>
-    {query && <a class="dir-search-clear" href={hrefWith({ q: "" })} aria-label="Clear search">✕</a>}
+    {query && <a class="dir-search-clear" href={hrefWith({ q: "" })} aria-label="Clear search"><Close class="icon" aria-hidden="true" /></a>}
     <button class="dir-search-btn" type="submit">Search</button>
   </form>
 
@@ -238,12 +275,14 @@ function displayCaps(release: (typeof releases)[number]): string[] {
     {DIRECTORY_TABS.map((id) => {
       const count = countWith({ tab: id });
       const Tab = count > 0 || activeTab === id ? "a" : "span";
+      const TabIcon = id === "all" ? undefined : tabIcons[id];
       return (
         <Tab
           class="tab"
           href={Tab === "a" ? hrefWith({ tab: id === "all" ? "" : id }) : undefined}
           aria-current={activeTab === id ? "true" : undefined}
         >
+          {TabIcon && <TabIcon class="icon" aria-hidden="true" />}
           {tabLabels[id]} <b>{count}</b>
         </Tab>
       );
@@ -258,7 +297,7 @@ function displayCaps(release: (typeof releases)[number]): string[] {
       </div>
 
       <details class="rail-fold">
-      <summary>Filter and sort</summary>
+      <summary><span class="rail-fold__label"><Sliders class="icon" aria-hidden="true" />Filter and sort</span></summary>
       <form class="rail-form" method="get" action="/#browse">
         <input type="hidden" name="d" value={dir} />
         {query && <input type="hidden" name="q" value={query} />}
@@ -286,11 +325,21 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         </div>
 
         <div class="facet">
+          <label class="facet__label" for="filter-released">Released</label>
+          <select class="rail-select" id="filter-released" name="released">
+            <option value="" selected={!activeReleased}>Any time</option>
+            {RELEASED_WITHIN.map((days) => (
+              <option value={days} selected={activeReleased === days}>{releasedLabel(days)}</option>
+            ))}
+          </select>
+        </div>
+
+        <div class="facet">
           <label class="facet__label" for="filter-sort">Sort</label>
           <select class="rail-select" id="filter-sort" name="sort">
-            <option value="name" selected={activeSort === "name"}>Model A–Z</option>
-            <option value="cheapest" selected={activeSort === "cheapest"}>Cheapest input</option>
-            <option value="providers" selected={activeSort === "providers"}>Most hosts</option>
+            {Object.entries(sortLabels).map(([value, label]) => (
+              <option value={value} selected={activeSort === value}>{label}</option>
+            ))}
           </select>
         </div>
 
@@ -311,7 +360,6 @@ function displayCaps(release: (typeof releases)[number]): string[] {
               >
                 <span class="facet__box" aria-hidden="true"></span>
                 <span class="facet__name">{name}</span>
-                <span class="facet__dots" aria-hidden="true"></span>
                 <span class="facet__count">{count}</span>
               </Row>
             );
@@ -322,14 +370,8 @@ function displayCaps(release: (typeof releases)[number]): string[] {
 
     <section class="listings" id="listings" aria-label="Models">
       <div class="term">
-        <div class="term-bar" aria-hidden="true">
-          <span class="term-dots"><i></i><i></i><i></i></span>
-          <span class="term-title">nullpages@catalog:~/models</span>
-          <span class="term-status">read-only · no login</span>
-        </div>
         <div class="term-cmd" aria-hidden="true">
           <span class="term-prompt">user@nullpages:~$</span> <span>{command}</span>
-          <span class="term-cursor"></span>
         </div>
       <div class="lhead">
         <div class="lhead-count" role="status">
@@ -339,16 +381,19 @@ function displayCaps(release: (typeof releases)[number]): string[] {
           {priceUnit && <small>input price in {priceUnit}</small>}
         </div>
         <nav class="sort-links" aria-label="Sort models">
-          <a href={hrefWith({ sort: "" }, ["sort"])} aria-current={activeSort === "name" ? "true" : undefined}>A–Z</a>
-          <a href={hrefWith({ sort: "cheapest" })} aria-current={activeSort === "cheapest" ? "true" : undefined}>Cheapest input</a>
-          <a href={hrefWith({ sort: "providers" })} aria-current={activeSort === "providers" ? "true" : undefined}>Most hosts</a>
+          {Object.entries(sortLabels).map(([value, label]) => (
+            <a
+              href={hrefWith({ sort: value === "newest" ? "" : value })}
+              aria-current={activeSort === value ? "true" : undefined}
+            >{label}</a>
+          ))}
         </nav>
       </div>
 
       {chips.length > 0 && (
         <div class="chips" aria-label="Active filters">
           {chips.map((chip) => (
-            <a class="chip" href={chip.href}><span class="visually-hidden">Remove filter: </span>{chip.label} <span aria-hidden="true">✕</span></a>
+            <a class="chip" href={chip.href}><span class="visually-hidden">Remove filter: </span>{chip.label} <Close class="icon" aria-hidden="true" /></a>
           ))}
           <a class="chip chip-clear" href={clearHref}>Clear all</a>
         </div>
@@ -371,8 +416,8 @@ function displayCaps(release: (typeof releases)[number]): string[] {
             </a>
           ) : (
             <>
-              <p>Search by model, host, API id or capability, such as “vision” or “reasoning”.</p>
-              <a class="rail-apply dir-empty-btn" href={clearHref}>Show all models</a>
+              <p>Try a shorter name, a host, an API id or a capability such as “vision” or “reasoning”.</p>
+              <a class="rail-apply dir-empty-btn" href={clearHref}>Show all {releases.length} models</a>
             </>
           )}
         </div>
@@ -399,27 +444,28 @@ function displayCaps(release: (typeof releases)[number]): string[] {
                         <span class="title-base">{parts.base}</span>{" "}
                         <span class="title-part">· abliterated</span>
                       </span>
-                      <span class="dotline" aria-hidden="true"></span>
+                      <span class="row-facts">
                       <span class="row-price">
                         {several && price.input && "from "}<b>{price.input ?? price.headline ?? "not published"}</b>
                         {!priceUnit && ` ${price.unit}`}
                       </span>
                       <span class="subs"><b>{providers}</b> {providers === 1 ? "host" : "hosts"}</span>
+                      </span>
                     </div>
                     <div class="model-meta">
-                      <span>{releaseContextLabel(release)}</span>
-                      <span class="meta-sep" aria-hidden="true">·</span>
-                      {types.map((type) => (
-                        <span class="model-offer-type">{type}</span>
-                      ))}
-                      {caps.length > 0 && (
-                        <div class="model-caps">
-                          {caps.map((cap) => <span class="model-cap">{cap}</span>)}
-                        </div>
-                      )}
+                      <span class="model-date">
+                        {release.released ? (
+                          <time datetime={release.released.date}>{formatDate(release.released.date)}</time>
+                        ) : "release date not verified"}
+                      </span>
+                      <span class="cap"><Stack class="icon" aria-hidden="true" />{releaseContextLabel(release)}</span>
+                      <span>{types.join(" · ")}</span>
+                      {caps.map((cap) => {
+                        const CapIcon = capIcons[cap];
+                        return <span class="cap"><CapIcon class="icon" aria-hidden="true" />{cap}</span>;
+                      })}
                     </div>
                   </div>
-                  <span class="model-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
             );
@@ -446,17 +492,36 @@ function displayCaps(release: (typeof releases)[number]): string[] {
     </nav>
   </div>
 
-  <details class="how-to-read">
-    <summary>How to read this</summary>
-    <p>
-      This directory lists models only: one row per release, titled <code>base model · abliterated</code>.
-      Click a model to open its page and see every host that serves it — literal prices as printed,
-      offer type, API ids, host nicknames, abliteration quotes and dated source URLs. Titles never carry
-      a host nickname; the Brazilian flag on a model page marks a Brazilian legal entity (CNPJ and
-      registered seat printed in the host's own terms). Figures last read on {directoryNote.readDate}.
-    </p>
-    <p class="how-to-sources">
-      Sources:{" "}
+  <section class="how-to-read" id="guide" aria-labelledby="guide-title">
+    <h2 class="section-title" id="guide-title">How to pick a host</h2>
+    <ol class="guide-steps">
+      <li>
+        <h3>Start from the model</h3>
+        <p>Each row is one base model. Its price is the lowest input price among the hosts that match your filters.</p>
+      </li>
+      <li>
+        <h3>Compare input and output prices</h3>
+        <p>You pay input for the text you send and output for the text the model writes. If you expect long answers, compare output first.</p>
+      </li>
+      <li>
+        <h3>Check the limits</h3>
+        <p>Context is how much text the model can work with at once. Max output is the longest reply. Both can change from host to host.</p>
+      </li>
+      <li>
+        <h3>Test before you commit</h3>
+        <p>Hosts may abliterate the same model differently. Run the same prompt on two of them and compare the answers.</p>
+      </li>
+    </ol>
+    <h2 class="section-title">What the labels mean</h2>
+    <dl class="guide-terms">
+      <div><dt>abliterated</dt><dd>The refusal behavior was removed from the model's weights. Each listing quotes the host saying so.</dd></div>
+      <div><dt>pay-as-you-go</dt><dd>You pay for the tokens you use. A subscription has a fixed price, and “chat only” means the host's terms keep that plan to its chat.</dd></div>
+      <div><dt>not published</dt><dd>The host gives no figure. We leave the gap visible and never estimate.</dd></div>
+      <div><dt>release date</dt><dd>The day the base model's maker announced it. The abliterated version can come later.</dd></div>
+      <div><dt>Brazilian flag</dt><dd>The host's own terms name a Brazilian company, with its CNPJ and registered address.</dd></div>
+    </dl>
+    <p class="guide-sources">
+      Each listing keeps the day its host page was read; the latest is {formatDate(directoryNote.readDate)}. Sources:{" "}
       {directoryNote.sources.map((source, sourceIndex) => (
         <>
           {sourceIndex > 0 && " · "}
@@ -464,5 +529,5 @@ function displayCaps(release: (typeof releases)[number]): string[] {
         </>
       ))}
     </p>
-  </details>
+  </section>
 </div>

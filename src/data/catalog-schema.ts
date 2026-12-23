@@ -236,6 +236,14 @@ export function validateCatalog(input: unknown): string[] {
       }
       if (!isNonEmptyString(release.baseModel)) errors.push(`${where}: missing base model`);
       if (!isNonEmptyString(release.tagline)) errors.push(`${where}: missing tagline`);
+      if (release.released) {
+        const { date, source, readDate } = release.released;
+        if (!isValidIsoDate(date)) errors.push(`${where}: invalid release date "${date}"`);
+        if (!isValidIsoDate(readDate) || readDate > todayIso() || date > readDate) {
+          errors.push(`${where}: invalid release read date "${readDate}"`);
+        }
+        checkSources(errors, [source], `${where}.released`);
+      }
       if (!Array.isArray(release.listings) || release.listings.length === 0) {
         errors.push(`${where}: release without listings`);
         continue;

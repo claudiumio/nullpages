@@ -1,21 +1,22 @@
 ---
 import Base from "../layouts/Base.astro";
 import DirectoryBody from "../components/DirectoryBody.astro";
-import { DIRECTORY_TABS, type DirectoryTab } from "../data/catalog";
+import { DIRECTORY_SORTS, DIRECTORY_TABS, type DirectorySort, type DirectoryTab } from "../data/catalog";
 
 const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
 const q = Astro.url.searchParams.get("q")?.trim() ?? "";
 const offer = Astro.url.searchParams.get("offer")?.trim() ?? "";
 const host = Astro.url.searchParams.get("host")?.trim() ?? "";
 const rawSort = Astro.url.searchParams.get("sort") ?? "";
-const sort = rawSort === "cheapest" || rawSort === "providers" ? rawSort : "name";
+const sort = DIRECTORY_SORTS.includes(rawSort as DirectorySort) ? (rawSort as DirectorySort) : "newest";
+const released = Astro.url.searchParams.get("released") ?? "";
 const rawTab = Astro.url.searchParams.get("tab") ?? "all";
 const tab = (DIRECTORY_TABS.includes(rawTab as DirectoryTab) ? rawTab : "all") as DirectoryTab;
 const letter = Astro.url.searchParams.get("letter")?.trim() ?? "";
 ---
 
-<Base title="NullPages — Abliterated models" dir={dir}>
+<Base title="Abliterated models by API: hosts and prices — NullPages" dir={dir}>
   <main class="dir-scope" data-dir={dir}>
-    <DirectoryBody dir={dir} q={q} offer={offer} host={host} sort={sort} tab={tab} letter={letter} />
+    <DirectoryBody dir={dir} q={q} offer={offer} host={host} sort={sort} tab={tab} letter={letter} released={released} />
   </main>
 </Base>
