@@ -66,16 +66,21 @@ through `@astrojs/cloudflare` (configured by `cloudflare.config.ts`, worker name
 and writes the Worker bundle and assets to `.cloudflare/output/v1/workers/default/`.
 `wrangler.jsonc` points `wrangler deploy` at that bundle and its assets directory.
 
+For local deployments, sign in with `wrangler login`. For CI, use your CI secret
+store to set the deploy step's environment variable:
+`CLOUDFLARE_API_TOKEN=<your-cloudflare-api-token>`. Replace only the placeholder
+with your own token. Never commit the token.
+
 ```bash
 bun run check
 bun run deploy:dry   # builds and validates the Worker upload without sending it
-bun run deploy       # requires `wrangler login` or CLOUDFLARE_API_TOKEN
+bun run deploy       # uploads to your Cloudflare account
 ```
 
-`wrangler.jsonc` sets no routes or custom domain. The owner of the `aeglelabs.dev` zone
-attaches `nullpages.aeglelabs.dev` to the deployed Worker (Cloudflare dashboard → Worker →
-Settings → Domains & Routes → Add custom domain, or `routes`/`workers_dev` in
-`wrangler.jsonc`). No secrets or environment variables are required. The same build can also
+`wrangler.jsonc` sets no routes or custom domain. To use your own domain, open the
+deployed Worker in the Cloudflare dashboard and go to **Settings → Domains & Routes →
+Add custom domain**. The Worker needs no runtime secrets or environment variables.
+The same build can also
 be deployed with `bunx cf deploy` (the `cf` CLI), which reads
 `cloudflare.config.ts`.
 
