@@ -179,7 +179,7 @@ export function releaseMatchesQuery(release: Release, query: string): boolean {
       release.baseModel,
       releaseTitle(release),
       releaseContextLabel(release),
-      releaseMatchesTab(release, "reasoning") ? "reasoning" : "",
+      ...releaseCapabilities(release),
       releaseMatchesTab(release, "tools") ? "tool calling tools" : "",
       releaseMatchesTab(release, "image") ? "image input images vision" : "",
       ...release.listings.flatMap((listing) => [

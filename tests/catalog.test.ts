@@ -43,6 +43,7 @@ describe("catalog helpers", () => {
     expect(deepseek && releaseMatchesQuery(deepseek, "Vector Flash")).toBe(true); // alias NotHoly Vector Flash 1214
     expect(kimi && releaseMatchesQuery(kimi, "Vector Flash")).toBe(false);
     expect(kimi && releaseMatchesQuery(kimi, "vision 1m reasoning")).toBe(true);
+    expect(kimi && releaseMatchesQuery(kimi, "structured output streaming")).toBe(true);
     expect(kimi && releaseMatchesQuery(kimi, "zzz")).toBe(false);
   });
 
