@@ -1,7 +1,7 @@
 import reactRenderer from "@astrojs/react/server.js";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { legacySlugs, releases, releaseTitle } from "../src/data/catalog";
+import { legacySlugs, listingsCheapestFirst, releases, releaseTitle } from "../src/data/catalog";
 import IndexPage from "../src/pages/index.astro";
 import ModelPage from "../src/pages/models/[slug].astro";
 
@@ -244,6 +244,17 @@ describe("model route", () => {
     expect(html).toContain('href="/models/qwen3-8-27b-abliterated?d=d2" rel="next"');
     const first = await renderModel("deepseek-v4-1-flash-1214-abliterated");
     expect(first.html).not.toContain('rel="prev"');
+  });
+
+  it("gives the largest tile to the Brazilian company, or to the cheapest host without one", async () => {
+    for (const release of releases) {
+      const { html } = await renderModel(release.slug);
+      const lead = html.split('id="listing-1"')[1].split("</li>")[0];
+      const host =
+        release.listings.find((listing) => listing.br)?.host ?? listingsCheapestFirst(release)[0].host;
+      expect(lead, release.slug).toContain(`class="host-name">${host}<`);
+      expect(html.split('class="tile-cheapest"').length - 1).toBe(release.listings.length > 1 ? 1 : 0);
+    }
   });
 
   it("answers 404 for an unknown slug", async () => {

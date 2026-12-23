@@ -685,7 +685,7 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
 .section-title { margin: 0; font-family: var(--font-display); font-size: 22px; line-height: 1.2; font-weight: var(--h2-weight); letter-spacing: var(--h2-track); text-transform: var(--h2-transform); color: var(--text); }
 .section-note { margin: 6px 0 0; font-family: var(--font-data); font-size: 12px; line-height: 18px; color: var(--muted); max-width: 72ch; }
 
-/* Host tiles: six columns, cheapest input first and largest */
+/* Host tiles: six columns, a Brazilian company or else the cheapest input leads */
 .bento { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
 .tile { grid-column: span 6; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding: 20px; background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius); font-family: var(--font-data); font-size: 13px; line-height: 20px; }
 .tile[data-span="4"] { grid-column: span 4; }
@@ -707,7 +707,7 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
 .tile[data-lead] .host-name { font-size: 20px; }
 .tile[data-lead] .tile-prices { gap: 12px 48px; }
 .tile[data-lead] .tile-prices dd { font-size: 36px; line-height: 44px; }
-.tile[data-lead] .tile-prices div:first-child dd { color: var(--accent); }
+.tile-cheapest { margin-left: auto; color: var(--accent); font-size: 12px; }
 .tile[data-lead] .tile-prices div:nth-child(3) dd { font-size: 18px; }
 .tile-specs { display: flex; flex-direction: column; gap: 4px; }
 .tile-specs div { display: grid; grid-template-columns: 11ch minmax(0, 1fr); gap: 8px; }

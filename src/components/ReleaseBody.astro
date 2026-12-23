@@ -5,6 +5,7 @@ import {
   commonValue,
   filterDirectory,
   formatDate,
+  listingsBrazilianFirst,
   listingsCheapestFirst,
   releaseAliasEntries,
   releaseTitle,
@@ -21,7 +22,9 @@ interface Props {
 const { release } = Astro.props;
 const crumbDir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
 const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
-const orderedListings = listingsCheapestFirst(release);
+const orderedListings = listingsBrazilianFirst(release);
+const cheapest = listingsCheapestFirst(release)[0];
+const orderNote = orderedListings[0].br ? "Brazilian company first, then cheapest input" : "cheapest input first";
 const title = releaseTitle(release);
 const titleParts = releaseTitleParts(release);
 const aliases = releaseAliasEntries(release);
@@ -80,8 +83,8 @@ const siblings = [
 
   <section aria-labelledby="hosts-title">
     <div class="section-head">
-      <h2 class="section-title" id="hosts-title">{hostCount === 1 ? "1 host" : `${hostCount} hosts, cheapest input first`}</h2>
-      <p class="section-note">{[type, unit, readDate && `read ${readDate}`].filter(Boolean).join(" · ")}</p>
+      <h2 class="section-title" id="hosts-title">{hostCount === 1 ? "1 host" : `${hostCount} hosts`}</h2>
+      <p class="section-note">{[hostCount > 1 && orderNote, type, unit, readDate && `read ${readDate}`].filter(Boolean).join(" · ")}</p>
     </div>
 
     <ul class="bento">
@@ -92,6 +95,7 @@ const siblings = [
           id={`listing-${rowIndex + 1}`}
           span={spans[rowIndex]}
           lead={rowIndex === 0}
+          cheapest={hostCount > 1 && listing === cheapest}
           open={rowIndex === 0 || orderedListings.length === 2}
           showType={!type}
           showUnit={!unit}

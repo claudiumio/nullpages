@@ -9,13 +9,14 @@ interface Props {
   id?: string;
   span: number;
   lead: boolean;
+  cheapest: boolean;
   open: boolean;
   showType: boolean;
   showUnit: boolean;
   showRead: boolean;
 }
 
-const { listing, title, id, span, lead, open, showType, showUnit, showRead } = Astro.props;
+const { listing, title, id, span, lead, cheapest, open, showType, showUnit, showRead } = Astro.props;
 const price = listing.price;
 const renamed = listing.alias && normalizeSearch(listing.alias) !== normalizeSearch(title);
 const features = [
@@ -42,6 +43,7 @@ function attribution(text: string): string {
     {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
     <h3 class="host-name">{listing.host}</h3>
     {listing.plan && <span class="plan">{listing.plan}</span>}
+    {cheapest && <span class="tile-cheapest">cheapest input</span>}
     {showType && <OfferTag type={listing.type} />}
   </div>
 

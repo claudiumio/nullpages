@@ -16,7 +16,7 @@ Live site: <https://nullpages.aeglelabs.dev>
 | Route | What it is |
 | --- | --- |
 | `/` | the directory: every release, newest first, with sort and release-window filters, plus a GET search over base model, host name, alias, API id, context and capability (`/?q=`) |
-| `/models/<slug>` | one release: title `<base> · abliterated`, release date, then a bento grid with one tile per listing, cheapest input first and largest |
+| `/models/<slug>` | one release: title `<base> · abliterated`, release date, then a bento grid with one tile per listing, the Brazilian company first and largest, then cheapest input |
 | `/models/<old-host-slug>` | 301 to the model-first path, keeping the query string |
 
 Query controls, all server-rendered so they work without JavaScript:

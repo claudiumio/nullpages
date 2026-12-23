@@ -159,6 +159,10 @@ export function listingsCheapestFirst(release: Release): Listing[] {
   });
 }
 
+export function listingsBrazilianFirst(release: Release): Listing[] {
+  return listingsCheapestFirst(release).sort((a, b) => Number(!a.br) - Number(!b.br));
+}
+
 export function commonValue(values: string[]): string | undefined {
   return new Set(values).size === 1 ? values[0] : undefined;
 }
