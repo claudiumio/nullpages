@@ -8,15 +8,13 @@ const SECURITY_HEADERS: Record<string, string> = {
   "X-Frame-Options": "DENY",
 };
 
-const CSP =
-  "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'";
-
+// Astro emits the hash-based Content-Security-Policy header itself (security.csp in astro.config.mjs).
+// This middleware only sets headers Astro does not own.
 function secure(response: Response): Response {
   const headers = new Headers(response.headers);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
   }
-  if (import.meta.env.PROD) headers.set("Content-Security-Policy", CSP);
   return new Response(response.body, {
     status: response.status,
     statusText: response.statusText,
