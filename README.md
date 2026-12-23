@@ -66,6 +66,9 @@ through `@astrojs/cloudflare` (configured by `cloudflare.config.ts`, worker name
 and writes the Worker bundle and assets to `.cloudflare/output/v1/workers/default/`.
 `wrangler.jsonc` points `wrangler deploy` at that bundle and its assets directory.
 
+Before building for your own domain, set `site` in `astro.config.mjs` to its full
+URL (for example, `https://example.com`). Astro uses it for canonical page URLs.
+
 For local deployments, sign in with `wrangler login`. For CI, use your CI secret
 store to set the deploy step's environment variable:
 `CLOUDFLARE_API_TOKEN=<your-cloudflare-api-token>`. Replace only the placeholder
