@@ -164,9 +164,10 @@ function matchesTokens(haystack: string, query: string): boolean {
   const tokens = queryTokens(query);
   // A query with no Latin letter or digit ("模型", "???") finds nothing; only a blank one is no filter.
   if (tokens.length === 0) return query.trim() === "";
+  // A size suffix may follow the number ("1.5" finds 1.5B), but not "V4 1M" for "4.1".
   return tokens.every((token) =>
     token.includes(" ")
-      ? new RegExp(`(?<!\\d)${token}(?![a-z0-9])`).test(haystack)
+      ? new RegExp(`(?<!\\d)${token}(?![ac-z0-9])`).test(haystack)
       : haystack.includes(token),
   );
 }

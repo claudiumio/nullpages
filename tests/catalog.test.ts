@@ -477,6 +477,7 @@ describe("catalog helpers", () => {
     ]);
     expect(names("llama 3.3")).toEqual(["Llama 3.3 70B Instruct"]);
     expect(names("qwen 3.5")).toEqual(["Qwen3.5 27B", "Qwen3.5 4B", "Qwen3.5 9B"]);
+    expect(names("qwen 1.5")).toEqual(["Qwen2.5 1.5B Instruct", "Qwen2.5 1.5B VibeThinker"]);
     expect(names("deepseek-v4.1-flash-1017")).toContain("DeepSeek V4.1 Flash 1017");
   });
 
