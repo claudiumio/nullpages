@@ -213,6 +213,14 @@
       "modelsUrl": "https://orthollm.com/models"
     },
     {
+      "id": "outrun",
+      "name": "Outrun",
+      "pricingUrl": "https://outrun.to/uncensored",
+      "termsUrl": "https://outrun.to/terms",
+      "website": "https://outrun.to",
+      "modelsUrl": "https://outrun.to/uncensored-llm-api"
+    },
+    {
       "id": "ppq",
       "name": "PayPerQ (PPQ.AI)",
       "pricingUrl": "https://ppq.ai/pricing",
@@ -1011,6 +1019,46 @@
       "url": "https://orthollm.com/models/kimi-k3.1-pro-uncensored"
     },
     {
+      "label": "outrun.to/uncensored",
+      "url": "https://outrun.to/uncensored"
+    },
+    {
+      "label": "outrun.to/model/kimi-k3.1-pro-abliterated",
+      "url": "https://outrun.to/model/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "label": "outrun.to/model/qwen4-35b-abliterated",
+      "url": "https://outrun.to/model/qwen4-35b-abliterated"
+    },
+    {
+      "label": "outrun.to/model/glm-5.3-abliterated",
+      "url": "https://outrun.to/model/glm-5.3-abliterated"
+    },
+    {
+      "label": "outrun.to/model/glm-5.3-flash-apex-abliterated",
+      "url": "https://outrun.to/model/glm-5.3-flash-apex-abliterated"
+    },
+    {
+      "label": "outrun.to/model/deepseek-v4.1-flash-1017-abliterated",
+      "url": "https://outrun.to/model/deepseek-v4.1-flash-1017-abliterated"
+    },
+    {
+      "label": "outrun.to/model/mimo-v2.6-flash-abliterated",
+      "url": "https://outrun.to/model/mimo-v2.6-flash-abliterated"
+    },
+    {
+      "label": "outrun.to/model/qwen3.8-27b-abliterated",
+      "url": "https://outrun.to/model/qwen3.8-27b-abliterated"
+    },
+    {
+      "label": "outrun.to/model/qwen4-35b-a3b-abliterated",
+      "url": "https://outrun.to/model/qwen4-35b-a3b-abliterated"
+    },
+    {
+      "label": "outrun.to/model/ling-3.1-flash-abliterated",
+      "url": "https://outrun.to/model/ling-3.1-flash-abliterated"
+    },
+    {
       "label": "api.ppq.ai/v1/models",
       "url": "https://api.ppq.ai/v1/models"
     },
@@ -1229,6 +1277,26 @@
     {
       "label": "uncensoredllm.ai/models/glm-4.6-derestricted-v5",
       "url": "https://uncensoredllm.ai/models/glm-4.6-derestricted-v5"
+    },
+    {
+      "label": "uncensoredllm.ai/abliterated",
+      "url": "https://uncensoredllm.ai/abliterated"
+    },
+    {
+      "label": "uncensoredllm.ai/abliterated",
+      "url": "https://uncensoredllm.ai/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "label": "uncensoredllm.ai/abliterated",
+      "url": "https://uncensoredllm.ai/models/glm-5.3-abliterated"
+    },
+    {
+      "label": "uncensoredllm.ai/abliterated",
+      "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated"
+    },
+    {
+      "label": "uncensoredllm.ai/abliterated",
+      "url": "https://uncensoredllm.ai/models/mimo-v2.6-flash-abliterated"
     },
     {
       "label": "unlid.ai/models",
@@ -2292,7 +2360,7 @@
     {
       "slug": "deepseek-v4-1-flash-abliterated",
       "baseModel": "DeepSeek V4.1 Flash",
-      "summary": "5 hosts · 9 listings",
+      "summary": "5 hosts · 10 listings",
       "tagline": "DeepSeek V4.1 Flash as the host lists it, with no checkpoint named.",
       "listings": [
         {
@@ -2554,6 +2622,45 @@
           }
         },
         {
+          "id": "uncensoredllm-deepseek-v4-1-flash-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$0.8488",
+            "cachedInput": "$0.1455",
+            "output": "$1.6975"
+          },
+          "context": "262K",
+          "maxOutput": "not published",
+          "capabilities": [
+            "text generation"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            },
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated"
+            }
+          ],
+          "readDate": "2026-12-24",
+          "alias": "DeepSeek V4.1 Flash Abliterated",
+          "apiId": "deepseek-v4.1-flash-abliterated",
+          "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+          "caveat": "UncensoredLLM's fast abliterated build of DeepSeek V4.1 Flash.",
+          "abliteration": {
+            "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+            "attribution": "UncensoredLLM models page (read 2026-12-24)",
+            "source": {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            }
+          }
+        },
+        {
           "id": "uncensoredllm-deepseek-v4-1-flash-abliterated-fast",
           "host": "UncensoredLLM",
           "type": "pay-as-you-go",
@@ -2776,7 +2883,7 @@
     {
       "slug": "deepseek-v4-1-flash-1017-abliterated",
       "baseModel": "DeepSeek V4.1 Flash 1017",
-      "summary": "13 hosts · 37 listings",
+      "summary": "14 hosts · 38 listings",
       "tagline": "The 1017 checkpoint of DeepSeek V4.1 Flash, with a context up to 1M tokens.",
       "listings": [
         {
@@ -3228,6 +3335,48 @@
             "source": {
               "label": "unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf",
               "url": "https://unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf"
+            }
+          }
+        },
+        {
+          "id": "outrun-deepseek-v4-1-flash-1017-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$0.60",
+            "cachedInput": "$0.20",
+            "output": "$0.60"
+          },
+          "context": "1,000,000",
+          "maxOutput": "65,536",
+          "capabilities": [
+            "tool calling",
+            "reasoning"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/deepseek-v4.1-flash-1017-abliterated",
+              "url": "https://outrun.to/model/deepseek-v4.1-flash-1017-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+          "apiId": "deepseek-v4.1-flash-1017-abliterated",
+          "modalities": [
+            "text"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
             }
           }
         },
@@ -8701,7 +8850,7 @@
     {
       "slug": "glm-5-3-abliterated",
       "baseModel": "GLM-5.3",
-      "summary": "18 hosts · 27 listings",
+      "summary": "20 hosts · 29 listings",
       "tagline": "GLM-5.3 with tool calling. Context depends on the host, from 256K to 1M tokens.",
       "listings": [
         {
@@ -9189,6 +9338,48 @@
           }
         },
         {
+          "id": "outrun-glm-5-3-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$2.00",
+            "cachedInput": "$0.55",
+            "output": "$2.00"
+          },
+          "context": "1,000,000",
+          "maxOutput": "130,000",
+          "capabilities": [
+            "tool calling",
+            "reasoning"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/glm-5.3-abliterated",
+              "url": "https://outrun.to/model/glm-5.3-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "GLM-5.3 Abliterated",
+          "apiId": "glm-5.3-abliterated",
+          "modalities": [
+            "text"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            }
+          }
+        },
+        {
           "id": "orthollm-glm-5-3-uncensored",
           "host": "OrthoLLM",
           "type": "pay-as-you-go",
@@ -9228,6 +9419,44 @@
             "source": {
               "label": "orthollm.com/pricing",
               "url": "https://orthollm.com/pricing"
+            }
+          }
+        },
+        {
+          "id": "uncensoredllm-glm-5-3-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$2.328",
+            "cachedInput": "$0.7275",
+            "output": "$4.656"
+          },
+          "context": "131K",
+          "maxOutput": "not published",
+          "capabilities": [
+            "text generation"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            },
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/models/glm-5.3-abliterated"
+            }
+          ],
+          "readDate": "2026-12-24",
+          "alias": "GLM-5.3 Abliterated",
+          "apiId": "glm-5.3-abliterated",
+          "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+          "abliteration": {
+            "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+            "attribution": "UncensoredLLM models page (read 2026-12-24)",
+            "source": {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
             }
           }
         },
@@ -9916,7 +10145,7 @@
     {
       "slug": "glm-5-3-flash-abliterated",
       "baseModel": "GLM-5.3 Flash",
-      "summary": "15 hosts · 25 listings",
+      "summary": "16 hosts · 26 listings",
       "tagline": "The smaller GLM-5.3, with image input at some hosts; context runs from 256K to 1M tokens.",
       "listings": [
         {
@@ -10463,6 +10692,50 @@
             "source": {
               "label": "api.unrestricted.sh/v1/models",
               "url": "https://api.unrestricted.sh/v1/models"
+            }
+          }
+        },
+        {
+          "id": "outrun-glm-5-3-flash-apex-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$0.30",
+            "cachedInput": "$0.15",
+            "output": "$1.00"
+          },
+          "context": "1,048,576",
+          "maxOutput": "32,768",
+          "capabilities": [
+            "tool calling",
+            "reasoning",
+            "image input"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/glm-5.3-flash-apex-abliterated",
+              "url": "https://outrun.to/model/glm-5.3-flash-apex-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "Apex Flash 1 Abliterated",
+          "apiId": "glm-5.3-flash-apex-abliterated",
+          "modalities": [
+            "text",
+            "image input"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
             }
           }
         },
@@ -11303,7 +11576,7 @@
     {
       "slug": "kimi-k3-1-pro-abliterated",
       "baseModel": "Kimi K3.1 Pro",
-      "summary": "18 hosts · 29 listings",
+      "summary": "20 hosts · 31 listings",
       "tagline": "Long context and image input. Input prices differ sharply between hosts, so compare before you pick.",
       "listings": [
         {
@@ -11897,6 +12170,51 @@
           }
         },
         {
+          "id": "outrun-kimi-k3-1-pro-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$2.68",
+            "cachedInput": "$0.30",
+            "output": "$5.35"
+          },
+          "context": "833,000 (tested)",
+          "maxOutput": "16,384 (tested at least)",
+          "capabilities": [
+            "tool calling",
+            "reasoning",
+            "structured output",
+            "image input"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/kimi-k3.1-pro-abliterated",
+              "url": "https://outrun.to/model/kimi-k3.1-pro-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "Kimi K3.1 Pro Abliterated",
+          "apiId": "kimi-k3.1-pro-abliterated",
+          "modalities": [
+            "text",
+            "image input"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            }
+          }
+        },
+        {
           "id": "magmarouter-kimi-k3-1-pro-lite-xploded",
           "host": "MagmaRouter",
           "type": "pay-as-you-go",
@@ -12340,6 +12658,44 @@
           }
         },
         {
+          "id": "uncensoredllm-kimi-k3-1-pro-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$22.40",
+            "cachedInput": "$6.048",
+            "output": "$44.80"
+          },
+          "context": "1.05M",
+          "maxOutput": "not published",
+          "capabilities": [
+            "text generation"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            },
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/models/kimi-k3.1-pro-abliterated"
+            }
+          ],
+          "readDate": "2026-12-24",
+          "alias": "Kimi K3.1 Pro Abliterated",
+          "apiId": "kimi-k3.1-pro-abliterated",
+          "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+          "abliteration": {
+            "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+            "attribution": "UncensoredLLM models page (read 2026-12-24)",
+            "source": {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            }
+          }
+        },
+        {
           "id": "silkcompute-kimi-k3-1-pro-uncensored-go-subscription",
           "host": "Silk Compute",
           "type": "subscription",
@@ -12619,7 +12975,7 @@
     {
       "slug": "ling-3-1-flash-abliterated",
       "baseModel": "Ling 3.1 Flash",
-      "summary": "2 hosts · 3 listings",
+      "summary": "3 hosts · 4 listings",
       "tagline": "Ling 3.1 Flash with a 1M-token context.",
       "listings": [
         {
@@ -12656,6 +13012,49 @@
             "source": {
               "label": "api.openuncensored.com/v1/models",
               "url": "https://api.openuncensored.com/v1/models"
+            }
+          }
+        },
+        {
+          "id": "outrun-ling-3-1-flash-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$0.71",
+            "cachedInput": "$0.08",
+            "output": "$2.42"
+          },
+          "context": "781,000 (tested)",
+          "maxOutput": "16,384 (tested at least)",
+          "capabilities": [
+            "tool calling",
+            "reasoning",
+            "structured output"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/ling-3.1-flash-abliterated",
+              "url": "https://outrun.to/model/ling-3.1-flash-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "Ling 3.1 Flash Abliterated",
+          "apiId": "ling-3.1-flash-abliterated",
+          "modalities": [
+            "text"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
             }
           }
         },
@@ -13754,7 +14153,7 @@
     {
       "slug": "mimo-v2-6-flash-abliterated",
       "baseModel": "MiMo V2.6 Flash",
-      "summary": "7 hosts · 8 listings",
+      "summary": "9 hosts · 10 listings",
       "tagline": "MiMo V2.6 Flash with image input, tool calling and a 1M-token context.",
       "listings": [
         {
@@ -14032,6 +14431,88 @@
             "source": {
               "label": "wildwestapi /v1/models",
               "url": "https://wildwestapi.com/v1/models"
+            }
+          }
+        },
+        {
+          "id": "outrun-mimo-v2-6-flash-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$1.00",
+            "cachedInput": "$0.55",
+            "output": "$3.00"
+          },
+          "context": "1,048,576",
+          "maxOutput": "65,536",
+          "capabilities": [
+            "tool calling",
+            "reasoning",
+            "image input"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/mimo-v2.6-flash-abliterated",
+              "url": "https://outrun.to/model/mimo-v2.6-flash-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "MiMo V2.6 Flash Abliterated",
+          "apiId": "mimo-v2.6-flash-abliterated",
+          "modalities": [
+            "text",
+            "image input"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            }
+          }
+        },
+        {
+          "id": "uncensoredllm-mimo-v2-6-flash-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$2.00",
+            "cachedInput": "$1.10",
+            "output": "$6.00"
+          },
+          "context": "1.05M",
+          "maxOutput": "not published",
+          "capabilities": [
+            "text generation"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            },
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/models/mimo-v2.6-flash-abliterated"
+            }
+          ],
+          "readDate": "2026-12-24",
+          "alias": "MiMo V2.6 Flash Abliterated",
+          "apiId": "mimo-v2.6-flash-abliterated",
+          "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+          "abliteration": {
+            "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+            "attribution": "UncensoredLLM models page (read 2026-12-24)",
+            "source": {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
             }
           }
         },
@@ -16843,7 +17324,7 @@
     {
       "slug": "qwen3-8-27b-abliterated",
       "baseModel": "Qwen3.8 27B",
-      "summary": "8 hosts · 19 listings",
+      "summary": "9 hosts · 20 listings",
       "tagline": "A 27B Qwen3.8 with image input and structured output at some hosts. Context depends on the host.",
       "listings": [
         {
@@ -17041,6 +17522,51 @@
             "source": {
               "label": "uncensoredllm.ai/pricing",
               "url": "https://uncensoredllm.ai/pricing"
+            }
+          }
+        },
+        {
+          "id": "outrun-qwen3-8-27b-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$1.08",
+            "cachedInput": "$0.15",
+            "output": "$4.88"
+          },
+          "context": "498,114",
+          "maxOutput": "16,384",
+          "capabilities": [
+            "tool calling",
+            "reasoning",
+            "structured output",
+            "image input"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/qwen3.8-27b-abliterated",
+              "url": "https://outrun.to/model/qwen3.8-27b-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "Qwen 3.8 27B Abliterated",
+          "apiId": "qwen3.8-27b-abliterated",
+          "modalities": [
+            "text",
+            "image input"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
             }
           }
         },
@@ -17859,7 +18385,7 @@
     {
       "slug": "qwen4-35b-abliterated",
       "baseModel": "Qwen4 35B",
-      "summary": "18 hosts · 28 listings",
+      "summary": "19 hosts · 30 listings",
       "tagline": "Low input prices and image input. NotHoly lets you turn reasoning off.",
       "listings": [
         {
@@ -18451,6 +18977,51 @@
           }
         },
         {
+          "id": "outrun-qwen4-35b-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$0.11",
+            "cachedInput": "$0.02",
+            "output": "$0.35"
+          },
+          "context": "989,000 (tested)",
+          "maxOutput": "16,384 (tested at least)",
+          "capabilities": [
+            "tool calling",
+            "reasoning",
+            "structured output",
+            "image input"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/qwen4-35b-abliterated",
+              "url": "https://outrun.to/model/qwen4-35b-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "Qwen4 35B Abliterated",
+          "apiId": "qwen4-35b-abliterated",
+          "modalities": [
+            "text",
+            "image input"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            }
+          }
+        },
+        {
           "id": "oathbreaker-qwen4-35b-a3b",
           "host": "Oathbreaker",
           "type": "pay-as-you-go",
@@ -18727,6 +19298,48 @@
             "source": {
               "label": "wildwestapi /v1/models",
               "url": "https://wildwestapi.com/v1/models"
+            }
+          }
+        },
+        {
+          "id": "outrun-qwen4-35b-a3b-abliterated",
+          "host": "Outrun",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$0.49",
+            "cachedInput": "$0.05",
+            "output": "$2.93"
+          },
+          "context": "494,000 (tested)",
+          "maxOutput": "16,384 (tested at least)",
+          "capabilities": [
+            "tool calling",
+            "structured output"
+          ],
+          "sources": [
+            {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
+            },
+            {
+              "label": "outrun.to/model/qwen4-35b-a3b-abliterated",
+              "url": "https://outrun.to/model/qwen4-35b-a3b-abliterated"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "Qwen4 35B A3B Abliterated",
+          "apiId": "qwen4-35b-a3b-abliterated",
+          "modalities": [
+            "text"
+          ],
+          "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "abliteration": {
+            "text": "Abliterated: Refusal behaviour is removed from the model weights.",
+            "attribution": "Outrun uncensored model table (read 2026-12-22)",
+            "source": {
+              "label": "outrun.to/uncensored",
+              "url": "https://outrun.to/uncensored"
             }
           }
         },

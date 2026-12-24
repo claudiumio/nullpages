@@ -465,8 +465,8 @@ describe("query preservation, labels and document metadata", () => {
     expect(html).toContain(`title="${DISPLAY_LABEL.d2}"`);
     expect(html).toContain(`>${DISPLAY_SHORT.d1}</a>`);
     expect(html).toContain(`>${DISPLAY_SHORT.d2}</a>`);
-    expect(html).not.toContain("CRT-09");
-    expect(html).not.toContain("VT-52");
+    expect(html).not.toContain("Phosphor Ledger");
+    expect(html).not.toContain("Amber Mainframe");
     expect(html).not.toContain("Split view");
   });
 
@@ -481,8 +481,8 @@ describe("query preservation, labels and document metadata", () => {
     expect(model.html).toContain(`title="${DISPLAY_LABEL.d2}"`);
     expect(model.html).toContain(`>${DISPLAY_SHORT.d1}</a>`);
     expect(model.html).toContain(`>${DISPLAY_SHORT.d2}</a>`);
-    expect(model.html).not.toContain("CRT-09");
-    expect(model.html).not.toContain("VT-52");
+    expect(model.html).not.toContain("Phosphor Ledger");
+    expect(model.html).not.toContain("Amber Mainframe");
   });
 
   it("renders a styled HTML 404 with home link and proper color-scheme and canonical", async () => {

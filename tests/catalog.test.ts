@@ -155,8 +155,8 @@ describe("catalog helpers", () => {
   it("keeps deprecated listings in data but hides them from active counts and search", () => {
     const all = releases.flatMap((release) => release.listings);
     const deprecated = all.filter((listing) => listing.deprecated);
-    expect(all).toHaveLength(371);
-    expect(activeListings(all)).toHaveLength(368);
+    expect(all).toHaveLength(384);
+    expect(activeListings(all)).toHaveLength(381);
     expect(deprecated.map((listing) => listing.id).sort()).toEqual([
       "abliteration-abliterated-model-large",
       "notholy-vector-1214",
@@ -230,7 +230,7 @@ describe("catalog helpers", () => {
         Boolean(quote),
       ),
     );
-    expect(quotes).toHaveLength(371);
+    expect(quotes).toHaveLength(384);
     for (const quote of quotes) {
       expect(quote.text, quote.source.url).not.toContain("...");
       expect(quote.text.replace(/…$/, ""), quote.source.url).not.toContain("…");

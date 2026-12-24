@@ -643,22 +643,6 @@
       ]
     },
     {
-      "id": "outrun",
-      "name": "Outrun",
-      "website": "https://outrun.to",
-      "pricingUrl": "https://outrun.to/pricing",
-      "termsUrl": "https://outrun.to/terms",
-      "modelsUrl": "https://outrun.to/uncensored-llm-api",
-      "note": "Checked 2026-12-22. outrun.to/uncensored, /uncensored-llm-api, /pricing and /terms HTTP 200. /uncensored-llm-api: 'Outrun has 40 uncensored and abliterated text model IDs on one OpenAI-compatible key at https://api.outrun.to/v1, from $0.10 per 1M input tokens'; qwen4-35b-abliterated row shows Input $0.11, Output $0.35, Cached $0.02, and 'Refusals removed in the model weights'. No free model is listed; free API credit is one-time $0.10 per eligible new account.",
-      "candidatesNotIncluded": [
-        {
-          "name": "Outrun uncensored/abliterated LLM API",
-          "url": "https://outrun.to/uncensored-llm-api",
-          "reason": "Official pages HTTP 200. No recurring free tier: site banner says 'Eligible new accounts get $0.10 in free API credit. Once per account; abuse limits apply.' Text models are paid per token from a prepaid balance; official page lists 40 uncensored/abliterated text model IDs, e.g. qwen4-35b-abliterated at $0.11 in / $0.35 out per 1M tokens."
-        }
-      ]
-    },
-    {
       "id": "ovhcloud-ai-endpoints",
       "name": "OVHcloud AI Endpoints",
       "website": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",

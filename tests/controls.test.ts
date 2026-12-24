@@ -2,9 +2,9 @@ import { describe, expect, it } from "vitest";
 import { DISPLAY_LABEL, DISPLAY_SHORT, viewHref } from "../src/display";
 
 describe("direction controls URL helpers", () => {
-  it("uses the merged visible labels while keeping the d1 and d2 query values", () => {
-    expect(DISPLAY_LABEL).toEqual({ d1: "Phosphor Ledger", d2: "Amber Mainframe" });
-    expect(DISPLAY_SHORT).toEqual({ d1: "Phosphor", d2: "Amber" });
+  it("uses the main visible labels while keeping the d1 and d2 query values", () => {
+    expect(DISPLAY_LABEL).toEqual({ d1: "CRT-09 (green)", d2: "VT-52 (amber)" });
+    expect(DISPLAY_SHORT).toEqual({ d1: "Green", d2: "Amber" });
   });
 
   it("preserves query state while switching direction and dropping retired compare", () => {

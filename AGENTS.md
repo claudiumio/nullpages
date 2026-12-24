@@ -82,8 +82,8 @@ that generated file is stale.
   controls) must render without JavaScript. Query state lives in the URL. Split view
   (`compare`) is retired: legacy `?compare=1` is ignored and stripped from links.
 - Design tokens live in `src/styles/global.css` (`.dir-scope[data-dir="d1"|"d2"]`).
-  **Phosphor Ledger** (`?d=d1`, CRT-09 dark green phosphor tokens) is the base and
-  **Amber Mainframe** (`?d=d2`, VT-52 amber CRT tokens) is the alternate. Scanlines and glow
+  **CRT-09 (green)** (`?d=d1`, dark green phosphor tokens) is the base and
+  **VT-52 (amber)** (`?d=d2`, amber CRT tokens) is the alternate. Scanlines and glow
   sit below the content, and scanlines show only in the side margins, never behind the
   type. Glitch bursts are ≤300 ms: on theme switch, and on one random heading at a time
   (brand, page and section titles, model and host names) every 2 to 5 s. Body text, numbers

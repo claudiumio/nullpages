@@ -21,7 +21,7 @@ Live site: <https://nullpages.aeglelabs.dev>
 
 Query controls, all server-rendered so they work without JavaScript:
 
-- `?d=d1` (default, **Phosphor Ledger**, green phosphor) or `?d=d2` (**Amber Mainframe**, amber CRT) — visual direction. The internal tokens stay `d1`/`d2` (CRT-09 / VT-52).
+- `?d=d1` (default, **CRT-09 (green)**, green phosphor) or `?d=d2` (**VT-52 (amber)**, amber CRT) — visual theme.
 - `?deprecated=1` — show deprecated host listings on a release page; they are hidden by
   default and counts use only active listings. The release page links the toggle and keeps
   the other query parameters.
