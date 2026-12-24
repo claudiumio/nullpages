@@ -8851,7 +8851,7 @@
       "slug": "glm-5-3-abliterated",
       "baseModel": "GLM-5.3",
       "summary": "20 hosts · 29 listings",
-      "tagline": "GLM-5.3 with tool calling. Context depends on the host, from 256K to 1M tokens.",
+      "tagline": "GLM-5.3 with tool calling. Context depends on the host, from 131K to 1M tokens.",
       "listings": [
         {
           "id": "nanogpt-z-ai-glm-5-3-abliterated",

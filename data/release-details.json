@@ -33,7 +33,7 @@
     }
   },
   "glm-5-3-abliterated": {
-    "tagline": "GLM-5.3 with tool calling. Context depends on the host, from 256K to 1M tokens.",
+    "tagline": "GLM-5.3 with tool calling. Context depends on the host, from 131K to 1M tokens.",
     "released": {
       "date": "2026-08-14",
       "source": {
