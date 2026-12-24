@@ -14,7 +14,7 @@ describe("merged catalog validation invariants", () => {
   });
 
   it("rejects a release date that is invalid, unsourced or after its read date", () => {
-    for (const change of [{ date: "2026-02-30" }, { source: undefined }, { date: "2026-12-24" }]) {
+    for (const change of [{ date: "2026-02-30" }, { source: undefined }, { date: "2099-01-01" }]) {
       const broken = cloneCatalog();
       const release = broken.releases.find((item: any) => item.released);
       expect(release, "catalog has a dated release").toBeDefined();

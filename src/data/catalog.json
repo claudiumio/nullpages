@@ -1689,6 +1689,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-12-01",
+        "source": {
+          "label": "docs.aws.amazon.com/bedrock",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Amazon Ergo",
         "size": "1.1T total, 55B active",
@@ -1883,6 +1891,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-01-20",
+        "source": {
+          "label": "api-docs.deepseek.com/news",
+          "url": "https://api-docs.deepseek.com/news/news250120/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "DeepSeek R1 Distill Llama 70B",
         "size": "70.6B total",
@@ -2056,6 +2072,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-01-20",
+        "source": {
+          "label": "api-docs.deepseek.com/news",
+          "url": "https://api-docs.deepseek.com/news/news250120/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "DeepSeek R1 Distill Qwen 32B",
         "size": "32.8B total",
@@ -2166,6 +2190,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-04-24",
+        "source": {
+          "label": "api-docs.deepseek.com/updates",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "DeepSeek V4 Flash",
         "size": "284B total, 13B active",
@@ -6942,6 +6974,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-04-02",
+        "source": {
+          "label": "blog.google/gemma-4",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Gemma 4 26B A4B",
         "size": "25.2B total, 3.8B active",
@@ -8167,6 +8207,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-04-02",
+        "source": {
+          "label": "blog.google/gemma-4",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Gemma 4 31B",
         "size": "30.7B",
@@ -8291,6 +8339,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-04-02",
+        "source": {
+          "label": "blog.google/gemma-4",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Gemma 4 E2B",
         "size": "2.3B effective (5.1B with embeddings)",
@@ -8397,6 +8453,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-04-02",
+        "source": {
+          "label": "blog.google/gemma-4",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Gemma 4 E4B",
         "size": "4.5B effective (8B with embeddings)",
@@ -8569,6 +8633,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-09-30",
+        "source": {
+          "label": "docs.z.ai/release-notes",
+          "url": "https://docs.z.ai/release-notes/new-released"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "GLM-4.6",
         "size": "356.8B total, 32B active",
@@ -8703,6 +8775,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-01-19",
+        "source": {
+          "label": "x.com/Zai_org",
+          "url": "https://x.com/Zai_org/status/2013261304060866758"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "GLM-4.7 Flash",
         "size": "30B total, 3B active",
@@ -8802,6 +8882,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-06-16",
+        "source": {
+          "label": "docs.z.ai/release-notes",
+          "url": "https://docs.z.ai/release-notes/new-released"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "GLM-5.2",
         "size": "753B total",
@@ -11382,6 +11470,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-11-04",
+        "source": {
+          "label": "x.com/TencentHunyuan",
+          "url": "https://x.com/TencentHunyuan/status/2117887087815139440"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Hy4",
         "size": "770B total (excluding ViT/adapter/DFly2); 49B text + 1.23B vision active",
@@ -11518,6 +11614,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-11-20",
+        "source": {
+          "label": "thinkingmachines.ai/news",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Inkling 2 Mini",
         "size": "26.4B total, 3.4B active (5.4B effective per token with looping)",
@@ -13391,6 +13495,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-11-05",
+        "source": {
+          "label": "developer.ant-ling.com/changelog",
+          "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Ling 3.2 Flash",
         "size": "560B total, 25B active",
@@ -13544,6 +13656,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-04-18",
+        "source": {
+          "label": "ai.meta.com/blog/meta-llama-3",
+          "url": "https://ai.meta.com/blog/meta-llama-3/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Llama 3 70B",
         "size": "70.6B total",
@@ -13677,6 +13797,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-07-23",
+        "source": {
+          "label": "ai.meta.com/blog/meta-llama-3-1",
+          "url": "https://ai.meta.com/blog/meta-llama-3-1/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Llama 3.1 70B Instruct",
         "size": "70.6B total",
@@ -13813,6 +13941,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-07-23",
+        "source": {
+          "label": "ai.meta.com/blog/meta-llama-3-1",
+          "url": "https://ai.meta.com/blog/meta-llama-3-1/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Llama 3.1 8B",
         "size": "8B",
@@ -14098,6 +14234,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-12-06",
+        "source": {
+          "label": "huggingface.co/meta-llama",
+          "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Llama 3.3 70B Instruct",
         "size": "70.6B total",
@@ -14670,6 +14814,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-10-19",
+        "source": {
+          "label": "minimax.io/blog",
+          "url": "https://www.minimax.io/blog/minimax-m31f"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "MiniMax M3.1 Flash",
         "size": "~428B total, 23B active",
@@ -14771,6 +14923,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-12-17",
+        "source": {
+          "label": "docs.mistral.ai/changelogs",
+          "url": "https://docs.mistral.ai/resources/changelogs"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Mistral 5 Nano Preview",
         "size": "95.2B total, 6.7B active",
@@ -14903,6 +15063,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-12-18",
+        "source": {
+          "label": "research.meta.ai/blog",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Muse Glimmer 1.5 30B",
         "size": "29.6B including vision encoder",
@@ -15002,6 +15170,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-05-29",
+        "source": {
+          "label": "x.com/maximelabonne",
+          "url": "https://x.com/maximelabonne/status/1795834650817913114"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "NeuralDaredevil 8B",
         "size": "8.03B total",
@@ -15147,6 +15323,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-08-19",
+        "source": {
+          "label": "x.com/ornith_",
+          "url": "https://x.com/ornith_/status/2090078493640171908"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Ornith 1.5 9B",
         "size": "9.65B total",
@@ -15265,6 +15449,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-09-19",
+        "source": {
+          "label": "qwenlm.github.io/blog/qwen2.5",
+          "url": "https://qwenlm.github.io/blog/qwen2.5/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen2.5 1.5B Instruct",
         "size": "1.54B total",
@@ -15397,6 +15589,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-11-11",
+        "source": {
+          "label": "x.com/WeiboLLM",
+          "url": "https://x.com/WeiboLLM/status/1988109435902832896"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen2.5 1.5B VibeThinker",
         "size": "1.5B (1.78B total)",
@@ -15594,6 +15794,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-09-19",
+        "source": {
+          "label": "qwenlm.github.io/blog/qwen2.5",
+          "url": "https://qwenlm.github.io/blog/qwen2.5/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen2.5 32B Instruct",
         "size": "32.8B total",
@@ -15726,6 +15934,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2024-09-19",
+        "source": {
+          "label": "qwenlm.github.io/blog/qwen2.5",
+          "url": "https://qwenlm.github.io/blog/qwen2.5/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen2.5 7B Instruct",
         "size": "7.6B total",
@@ -15858,6 +16074,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-01-26",
+        "source": {
+          "label": "qwenlm.github.io/blog/qwen2.5-vl",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-vl/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen2.5-VL 3B Instruct",
         "size": "3.75B total",
@@ -15990,6 +16214,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-04-29",
+        "source": {
+          "label": "qwenlm.github.io/blog/qwen3",
+          "url": "https://qwenlm.github.io/blog/qwen3/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3 32B",
         "size": "32.8B total",
@@ -16122,6 +16354,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-08-06",
+        "source": {
+          "label": "x.com/Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/1953128028047102241"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3 4B Instruct 2507",
         "size": "4.02B total",
@@ -16329,6 +16569,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-04-29",
+        "source": {
+          "label": "qwenlm.github.io/blog/qwen3",
+          "url": "https://qwenlm.github.io/blog/qwen3/"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3 8B",
         "size": "8.2B total",
@@ -16469,6 +16717,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2025-10-14",
+        "source": {
+          "label": "x.com/Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/1978150959621734624"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3-VL 4B Instruct",
         "size": "4.44B total",
@@ -16602,6 +16858,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-02-24",
+        "source": {
+          "label": "x.com/Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/2026339351530188939"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3.5 27B",
         "size": "27B total",
@@ -16976,6 +17240,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-03-02",
+        "source": {
+          "label": "x.com/Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/2028460046510965160"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3.5 4B",
         "size": "4.5B total",
@@ -17200,6 +17472,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-03-02",
+        "source": {
+          "label": "x.com/Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/2028460046510965160"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3.5 9B",
         "size": "9B",
@@ -17332,6 +17612,14 @@
           }
         }
       ],
+      "released": {
+        "date": "2026-04-16",
+        "source": {
+          "label": "x.com/Alibaba_Qwen",
+          "url": "https://x.com/Alibaba_Qwen/status/2044768734234243427"
+        },
+        "readDate": "2026-12-24"
+      },
       "model": {
         "baseModel": "Qwen3.6 35B",
         "size": "35B total, 3B active",

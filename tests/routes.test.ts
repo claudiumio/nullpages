@@ -207,13 +207,13 @@ describe("release dates on the directory", () => {
 
   it("opens newest first, with undated models last, and lets the reader change the order", async () => {
     const newest = directorySlugs((await renderIndex()).html);
-    expect(newest[0]).toBe("deepseek-v4-1-flash-1214-abliterated");
+    expect(newest[0]).toBe("muse-glimmer-1-5-30b-abliterated");
     expect(newest).toHaveLength(releases.length);
     const dated = releases.filter((release) => release.released).length;
     const undated = new Set(releases.filter((release) => !release.released).map((release) => release.slug));
     expect(newest.slice(dated).every((slug) => undated.has(slug))).toBe(true);
     const oldest = directorySlugs((await renderIndex("/?sort=oldest")).html);
-    expect(oldest[0]).toBe("deepseek-v4-pro-abliterated");
+    expect(oldest[0]).toBe("llama-3-70b-abliterated");
     const byName = releases
       .map((release) => ({ slug: release.slug, baseModel: release.baseModel }))
       .sort((a, b) => a.baseModel.localeCompare(b.baseModel, "en"))[0].slug;
@@ -223,7 +223,13 @@ describe("release dates on the directory", () => {
   it("filters by release window without JavaScript and keeps it in the other links", async () => {
     vi.useFakeTimers({ now: new Date("2026-12-23T12:00:00Z"), toFake: ["Date"] });
     const { html } = await renderIndex("/?released=30");
-    expect(directorySlugs(html)).toEqual(["deepseek-v4-1-flash-1214-abliterated", "qwen4-35b-abliterated"]);
+    expect(directorySlugs(html)).toEqual([
+      "muse-glimmer-1-5-30b-abliterated",
+      "mistral-5-nano-preview-abliterated",
+      "deepseek-v4-1-flash-1214-abliterated",
+      "qwen4-35b-abliterated",
+      "amazon-ergo-abliterated",
+    ]);
     expect(html).toContain('href="/?released=30&amp;sort=oldest#browse"');
     expect(html).toContain('name="released" value="30"');
     expect(directorySlugs((await renderIndex("/?released=junk")).html)).toHaveLength(releases.length);
@@ -405,9 +411,9 @@ describe("model route", () => {
     const hosts = active.map((_, index) => `listing-${index + 1}`);
     expect(targets).toEqual([...hosts, "names"]);
     for (const id of targets) expect(html).toContain(`id="${id}"`);
-    expect(html).toContain('href="/models/glm-5-3-flash-abliterated?d=d2" rel="prev"');
+    expect(html).toContain('href="/models/ornith-1-5-9b-abliterated?d=d2" rel="prev"');
     expect(html).toContain('href="/models/qwen3-8-27b-abliterated?d=d2" rel="next"');
-    const first = await renderModel("deepseek-v4-1-flash-1214-abliterated");
+    const first = await renderModel("muse-glimmer-1-5-30b-abliterated");
     expect(first.html).not.toContain('rel="prev"');
   });
 
