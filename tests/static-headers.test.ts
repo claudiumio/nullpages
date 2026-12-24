@@ -29,8 +29,6 @@ describe("static asset headers", () => {
     for (const [name, value] of page.headers) {
       if (name !== "content-type") expect(assets.get(name), name).toBe(value);
     }
-    expect(assets.get("content-security-policy")).toBe(
-      "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'",
-    );
+    expect(assets.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'");
   });
 });
