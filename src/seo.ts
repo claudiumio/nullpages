@@ -71,13 +71,14 @@ export function llmsTxt(): string {
     const listings = listingsCheapestFirst(release).map((listing) => {
       const { price } = listing;
       const cost = price.input
-        ? `input ${price.input}, output ${price.output ?? "not published"} (${price.unit})`
+        ? `input ${price.input}, cached input ${price.cachedInput ?? "not published"}, output ${price.output ?? "not published"} (${price.unit})`
         : [price.headline ?? "not published", price.unit].join(", ");
       return [
         `- ${listing.host} (${listing.type})`,
         listing.apiId && `API id \`${listing.apiId}\``,
         cost,
-        price.promo && `promo: ${price.promo}`,
+        price.note,
+        price.promo && [`promo: ${price.promo}`, price.promoDetail].filter(Boolean).join(" "),
         `context ${listing.context}`,
         `max output ${listing.maxOutput}`,
         `read ${listing.readDate}`,

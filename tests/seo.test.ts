@@ -20,6 +20,9 @@ describe("search and agent discovery", () => {
         expect(text).toContain(listing.host);
         expect(text).toContain(listing.sources[0].url);
         if (listing.caveat) expect(text).toContain(listing.caveat);
+        const { cachedInput, promoDetail } = listing.price;
+        if (cachedInput) expect(text).toContain(`cached input ${cachedInput}`);
+        if (promoDetail) expect(text).toContain(promoDetail);
       }
     }
     expect(text).not.toContain("undefined");
