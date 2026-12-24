@@ -8,5 +8,6 @@ export default defineConfig({
     compatibilityDate: "2026-12-08",
     compatibilityFlags: ["nodejs_compat"],
     observability: { enabled: true },
+    previewUrls: false,
   },
 });
