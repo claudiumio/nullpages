@@ -23,6 +23,8 @@ The toolchain runs on Bun. `astro` and `cf` run on Node; commands that load
 `cloudflare.config.ts` (`build`, `preview`, `typecheck`, `deploy`) must not be invoked with
 `--bun`. `bun run test` runs Vitest through Bun because the route tests import `.astro`
 pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
+`bun run test:e2e` runs `tests/e2e/*.spec.ts` with Playwright, desktop and mobile, against the
+built Worker: run `bun run build` first, and `bunx playwright install chromium` once per machine.
 `bun run build:catalog` regenerates `src/data/catalog.json`; `bun run validate` fails when
 that generated file is stale.
 

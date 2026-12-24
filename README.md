@@ -65,6 +65,7 @@ bun run lint           # biome check .
 bun run format         # biome format --write .
 bun run test           # vitest under Bun: data, builder, routes, 404, 301s, headers, contrast
 bun run build          # build:catalog + Astro + Cloudflare Worker build
+bun run test:e2e       # Playwright against the built Worker (run `bun run build` first)
 bun run check          # validate, typecheck, lint, test, build
 bun run preview        # serve the built Worker locally on 0.0.0.0:4321
 bun run deploy:dry     # build + bunx --no-install cf deploy --prebuilt --dry-run (no upload)

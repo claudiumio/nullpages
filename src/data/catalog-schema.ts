@@ -325,7 +325,7 @@ export function validateModelRegistry(input: unknown, aliases: unknown): string[
   return errors;
 }
 
-export function validateReleaseDetails(input: unknown): string[] {
+export function validateReleaseDetails(input: unknown, releaseSlugs?: ReadonlySet<string>): string[] {
   const errors: string[] = [];
   if (!input || typeof input !== "object" || Array.isArray(input)) {
     return ["data/release-details.json: expected an object"];
@@ -333,6 +333,7 @@ export function validateReleaseDetails(input: unknown): string[] {
   for (const [slug, rawDetail] of Object.entries(input as ReleaseDetails)) {
     const where = `data/release-details.json/${slug}`;
     if (!SLUG.test(slug)) errors.push(`${where}: slug must be kebab-case`);
+    if (releaseSlugs && !releaseSlugs.has(slug)) errors.push(`${where}: no release uses this slug`);
     if (!rawDetail || typeof rawDetail !== "object" || Array.isArray(rawDetail)) {
       errors.push(`${where}: detail must be an object`);
       continue;

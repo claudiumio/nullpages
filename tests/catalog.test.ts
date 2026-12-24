@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   activeListings,
+  filterDirectory,
   getRelease,
   legacySlugs,
   listingMatchesQuery,
@@ -465,6 +466,19 @@ describe("catalog helpers", () => {
     const qwen = getRelease("qwen4-35b-abliterated");
     expect(qwen && releaseMatchesQuery(qwen, "Qwen4 35B")).toBe(true);
     expect(qwen && releaseMatchesQuery(qwen, "  qwen4-35b  ")).toBe(true);
+  });
+
+  it("matches a dotted version as one number, not as loose digits", () => {
+    const names = (query: string) => filterDirectory(releases, { query }).map((r) => r.baseModel);
+    expect(names("4.1")).toEqual([
+      "DeepSeek V4.1 Flash",
+      "DeepSeek V4.1 Flash 1017",
+      "DeepSeek V4.1 Flash 1214",
+    ]);
+    expect(names("llama 3.3")).toEqual(["Llama 3.3 70B Instruct"]);
+    expect(names("qwen 3.5")).toEqual(["Qwen3.5 27B", "Qwen3.5 4B", "Qwen3.5 9B"]);
+    expect(names("qwen 1.5")).toEqual(["Qwen2.5 1.5B Instruct", "Qwen2.5 1.5B VibeThinker"]);
+    expect(names("deepseek-v4.1-flash-1017")).toContain("DeepSeek V4.1 Flash 1017");
   });
 
   it("points every legacy slug at an existing release", () => {
