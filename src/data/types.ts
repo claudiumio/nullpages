@@ -31,9 +31,10 @@ export interface HfRepo {
 
 export interface ModelRecord {
   baseModel: string;
-  size: string;
-  context: string;
-  license: string;
+  /** `null` when no primary source confirms the value; renders "metadata not published". */
+  size: string | null;
+  context: string | null;
+  license: string | null;
   hfRepos: HfRepo[];
   sources: SourceLink[];
   readDate: string;

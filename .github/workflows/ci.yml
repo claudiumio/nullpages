@@ -32,4 +32,6 @@ jobs:
       - run: bun run lint
       - run: bun run test
       - run: bun run build
+      - run: bunx --no-install playwright install --with-deps chromium
+      - run: bun run test:e2e
       - run: bunx --no-install cf deploy --prebuilt --dry-run

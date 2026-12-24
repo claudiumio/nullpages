@@ -121,6 +121,24 @@ export function listingsBrazilianFirst(release: Release): Listing[] {
   return listingsCheapestFirst(release).sort((a, b) => Number(!a.br) - Number(!b.br));
 }
 
+// Shortest label that tells each listing apart: host, then offer type, plan and the host's model id.
+export function jumpLabels(listings: Listing[]): string[] {
+  const levels = listings.map((listing) => {
+    const parts = [listing.host, listing.type, listing.plan, listing.apiId ?? listing.alias];
+    return parts.map((_, end) =>
+      parts
+        .slice(0, end + 1)
+        .filter(Boolean)
+        .join(" · "),
+    );
+  });
+  return levels.map(
+    (own) =>
+      own.find((label, level) => levels.filter((other) => other[level] === label).length === 1) ??
+      own[own.length - 1],
+  );
+}
+
 export function commonValue(values: string[]): string | undefined {
   return new Set(values).size === 1 ? values[0] : undefined;
 }
@@ -134,8 +152,24 @@ export function normalizeSearch(value: string): string {
     .trim();
 }
 
+// A dotted version stays one phrase ("4.1" → "4 1"); everything else splits into loose words.
 function queryTokens(query: string): string[] {
-  return normalizeSearch(query).split(" ").filter(Boolean);
+  return query
+    .split(/[^\p{L}\p{M}\p{N}.]+/u)
+    .flatMap((term) => (/\d\.\d/.test(term) ? [normalizeSearch(term)] : normalizeSearch(term).split(" ")))
+    .filter(Boolean);
+}
+
+function matchesTokens(haystack: string, query: string): boolean {
+  const tokens = queryTokens(query);
+  // A query with no Latin letter or digit ("模型", "???") finds nothing; only a blank one is no filter.
+  if (tokens.length === 0) return query.trim() === "";
+  // A size suffix may follow the number ("1.5" finds 1.5B), but not "V4 1M" for "4.1".
+  return tokens.every((token) =>
+    token.includes(" ")
+      ? new RegExp(`(?<!\\d)${token}(?![ac-z0-9])`).test(haystack)
+      : haystack.includes(token),
+  );
 }
 
 function listingHaystack(listing: Listing): string {
@@ -145,15 +179,10 @@ function listingHaystack(listing: Listing): string {
 }
 
 export function listingMatchesQuery(listing: Listing, query: string): boolean {
-  const tokens = queryTokens(query);
-  if (tokens.length === 0) return true;
-  const haystack = listingHaystack(listing);
-  return tokens.every((token) => haystack.includes(token));
+  return matchesTokens(listingHaystack(listing), query);
 }
 
 export function releaseMatchesQuery(release: Release, query: string): boolean {
-  const tokens = queryTokens(query);
-  if (tokens.length === 0) return true;
   const listings = activeListings(release);
   const haystack = normalizeSearch(
     [
@@ -168,7 +197,7 @@ export function releaseMatchesQuery(release: Release, query: string): boolean {
       ...listings.map(listingHaystack),
     ].join(" "),
   );
-  return tokens.every((token) => haystack.includes(token));
+  return matchesTokens(haystack, query);
 }
 
 function bigrams(value: string): Set<string> {
@@ -254,7 +283,7 @@ export function releaseContextExact(release: Release): number {
 export function releaseContextLabel(release: Release): string {
   const exact = releaseContextExact(release);
   if (!exact) return "context not published";
-  if (exact >= 1_000_000) return "1M context";
+  if (exact >= 1_000_000) return `${Math.floor(exact / 100_000) / 10}M context`;
   return `${Math.round(exact / 1000)}K context`;
 }
 

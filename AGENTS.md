@@ -23,6 +23,8 @@ The toolchain runs on Bun. `astro` and `cf` run on Node; commands that load
 `cloudflare.config.ts` (`build`, `preview`, `typecheck`, `deploy`) must not be invoked with
 `--bun`. `bun run test` runs Vitest through Bun because the route tests import `.astro`
 pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
+`bun run test:e2e` runs `tests/e2e/*.spec.ts` with Playwright, desktop and mobile, against the
+built Worker: run `bun run build` first, and `bunx playwright install chromium` once per machine.
 `bun run build:catalog` regenerates `src/data/catalog.json`; `bun run validate` fails when
 that generated file is stale.
 
@@ -37,8 +39,8 @@ that generated file is stale.
 - `data/models.json` is the dated base-model registry (size, native context, license,
   read date, Hugging Face weight repos, sources); `data/model-aliases.json` maps
   host-given base names to registry names before grouping. Never invent missing registry
-  fields: a base without a record, or a record without weight repos, renders the literal
-  `metadata not published`. `G4 MeroMero 26B A4B` stays its own base.
+  fields: a `null` size, context or license, a base without a record, or a record without
+  weight repos renders the literal `metadata not published`. `G4 MeroMero 26B A4B` stays its own base.
 - `data/release-details.json`, keyed by release slug, carries optional curated `tagline`
   copy and optional `released` metadata (maker's announcement date, source URL/label and
   read date). Without an entry, the builder falls back to the generated host/listing

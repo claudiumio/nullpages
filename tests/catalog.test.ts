@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   activeListings,
+  filterDirectory,
   getRelease,
   legacySlugs,
   listingMatchesQuery,
@@ -349,7 +350,7 @@ describe("catalog helpers", () => {
     }
   });
 
-  it("attaches registry metadata to matching bases and leaves unknown bases without it", () => {
+  it("attaches registry metadata to matching bases and keeps unconfirmed fields null", () => {
     const glm = getRelease("glm-5-3-abliterated");
     expect(glm?.model?.baseModel).toBe("GLM-5.3");
     expect(glm?.model?.size).toBe("753B total");
@@ -359,8 +360,18 @@ describe("catalog helpers", () => {
     expect(glm?.model?.hfRepos.length).toBe(5);
     expect(getRelease("qwen4-35b-abliterated")?.model?.baseModel).toBe("Qwen4 35B");
     expect(getRelease("amazon-ergo-abliterated")?.model?.baseModel).toBe("Amazon Ergo");
-    expect(getRelease("qwen4-abliterated")?.model).toBeUndefined();
-    expect(getRelease("neuraldaredevil-8b-abliterated")?.model).toBeUndefined();
+    // Hosts name only the Qwen4 family, so the variant's size and license stay unconfirmed.
+    expect(getRelease("qwen4-abliterated")?.model).toMatchObject({
+      size: null,
+      context: "1,000,000",
+      license: null,
+      hfRepos: [],
+    });
+    expect(getRelease("neuraldaredevil-8b-abliterated")?.model).toMatchObject({
+      size: "8.03B total",
+      context: "8,192",
+      license: "Llama 3 Community License",
+    });
     expect(getRelease("deepseek-v4-pro-abliterated")?.model?.hfRepos).toEqual([]);
   });
 
@@ -465,6 +476,19 @@ describe("catalog helpers", () => {
     const qwen = getRelease("qwen4-35b-abliterated");
     expect(qwen && releaseMatchesQuery(qwen, "Qwen4 35B")).toBe(true);
     expect(qwen && releaseMatchesQuery(qwen, "  qwen4-35b  ")).toBe(true);
+  });
+
+  it("matches a dotted version as one number, not as loose digits", () => {
+    const names = (query: string) => filterDirectory(releases, { query }).map((r) => r.baseModel);
+    expect(names("4.1")).toEqual([
+      "DeepSeek V4.1 Flash",
+      "DeepSeek V4.1 Flash 1017",
+      "DeepSeek V4.1 Flash 1214",
+    ]);
+    expect(names("llama 3.3")).toEqual(["Llama 3.3 70B Instruct"]);
+    expect(names("qwen 3.5")).toEqual(["Qwen3.5 27B", "Qwen3.5 4B", "Qwen3.5 9B"]);
+    expect(names("qwen 1.5")).toEqual(["Qwen2.5 1.5B Instruct", "Qwen2.5 1.5B VibeThinker"]);
+    expect(names("deepseek-v4.1-flash-1017")).toContain("DeepSeek V4.1 Flash 1017");
   });
 
   it("points every legacy slug at an existing release", () => {

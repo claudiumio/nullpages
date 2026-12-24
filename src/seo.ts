@@ -1,4 +1,11 @@
-import { catalog, listingsCheapestFirst, type Release, releases, releaseTitle } from "./data/catalog";
+import {
+  activeListings,
+  catalog,
+  listingsCheapestFirst,
+  type Release,
+  releases,
+  releaseTitle,
+} from "./data/catalog";
 
 export const SITE = "https://nullpages.aeglelabs.dev";
 
@@ -7,7 +14,7 @@ export const SITE_DESCRIPTION =
 
 const modelUrl = (release: Release) => `${SITE}/models/${release.slug}`;
 
-const hostsOf = (release: Release) => [...new Set(release.listings.map((listing) => listing.host))];
+const hostsOf = (release: Release) => [...new Set(activeListings(release).map((listing) => listing.host))];
 
 const lastRead = (release: Release) =>
   release.listings
@@ -17,7 +24,7 @@ const lastRead = (release: Release) =>
 
 export function releaseDescription(release: Release): string {
   const hosts = hostsOf(release);
-  return `${releaseTitle(release)} by API from ${hosts.join(", ")}: prices, context limits and a dated source for each listing.`;
+  return `${releaseTitle(release)} by API${hosts.length > 0 ? ` from ${hosts.join(", ")}` : ""}: prices, context limits and a dated source for each listing.`;
 }
 
 export function homeSchema() {
@@ -75,6 +82,8 @@ export function llmsTxt(): string {
         : [price.headline ?? "not published", price.unit].join(", ");
       return [
         `- ${listing.host} (${listing.type})`,
+        listing.deprecated && "deprecated",
+        listing.deprecated && listing.replacement && `replacement ${listing.replacement}`,
         listing.apiId && `API id \`${listing.apiId}\``,
         cost,
         price.note,

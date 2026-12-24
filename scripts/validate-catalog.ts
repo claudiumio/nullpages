@@ -31,8 +31,10 @@ const releaseDetails = JSON.parse(readFileSync(releaseDetailsPath, "utf8")) as R
 
 const errors = validateHostFiles(hostFiles);
 errors.push(...validateModelRegistry(registryFile, aliases));
-errors.push(...validateReleaseDetails(releaseDetails));
 const built = buildCatalog(hostFiles, legacySlugs, models, aliases, releaseDetails);
+errors.push(
+  ...validateReleaseDetails(releaseDetails, new Set(built.releases.map((release) => release.slug))),
+);
 errors.push(...validateCatalog(built));
 
 const onDisk = existsSync(catalogPath) ? readFileSync(catalogPath, "utf8") : "";

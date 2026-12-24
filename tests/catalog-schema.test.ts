@@ -182,6 +182,12 @@ describe("model registry validation", () => {
     expect(errors).toContain("invalid read date");
   });
 
+  it("accepts null for unconfirmed size, context and license", () => {
+    const registry = cloneRegistry() as any;
+    Object.assign(registry.models[0], { size: null, context: null, license: null });
+    expect(validateModelRegistry(registry, modelAliases)).toEqual([]);
+  });
+
   it("rejects a registry entry without sources and a repo without https or counts", () => {
     const broken = cloneRegistry() as any;
     const withRepo = broken.models.find((model: any) => model.hfRepos.length > 0);

@@ -283,9 +283,11 @@ export function validateModelRegistry(input: unknown, aliases: unknown): string[
     else if (seen.has(rawModel.baseModel))
       errors.push(`${where}: duplicate baseModel "${rawModel.baseModel}"`);
     else seen.add(rawModel.baseModel);
-    if (!isNonEmptyString(rawModel.size)) errors.push(`${where}: missing size`);
-    if (!isNonEmptyString(rawModel.context)) errors.push(`${where}: missing context`);
-    if (!isNonEmptyString(rawModel.license)) errors.push(`${where}: missing license`);
+    if (rawModel.size !== null && !isNonEmptyString(rawModel.size)) errors.push(`${where}: missing size`);
+    if (rawModel.context !== null && !isNonEmptyString(rawModel.context))
+      errors.push(`${where}: missing context`);
+    if (rawModel.license !== null && !isNonEmptyString(rawModel.license))
+      errors.push(`${where}: missing license`);
     if (!isValidIsoDate(rawModel.readDate)) errors.push(`${where}: invalid read date "${rawModel.readDate}"`);
     if (!Array.isArray(rawModel.hfRepos)) {
       errors.push(`${where}: hfRepos must be an array`);
@@ -325,7 +327,7 @@ export function validateModelRegistry(input: unknown, aliases: unknown): string[
   return errors;
 }
 
-export function validateReleaseDetails(input: unknown): string[] {
+export function validateReleaseDetails(input: unknown, releaseSlugs?: ReadonlySet<string>): string[] {
   const errors: string[] = [];
   if (!input || typeof input !== "object" || Array.isArray(input)) {
     return ["data/release-details.json: expected an object"];
@@ -333,6 +335,7 @@ export function validateReleaseDetails(input: unknown): string[] {
   for (const [slug, rawDetail] of Object.entries(input as ReleaseDetails)) {
     const where = `data/release-details.json/${slug}`;
     if (!SLUG.test(slug)) errors.push(`${where}: slug must be kebab-case`);
+    if (releaseSlugs && !releaseSlugs.has(slug)) errors.push(`${where}: no release uses this slug`);
     if (!rawDetail || typeof rawDetail !== "object" || Array.isArray(rawDetail)) {
       errors.push(`${where}: detail must be an object`);
       continue;

@@ -3330,6 +3330,83 @@
         }
       ],
       "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen4",
+      "size": null,
+      "context": "1,000,000",
+      "license": null,
+      "hfRepos": [],
+      "sources": [
+        {
+          "label": "Qwen4 series README: QwenLM/Qwen4 (native 1,000,000-token context window)",
+          "url": "https://github.com/QwenLM/Qwen4"
+        },
+        {
+          "label": "RouterHub model page (names only the Qwen4 family, not the variant)",
+          "url": "https://routerhub.si/models/qwen4-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "baseModel": "NeuralDaredevil 8B",
+      "size": "8.03B total",
+      "context": "8,192",
+      "license": "Llama 3 Community License",
+      "hfRepos": [
+        {
+          "repo": "mlabonne/NeuralDaredevil-8B-abliterated",
+          "url": "https://huggingface.co/mlabonne/NeuralDaredevil-8B-abliterated",
+          "downloads": 13818,
+          "likes": 303,
+          "note": "mlabonne original weights; DPO fine-tune of Daredevil-8B-abliterated"
+        },
+        {
+          "repo": "QuantFactory/NeuralDaredevil-8B-abliterated-GGUF",
+          "url": "https://huggingface.co/QuantFactory/NeuralDaredevil-8B-abliterated-GGUF",
+          "downloads": 6385,
+          "likes": 103,
+          "note": "quantized build linked from the mlabonne model card"
+        },
+        {
+          "repo": "bartowski/NeuralDaredevil-8B-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/NeuralDaredevil-8B-abliterated-GGUF",
+          "downloads": 4608,
+          "likes": 14,
+          "note": "quantized build of NeuralDaredevil 8B abliterated"
+        },
+        {
+          "repo": "mradermacher/NeuralDaredevil-8B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/NeuralDaredevil-8B-abliterated-GGUF",
+          "downloads": 1614,
+          "likes": 2,
+          "note": "quantized build of NeuralDaredevil 8B abliterated"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Model card: mlabonne/NeuralDaredevil-8B-abliterated",
+          "url": "https://huggingface.co/mlabonne/NeuralDaredevil-8B-abliterated"
+        },
+        {
+          "label": "config.json (max_position_embeddings 8192)",
+          "url": "https://huggingface.co/mlabonne/NeuralDaredevil-8B-abliterated/raw/main/config.json"
+        },
+        {
+          "label": "Hugging Face model API (parameter count, license tag)",
+          "url": "https://huggingface.co/api/models/mlabonne/NeuralDaredevil-8B-abliterated"
+        },
+        {
+          "label": "Hugging Face public models API (search; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=NeuralDaredevil-8B-abliterated&sort=downloads&direction=-1&limit=20"
+        },
+        {
+          "label": "OpenUncensored public models API (owned_by mlabonne)",
+          "url": "https://api.openuncensored.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-24"
     }
   ]
 }
