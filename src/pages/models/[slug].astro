@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import ReleaseBody from "../../components/ReleaseBody.astro";
 import NotFoundBody from "../../components/NotFoundBody.astro";
 import { getRelease, legacySlugs, releaseTitle } from "../../data/catalog";
+import { releaseDescription, releaseSchema } from "../../seo";
 
 const { slug } = Astro.params;
 if (slug && Object.hasOwn(legacySlugs, slug)) {
@@ -16,9 +17,11 @@ const title = release ? releaseTitle(release) : "Not found";
 ---
 
 <Base
-  title={release ? `${title} — NullPages` : "Not found — NullPages"}
+  title={release ? `${title}: API hosts and prices — NullPages` : "Not found — NullPages"}
   dir={dir}
-  description={release ? `Compare API hosts for ${title}: input and output prices, context limits and a dated source for each.` : undefined}
+  description={release ? releaseDescription(release) : undefined}
+  schema={release ? releaseSchema(release) : undefined}
+  noindex={!release}
 >
   <main class="dir-scope" data-dir={dir}>
     {release ? <ReleaseBody release={release} /> : <NotFoundBody />}

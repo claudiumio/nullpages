@@ -6,7 +6,7 @@ Astro.response.status = 404;
 const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
 ---
 
-<Base title="Not found — NullPages" dir={dir}>
+<Base title="Not found — NullPages" dir={dir} noindex>
   <main class="dir-scope" data-dir={dir}>
     <NotFoundBody />
   </main>
