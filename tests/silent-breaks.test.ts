@@ -46,8 +46,11 @@ function withListings(slug: string, patches: Partial<Listing>[]): Release {
 describe("deprecated listings outside the model page", () => {
   it("names only hosts with an active listing in the meta description", () => {
     expect(releaseDescription(release("deepseek-v4-1-flash-abliterated"))).not.toContain("NotHoly");
-    for (const item of releases) {
-      const names = releaseDescription(item).split(" by API from ")[1].split(": prices")[0].split(", ");
+    const retired = withListings("glm-5-3-abliterated", [{ host: "Gone", deprecated: true }]);
+    for (const item of [...releases, retired]) {
+      const named = releaseDescription(item).match(/ by API(?: from (.+?))?: prices/);
+      expect(named, item.slug).not.toBeNull();
+      const names = named?.[1]?.split(", ") ?? [];
       expect(new Set(names), item.slug).toEqual(new Set(activeListings(item).map((listing) => listing.host)));
     }
   });
