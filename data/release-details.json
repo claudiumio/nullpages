@@ -119,5 +119,365 @@
       },
       "readDate": "2026-12-23"
     }
+  },
+  "amazon-ergo-abliterated": {
+    "released": {
+      "date": "2026-12-01",
+      "source": {
+        "label": "docs.aws.amazon.com/bedrock",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "deepseek-r1-distill-llama-70b-abliterated": {
+    "released": {
+      "date": "2025-01-20",
+      "source": {
+        "label": "api-docs.deepseek.com/news",
+        "url": "https://api-docs.deepseek.com/news/news250120/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "deepseek-r1-distill-qwen-32b-abliterated": {
+    "released": {
+      "date": "2025-01-20",
+      "source": {
+        "label": "api-docs.deepseek.com/news",
+        "url": "https://api-docs.deepseek.com/news/news250120/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "deepseek-v4-flash-abliterated": {
+    "released": {
+      "date": "2026-04-24",
+      "source": {
+        "label": "api-docs.deepseek.com/updates",
+        "url": "https://api-docs.deepseek.com/updates/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "gemma-4-26b-a4b-abliterated": {
+    "released": {
+      "date": "2026-04-02",
+      "source": {
+        "label": "blog.google/gemma-4",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "gemma-4-31b-abliterated": {
+    "released": {
+      "date": "2026-04-02",
+      "source": {
+        "label": "blog.google/gemma-4",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "gemma-4-e2b-abliterated": {
+    "released": {
+      "date": "2026-04-02",
+      "source": {
+        "label": "blog.google/gemma-4",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "gemma-4-e4b-abliterated": {
+    "released": {
+      "date": "2026-04-02",
+      "source": {
+        "label": "blog.google/gemma-4",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "glm-4-6-abliterated": {
+    "released": {
+      "date": "2025-09-30",
+      "source": {
+        "label": "docs.z.ai/release-notes",
+        "url": "https://docs.z.ai/release-notes/new-released"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "glm-4-7-flash-abliterated": {
+    "released": {
+      "date": "2026-01-19",
+      "source": {
+        "label": "x.com/Zai_org",
+        "url": "https://x.com/Zai_org/status/2013261304060866758"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "glm-5-2-abliterated": {
+    "released": {
+      "date": "2026-06-16",
+      "source": {
+        "label": "docs.z.ai/release-notes",
+        "url": "https://docs.z.ai/release-notes/new-released"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "hy4-abliterated": {
+    "released": {
+      "date": "2026-11-04",
+      "source": {
+        "label": "x.com/TencentHunyuan",
+        "url": "https://x.com/TencentHunyuan/status/2117887087815139440"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "inkling-2-mini-abliterated": {
+    "released": {
+      "date": "2026-11-20",
+      "source": {
+        "label": "thinkingmachines.ai/news",
+        "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "ling-3-2-flash-abliterated": {
+    "released": {
+      "date": "2026-11-05",
+      "source": {
+        "label": "developer.ant-ling.com/changelog",
+        "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "llama-3-70b-abliterated": {
+    "released": {
+      "date": "2024-04-18",
+      "source": {
+        "label": "ai.meta.com/blog/meta-llama-3",
+        "url": "https://ai.meta.com/blog/meta-llama-3/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "llama-3-1-70b-instruct-abliterated": {
+    "released": {
+      "date": "2024-07-23",
+      "source": {
+        "label": "ai.meta.com/blog/meta-llama-3-1",
+        "url": "https://ai.meta.com/blog/meta-llama-3-1/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "llama-3-1-8b-abliterated": {
+    "released": {
+      "date": "2024-07-23",
+      "source": {
+        "label": "ai.meta.com/blog/meta-llama-3-1",
+        "url": "https://ai.meta.com/blog/meta-llama-3-1/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "llama-3-3-70b-instruct-abliterated": {
+    "released": {
+      "date": "2024-12-06",
+      "source": {
+        "label": "huggingface.co/meta-llama",
+        "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "minimax-m3-1-flash-abliterated": {
+    "released": {
+      "date": "2026-10-19",
+      "source": {
+        "label": "minimax.io/blog",
+        "url": "https://www.minimax.io/blog/minimax-m31f"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "mistral-5-nano-preview-abliterated": {
+    "released": {
+      "date": "2026-12-17",
+      "source": {
+        "label": "docs.mistral.ai/changelogs",
+        "url": "https://docs.mistral.ai/resources/changelogs"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "muse-glimmer-1-5-30b-abliterated": {
+    "released": {
+      "date": "2026-12-18",
+      "source": {
+        "label": "research.meta.ai/blog",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "neuraldaredevil-8b-abliterated": {
+    "released": {
+      "date": "2024-05-29",
+      "source": {
+        "label": "x.com/maximelabonne",
+        "url": "https://x.com/maximelabonne/status/1795834650817913114"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "ornith-1-5-9b-abliterated": {
+    "released": {
+      "date": "2026-08-19",
+      "source": {
+        "label": "x.com/ornith_",
+        "url": "https://x.com/ornith_/status/2090078493640171908"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen2-5-1-5b-instruct-abliterated": {
+    "released": {
+      "date": "2024-09-19",
+      "source": {
+        "label": "qwenlm.github.io/blog/qwen2.5",
+        "url": "https://qwenlm.github.io/blog/qwen2.5/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen2-5-32b-instruct-abliterated": {
+    "released": {
+      "date": "2024-09-19",
+      "source": {
+        "label": "qwenlm.github.io/blog/qwen2.5",
+        "url": "https://qwenlm.github.io/blog/qwen2.5/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen2-5-7b-instruct-abliterated": {
+    "released": {
+      "date": "2024-09-19",
+      "source": {
+        "label": "qwenlm.github.io/blog/qwen2.5",
+        "url": "https://qwenlm.github.io/blog/qwen2.5/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen2-5-1-5b-vibethinker-abliterated": {
+    "released": {
+      "date": "2025-11-11",
+      "source": {
+        "label": "x.com/WeiboLLM",
+        "url": "https://x.com/WeiboLLM/status/1988109435902832896"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen2-5-vl-3b-instruct-abliterated": {
+    "released": {
+      "date": "2025-01-26",
+      "source": {
+        "label": "qwenlm.github.io/blog/qwen2.5-vl",
+        "url": "https://qwenlm.github.io/blog/qwen2.5-vl/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-32b-abliterated": {
+    "released": {
+      "date": "2025-04-29",
+      "source": {
+        "label": "qwenlm.github.io/blog/qwen3",
+        "url": "https://qwenlm.github.io/blog/qwen3/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-8b-abliterated": {
+    "released": {
+      "date": "2025-04-29",
+      "source": {
+        "label": "qwenlm.github.io/blog/qwen3",
+        "url": "https://qwenlm.github.io/blog/qwen3/"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-4b-instruct-2507-abliterated": {
+    "released": {
+      "date": "2025-08-06",
+      "source": {
+        "label": "x.com/Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/1953128028047102241"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-vl-4b-instruct-abliterated": {
+    "released": {
+      "date": "2025-10-14",
+      "source": {
+        "label": "x.com/Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/1978150959621734624"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-5-27b-abliterated": {
+    "released": {
+      "date": "2026-02-24",
+      "source": {
+        "label": "x.com/Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/2026339351530188939"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-5-4b-abliterated": {
+    "released": {
+      "date": "2026-03-02",
+      "source": {
+        "label": "x.com/Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/2028460046510965160"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-5-9b-abliterated": {
+    "released": {
+      "date": "2026-03-02",
+      "source": {
+        "label": "x.com/Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/2028460046510965160"
+      },
+      "readDate": "2026-12-24"
+    }
+  },
+  "qwen3-6-35b-abliterated": {
+    "released": {
+      "date": "2026-04-16",
+      "source": {
+        "label": "x.com/Alibaba_Qwen",
+        "url": "https://x.com/Alibaba_Qwen/status/2044768734234243427"
+      },
+      "readDate": "2026-12-24"
+    }
   }
 }
