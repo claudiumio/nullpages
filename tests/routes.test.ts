@@ -379,15 +379,21 @@ describe("model route", () => {
     expect(deepseekPro.html).toContain('<span class="np">metadata not published</span>');
   });
 
-  it("renders literal metadata not published when the registry lacks a base", async () => {
-    for (const slug of ["qwen4-abliterated", "neuraldaredevil-8b-abliterated"]) {
-      const { status, html } = await renderModel(slug);
-      expect(status).toBe(200);
-      expect(html).toContain('<span class="np">metadata not published</span>');
-      expect(html).toContain("Abliterated weights · Hugging Face");
-      expect(html).not.toContain("Abliterated weights · Hugging Face · read");
-      expect(html.match(/metadata not published/g)?.length).toBeGreaterThanOrEqual(4);
-    }
+  it("renders literal metadata not published for unconfirmed registry fields", async () => {
+    const qwen4 = await renderModel("qwen4-abliterated");
+    expect(qwen4.status).toBe(200);
+    expect(qwen4.html).toContain("1,000,000 tokens");
+    expect(qwen4.html).toContain("Base model sources · read 2026-12-24");
+    // Size, license and weight repositories.
+    expect(qwen4.html.match(/<span class="np">metadata not published<\/span>/g)).toHaveLength(3);
+
+    const daredevil = await renderModel("neuraldaredevil-8b-abliterated");
+    expect(daredevil.status).toBe(200);
+    expect(daredevil.html).toContain("8.03B total");
+    expect(daredevil.html).toContain("8,192 tokens");
+    expect(daredevil.html).toContain("Llama 3 Community License");
+    expect(daredevil.html).toContain("https://huggingface.co/mlabonne/NeuralDaredevil-8B-abliterated");
+    expect(daredevil.html).not.toContain('<span class="np">metadata not published</span>');
   });
 
   it("links every host on the page and the neighbouring models", async () => {

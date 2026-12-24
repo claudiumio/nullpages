@@ -187,15 +187,15 @@ const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
             <div class="spec-row"><dt>Base model</dt><dd>{release.baseModel}</dd></div>
             <div class="spec-row">
               <dt>Size · base</dt>
-              <dd>{model ? model.size : <span class="np">metadata not published</span>}</dd>
+              <dd>{model?.size ?? <span class="np">metadata not published</span>}</dd>
             </div>
             <div class="spec-row">
               <dt>Native context · base</dt>
-              <dd>{model ? `${model.context} tokens` : <span class="np">metadata not published</span>}</dd>
+              <dd>{model?.context ? `${model.context} tokens` : <span class="np">metadata not published</span>}</dd>
             </div>
             <div class="spec-row">
               <dt>License · base</dt>
-              <dd>{model ? model.license : <span class="np">metadata not published</span>}</dd>
+              <dd>{model?.license ?? <span class="np">metadata not published</span>}</dd>
             </div>
             {aliases.length > 0 && (
               <div class="spec-row">
@@ -291,7 +291,7 @@ const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
           <p class="fineprint">
             Prices are literal as the host prints them and as its API serves them on {orderedListings[0].readDate}.
             Promo percentages and plan discounts are as printed by the host. “not published” means the host does not publish the value; nothing is estimated.
-            Base model size, native context, license and Hugging Face weight repositories come from the dated model registry; “metadata not published” means the registry has no entry for that base or no public repository for it.
+            Base model size, native context, license and Hugging Face weight repositories come from the dated model registry; “metadata not published” means the registry has no confirmed value for that base or no public repository for it.
             Release titles are base model · abliterated; who abliterated the weights is not a field here. Each host’s commercial name and API id sit beside its listing and in “Also known as”. A base can have different abliterations from different hosts on this page, so each host may serve its own abliteration of that base.
             The Brazilian flag marks a legal entity whose CNPJ and registered seat are printed in the host’s own terms; it never comes from server location.
           </p>

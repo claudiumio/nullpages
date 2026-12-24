@@ -283,9 +283,11 @@ export function validateModelRegistry(input: unknown, aliases: unknown): string[
     else if (seen.has(rawModel.baseModel))
       errors.push(`${where}: duplicate baseModel "${rawModel.baseModel}"`);
     else seen.add(rawModel.baseModel);
-    if (!isNonEmptyString(rawModel.size)) errors.push(`${where}: missing size`);
-    if (!isNonEmptyString(rawModel.context)) errors.push(`${where}: missing context`);
-    if (!isNonEmptyString(rawModel.license)) errors.push(`${where}: missing license`);
+    if (rawModel.size !== null && !isNonEmptyString(rawModel.size)) errors.push(`${where}: missing size`);
+    if (rawModel.context !== null && !isNonEmptyString(rawModel.context))
+      errors.push(`${where}: missing context`);
+    if (rawModel.license !== null && !isNonEmptyString(rawModel.license))
+      errors.push(`${where}: missing license`);
     if (!isValidIsoDate(rawModel.readDate)) errors.push(`${where}: invalid read date "${rawModel.readDate}"`);
     if (!Array.isArray(rawModel.hfRepos)) {
       errors.push(`${where}: hfRepos must be an array`);
