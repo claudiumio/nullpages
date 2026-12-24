@@ -42,7 +42,7 @@ const title = releaseTitle(release);
 const titleParts = releaseTitleParts(release);
 const aliases = releaseAliasEntries(release);
 const model = release.model;
-const hostCount = new Set(orderedListings.map((listing) => listing.host)).size;
+const hostCount = new Set(active.map((listing) => listing.host)).size;
 const type = commonValue(orderedListings.map((listing) => listing.type));
 const unit = commonValue(orderedListings.map((listing) => listing.price.unit));
 const readDate = commonValue(orderedListings.map((listing) => listing.readDate));

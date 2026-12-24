@@ -304,6 +304,11 @@ describe("model route", () => {
     );
     expect(wispShown.html).toContain("notholy-wisp");
     expect(wispShown.html).toContain("replacement <code>notholy-vector-1214</code>");
+    const wispRelease = getRelease("deepseek-v4-1-flash-abliterated");
+    const activeHostCount = new Set(
+      (wispRelease ? activeListings(wispRelease) : []).map((listing) => listing.host),
+    ).size;
+    expect(wispShown.html).toContain(`id="hosts-title">${activeHostCount} hosts</h2>`);
 
     const abliteration = await renderModel("glm-5-3-abliterated");
     expect(abliteration.html).not.toContain('data-deprecated="true"');
