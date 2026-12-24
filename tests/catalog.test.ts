@@ -45,6 +45,17 @@ describe("catalog helpers", () => {
     expect(tokens.map((listing) => listing.host)).toContain("Logits");
   });
 
+  it("sorts literal Free input listings ahead of paid ones and keeps the display text", () => {
+    const deepseek = getRelease("deepseek-v4-1-flash-1214-abliterated");
+    expect(deepseek).toBeDefined();
+    if (!deepseek) return;
+    const free = deepseek.listings.find((listing) => listing.price.input === "Free");
+    expect(free).toMatchObject({ host: "Unlid", price: { input: "Free", output: "Free" } });
+    expect(priceNumber("Free")).toBe(0);
+    expect(priceNumber("Free 1M tokens/day")).toBe(0);
+    expect(listingsCheapestFirst(deepseek)[0].price.input).toBe("Free");
+  });
+
   it("groups hosts that serve the same base under one release and keeps chat-only rows last", () => {
     const deepseek = getRelease("deepseek-v4-1-flash-1214-abliterated");
     expect(deepseek).toBeDefined();
@@ -461,5 +472,14 @@ describe("catalog helpers", () => {
       expect(legacy).not.toBe(target);
       expect(getRelease(target), `target of ${legacy}`).toBeDefined();
     }
+  });
+
+  it("keeps the main NotHoly and GLM redirects in the legacy map", () => {
+    expect(legacySlugs).toMatchObject({
+      "notholy-specter": "glm-5-3-abliterated",
+      "notholy-pulse": "glm-5-3-flash-abliterated",
+      "glm-5-3-abliterated-notholy": "glm-5-3-abliterated",
+      "glm-5-3-flash-abliterated-notholy": "glm-5-3-flash-abliterated",
+    });
   });
 });

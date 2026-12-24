@@ -75,6 +75,8 @@ describe("merged directory helpers", () => {
     );
     expect(prices).toEqual([...prices].sort((a, b) => a - b));
     expect(prices[0]).toBe(Math.min(...prices));
+    const freeListing = getRelease("deepseek-v4-1-flash-1214-abliterated");
+    expect(freeListing && lowestInputPrice(freeListing)).toBe(0);
     const byHost = filterDirectory(releases, { host: "Logits", sort: "providers" });
     expect(byHost.map((release) => release.baseModel)).toEqual(["DeepSeek V4.1 Flash 1214", "Kimi K3.1 Pro"]);
     const chat = filterDirectory(releases, { offer: "chat only" });
@@ -91,6 +93,11 @@ describe("merged directory helpers", () => {
     const ctx = filterDirectory(releases, { tab: "ctx1m" });
     expect(ctx.length).toBeGreaterThan(0);
     expect(ctx.every((release) => releaseContextLabel(release) === "1M context")).toBe(true);
+    const image = filterDirectory(releases, { tab: "image" });
+    expect(image.map((release) => release.slug)).toEqual(
+      expect.arrayContaining(["gemma-4-e2b-abliterated", "gemma-4-e4b-abliterated"]),
+    );
+    expect(image.every((release) => release.listings.length > 0)).toBe(true);
     const byLetter = filterDirectory(releases, { letter: "q" });
     expect(byLetter.length).toBeGreaterThan(0);
     expect(byLetter.every((release) => release.baseModel.startsWith("Q"))).toBe(true);

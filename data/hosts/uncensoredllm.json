@@ -15,6 +15,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.3638",
+        "cachedInput": "$0.1455",
         "output": "$0.3638",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -40,7 +41,7 @@
           "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -86,6 +87,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.194",
+        "cachedInput": "$0.0291",
         "output": "$0.6208",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -111,7 +113,7 @@
           "url": "https://uncensoredllm.ai/models/qwen4-35b-a3b-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -938,6 +940,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.4512",
+        "cachedInput": "$0.1504",
         "output": "$1.88",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -963,7 +966,7 @@
           "url": "https://uncensoredllm.ai/models/glm-5.3-flash-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -1222,6 +1225,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.705",
+        "cachedInput": "$0.1293",
         "output": "$2.9375",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -1247,7 +1251,7 @@
           "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -1293,6 +1297,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.776",
+        "cachedInput": "$0.3104",
         "output": "$3.104",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -1318,7 +1323,7 @@
           "url": "https://uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -1861,6 +1866,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.97",
+        "cachedInput": "$0.097",
         "output": "$3.88",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -1886,7 +1892,7 @@
           "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -1932,6 +1938,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$1.16",
+        "cachedInput": "$1.16",
         "output": "$3.96",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -1957,7 +1964,7 @@
           "url": "https://uncensoredllm.ai/models/ling-3.1-flash-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",
@@ -2003,6 +2010,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$1.0037",
+        "cachedInput": "$0.132",
         "output": "$4.5326",
         "unit": "per 1M tokens",
         "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
@@ -2028,7 +2036,7 @@
           "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-24"
     },
     {
       "host": "UncensoredLLM",

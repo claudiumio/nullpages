@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { buildCatalog, type HostFile, type ReleaseDetails } from "../src/data/build-catalog";
 import {
   validateCatalog,
@@ -9,7 +10,7 @@ import {
 } from "../src/data/catalog-schema";
 import type { ModelRecord } from "../src/data/types";
 
-const root = new URL("..", import.meta.url).pathname;
+const root = fileURLToPath(new URL("..", import.meta.url));
 const hostsDir = join(root, "data/hosts");
 const legacyPath = join(root, "data/legacy-slugs.json");
 const modelsPath = join(root, "data/models.json");

@@ -7,20 +7,26 @@ import "@fontsource/departure-mono/latin-400.css";
 import "../styles/global.css";
 import DirectionControls from "../components/DirectionControls.tsx";
 import { viewHref } from "../display";
+import { SITE_DESCRIPTION } from "../seo";
 
 interface Props {
   title: string;
   dir: "d1" | "d2";
   description?: string;
+  schema?: object;
+  noindex?: boolean;
 }
 
 const {
   title,
   dir,
-  description = "Compare the API hosts that serve abliterated models: input and output prices, context limits and a dated source for each listing.",
+  description = SITE_DESCRIPTION,
+  schema,
+  noindex = false,
 } = Astro.props;
 const site = Astro.site ?? new URL("https://nullpages.aeglelabs.dev");
-const canonical = new URL(Astro.url.pathname, site).href;
+const canonical = new URL(Astro.url.pathname.replace(/(.)\/+$/, "$1"), site).href;
+const image = new URL("/og.png", site).href;
 const homeHref = viewHref("/", Astro.url.search, { dir });
 ---
 
@@ -33,8 +39,20 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
     <meta name="theme-color" content="#07090a" />
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="canonical" href={canonical} />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <title>{title}</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NullPages" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="NullPages: abliterated model API index" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replaceAll("<", "\\u003c")} />}
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>

@@ -1,5 +1,5 @@
 {
-  "readDate": "2026-12-23",
+  "readDate": "2026-12-24",
   "hosts": [
     {
       "id": "abliteratedllm",
@@ -1325,6 +1325,10 @@
     "notholy-shade": "qwen4-35b-abliterated",
     "kimi-k3-1-pro-abliterated-notholy": "kimi-k3-1-pro-abliterated",
     "kimi-k3-1-pro-abliterated-logits": "kimi-k3-1-pro-abliterated",
+    "notholy-specter": "glm-5-3-abliterated",
+    "notholy-pulse": "glm-5-3-flash-abliterated",
+    "glm-5-3-abliterated-notholy": "glm-5-3-abliterated",
+    "glm-5-3-flash-abliterated-notholy": "glm-5-3-flash-abliterated",
     "amazon-ergo-1-0-abliterated": "amazon-ergo-abliterated",
     "llama-3-70b-instruct-abliterated": "llama-3-70b-abliterated",
     "llama-3-1-8b-instruct-abliterated": "llama-3-1-8b-abliterated",
@@ -2180,6 +2184,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.97",
+            "cachedInput": "$0.097",
             "output": "$3.88",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -2198,7 +2203,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "DeepSeek V4 Pro Abliterated",
           "apiId": "deepseek-v4-pro-abliterated",
           "abliteration": {
@@ -3233,6 +3238,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.705",
+            "cachedInput": "$0.1293",
             "output": "$2.9375",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -3251,7 +3257,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
           "apiId": "deepseek-v4.1-flash-1017-abliterated",
           "abliteration": {
@@ -4325,6 +4331,45 @@
       "tagline": "The 1214 checkpoint of DeepSeek V4.1 Flash. Most hosts add tool calling and image input.",
       "listings": [
         {
+          "id": "unlid-deepseek-v4-1-flash-abliterated-free-free-tier",
+          "host": "Unlid",
+          "type": "free tier",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "Free",
+            "cachedInput": "Free",
+            "output": "Free",
+            "note": "Models table prints 'Free | Free | = input' for input/output/cached input; free daily quota with smaller context and output caps."
+          },
+          "context": "33k",
+          "maxOutput": "2k",
+          "capabilities": [
+            "tools",
+            "reasoning"
+          ],
+          "sources": [
+            {
+              "label": "unlid.ai/models",
+              "url": "https://unlid.ai/models"
+            },
+            {
+              "label": "unlid.ai/legal",
+              "url": "https://unlid.ai/legal"
+            }
+          ],
+          "readDate": "2026-12-22",
+          "alias": "DeepSeek V4.1 Flash 1214 · Abliterated (Free)",
+          "apiId": "deepseek-v4.1-flash-abliterated:free",
+          "abliteration": {
+            "text": "Free-tier edition of DeepSeek V4.1 Flash 1214 (Abliterated), FP8, uncensored open-weight model with tools and optional reasoning. Free daily quota with smaller context and output caps; switch to deepseek-v4.1-flash-abliterated …",
+            "attribution": "Unlid model description (models table)",
+            "source": {
+              "label": "unlid.ai/models",
+              "url": "https://unlid.ai/models"
+            }
+          }
+        },
+        {
           "id": "refuseless-deepseek-v4-1-flash-abliterated",
           "host": "Refuseless",
           "type": "pay-as-you-go",
@@ -5144,6 +5189,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.3638",
+            "cachedInput": "$0.1455",
             "output": "$0.3638",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -5162,7 +5208,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
           "apiId": "deepseek-v4.1-flash-1214-abliterated",
           "abliteration": {
@@ -5757,45 +5803,6 @@
             "source": {
               "label": "unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2",
               "url": "https://unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2"
-            }
-          }
-        },
-        {
-          "id": "unlid-deepseek-v4-1-flash-abliterated-free-free-tier",
-          "host": "Unlid",
-          "type": "free tier",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "Free",
-            "cachedInput": "Free",
-            "output": "Free",
-            "note": "Models table prints 'Free | Free | = input' for input/output/cached input; free daily quota with smaller context and output caps."
-          },
-          "context": "33k",
-          "maxOutput": "2k",
-          "capabilities": [
-            "tools",
-            "reasoning"
-          ],
-          "sources": [
-            {
-              "label": "unlid.ai/models",
-              "url": "https://unlid.ai/models"
-            },
-            {
-              "label": "unlid.ai/legal",
-              "url": "https://unlid.ai/legal"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1214 · Abliterated (Free)",
-          "apiId": "deepseek-v4.1-flash-abliterated:free",
-          "abliteration": {
-            "text": "Free-tier edition of DeepSeek V4.1 Flash 1214 (Abliterated), FP8, uncensored open-weight model with tools and optional reasoning. Free daily quota with smaller context and output caps; switch to deepseek-v4.1-flash-abliterated …",
-            "attribution": "Unlid model description (models table)",
-            "source": {
-              "label": "unlid.ai/models",
-              "url": "https://unlid.ai/models"
             }
           }
         },
@@ -10544,6 +10551,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.4512",
+            "cachedInput": "$0.1504",
             "output": "$1.88",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -10562,7 +10570,7 @@
               "url": "https://uncensoredllm.ai/models/glm-5.3-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "GLM-5.3 Flash Abliterated",
           "apiId": "glm-5.3-flash-abliterated",
           "abliteration": {
@@ -10581,6 +10589,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.776",
+            "cachedInput": "$0.3104",
             "output": "$3.104",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -10599,7 +10608,7 @@
               "url": "https://uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "GLM-5.3 Flash Apex Abliterated",
           "apiId": "glm-5.3-flash-apex-abliterated",
           "abliteration": {
@@ -12657,6 +12666,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$1.16",
+            "cachedInput": "$1.16",
             "output": "$3.96",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -12675,7 +12685,7 @@
               "url": "https://uncensoredllm.ai/models/ling-3.1-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "Ling 3.1 Flash Abliterated",
           "apiId": "ling-3.1-flash-abliterated",
           "abliteration": {
@@ -17003,6 +17013,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$1.0037",
+            "cachedInput": "$0.132",
             "output": "$4.5326",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -17021,7 +17032,7 @@
               "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "Qwen3.8 27B Abliterated",
           "apiId": "qwen3.8-27b-abliterated",
           "abliteration": {
@@ -18487,6 +18498,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.194",
+            "cachedInput": "$0.0291",
             "output": "$0.6208",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -18505,7 +18517,7 @@
               "url": "https://uncensoredllm.ai/models/qwen4-35b-a3b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-24",
           "alias": "Qwen4 35B A3B Abliterated",
           "apiId": "qwen4-35b-a3b-abliterated",
           "abliteration": {

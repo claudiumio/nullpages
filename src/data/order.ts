@@ -2,6 +2,7 @@ import type { Listing } from "./types";
 
 export function priceNumber(value: string | undefined): number {
   if (!value) return Number.POSITIVE_INFINITY;
+  if (/^\s*free\b/i.test(value)) return 0;
   const parsed = Number.parseFloat(value.replace(/[^0-9.]/g, ""));
   return Number.isFinite(parsed) ? parsed : Number.POSITIVE_INFINITY;
 }

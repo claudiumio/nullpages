@@ -258,14 +258,18 @@ export function releaseContextLabel(release: Release): string {
   return `${Math.round(exact / 1000)}K context`;
 }
 
+function capabilityKey(value: string): string {
+  const key = value.toLowerCase();
+  if (key === "tools" || key === "tool calls") return "tool calling";
+  if (["image", "images", "image input", "vision"].includes(key)) return "image input";
+  return key;
+}
+
 export function releaseCapabilities(release: Release): Set<string> {
   const caps = new Set<string>();
   for (const listing of activeListings(release)) {
-    for (const cap of listing.capabilities) {
-      const key = cap.toLowerCase();
-      caps.add(key === "tools" ? "tool calling" : key);
-    }
-    for (const mod of listing.modalities ?? []) caps.add(mod.toLowerCase());
+    for (const cap of listing.capabilities) caps.add(capabilityKey(cap));
+    for (const mod of listing.modalities ?? []) caps.add(capabilityKey(mod));
   }
   return caps;
 }
@@ -273,7 +277,7 @@ export function releaseCapabilities(release: Release): Set<string> {
 export function releaseMatchesTab(release: Release, tab: DirectoryTab): boolean {
   if (tab === "ctx1m") return releaseContextExact(release) >= 1_000_000;
   const caps = releaseCapabilities(release);
-  if (tab === "image") return caps.has("image input") || caps.has("image");
+  if (tab === "image") return caps.has("image input");
   if (tab === "reasoning") return caps.has("reasoning");
   if (tab === "tools") return caps.has("tool calling");
   return true;
