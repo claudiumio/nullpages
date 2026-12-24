@@ -5,9 +5,9 @@ the API hosts that serve them. One page per base model (`<base> · abliterated`)
 listing per host and offer type: price, context, max output, the host's own name and API
 id, and the dated source each number was read from.
 
-NullPages lists and organizes only. It does not host weights, downloads, benchmarks,
-accounts or analytics. Built with Astro + React + Bun and deployed as one Cloudflare
-Worker.
+NullPages lists and organizes only. It does not host weights, downloads, benchmarks or
+accounts. Visits are counted with Cloudflare Web Analytics, which uses no cookies. Built
+with Astro + React + Bun and deployed as one Cloudflare Worker.
 
 Live site: <https://nullpages.aeglelabs.dev>
 

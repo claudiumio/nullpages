@@ -68,7 +68,9 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   and controls stay in IBM Plex Mono, 12px or larger. Icons come from Phosphor Bold only
   (`@phosphor-icons/core`), inline as SVG, `aria-hidden`, beside a text label or inside a named control. Host names use Departure Mono in the tile header,
   and indicators (cheapest input, Brazilian company, promo) are badges, cheapest input the filled one.
-- No marketing copy, login, analytics, cookies or institutional footer.
+- No marketing copy, login or institutional footer. Cloudflare Web Analytics stays on: the maintainer
+  uses it to count visits. The `aeglelabs.dev` zone injects it and the CSP in `astro.config.mjs` allows
+  it. The app itself sets no cookies.
 
 ## Deploy
 
