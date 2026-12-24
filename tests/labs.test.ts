@@ -5,12 +5,34 @@ import { releases } from "../src/data/catalog";
 import { labForModel } from "../src/data/labs";
 
 describe("lab logos", () => {
-  it("maps every listed release to a lab with a logo file", () => {
+  it("maps releases of every configured lab to an existing logo file and leaves unknown labs unmapped", () => {
+    const book = JSON.parse(readFileSync(new URL("../src/data/lab-logos.json", import.meta.url), "utf8")) as {
+      labs: Array<{ id: string; logo: string; match: string[] }>;
+    };
+    for (const lab of book.labs) {
+      expect(existsSync(join(process.cwd(), "public", lab.logo)), lab.id).toBe(true);
+    }
+    const used = new Set<string>();
     for (const release of releases) {
       const lab = labForModel(release.baseModel);
-      expect(lab, release.baseModel).not.toBeNull();
       if (!lab) continue;
+      used.add(lab.id);
       expect(existsSync(join(process.cwd(), "public", lab.logo)), release.baseModel).toBe(true);
+    }
+    expect(used).toEqual(new Set(book.labs.map((lab) => lab.id)));
+    for (const baseModel of [
+      "Amazon Ergo",
+      "G4 MeroMero 26B A4B",
+      "Gemma 4 31B",
+      "Hy4",
+      "Llama 3 70B",
+      "MiniMax M3.1 Flash",
+      "Mistral 5 Nano Preview",
+      "Muse Glimmer 1.5 30B",
+      "NeuralDaredevil 8B",
+      "Ornith 1.5 9B",
+    ]) {
+      expect(labForModel(baseModel), baseModel).toBeNull();
     }
   });
 

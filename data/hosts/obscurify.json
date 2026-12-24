@@ -1,0 +1,625 @@
+{
+  "host": {
+    "id": "obscurify",
+    "name": "Obscurify.ai",
+    "operator": "CryptoTalks, LLC",
+    "website": "https://obscurify.ai",
+    "pricingUrl": "https://obscurify.ai/pricing",
+    "termsUrl": "https://obscurify.ai/terms",
+    "modelsUrl": "https://obscurify.ai/abliterated-models"
+  },
+  "listings": [
+    {
+      "host": "Obscurify.ai",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign)",
+      "apiId": "lyber/deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.35",
+        "cachedInput": "$0.023",
+        "output": "$1.40",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign) Thinking",
+      "apiId": "lyber/deepseek-v4.1-flash-1214-abliterated:thinking",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.35",
+        "cachedInput": "$0.023",
+        "output": "$1.40",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance. Thinking variant (reasoning always on)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated-thinking",
+          "url": "https://obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated-thinking"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.35",
+        "cachedInput": "$0.064",
+        "output": "$1.46",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1214-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Ergo Abliterated",
+      "apiId": "lyber/ergo-abliterated",
+      "baseModel": "Amazon Ergo 1.0",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$1.29",
+        "cachedInput": "$0.39",
+        "output": "$3.90",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/lyber/ergo-abliterated",
+          "url": "https://obscurify.ai/models/lyber/ergo-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
+      "apiId": "dealignai/qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.059",
+        "cachedInput": "$0.0088",
+        "output": "$0.19",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/dealignai/qwen4-35b-a3b-abliterated",
+          "url": "https://obscurify.ai/models/dealignai/qwen4-35b-a3b-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Qwen4 Abliterated",
+      "apiId": "routerhub/qwen4-abliterated",
+      "baseModel": "Qwen4",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.29",
+        "cachedInput": "$0.029",
+        "output": "$1.75",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/routerhub/qwen4-abliterated",
+          "url": "https://obscurify.ai/models/routerhub/qwen4-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen/qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.23",
+        "cachedInput": "$0.023",
+        "output": "$1.40",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "524,288",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/qwen/qwen4-35b-a3b-abliterated",
+          "url": "https://obscurify.ai/models/qwen/qwen4-35b-a3b-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Kimi K3.1 Pro Abliterated (YetaLabs)",
+      "apiId": "yetalabs/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$1.91",
+        "cachedInput": "$0.19",
+        "output": "$3.82",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/yetalabs/kimi-k3.1-pro-abliterated",
+          "url": "https://obscurify.ai/models/yetalabs/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)",
+      "apiId": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.37",
+        "cachedInput": "$0.025",
+        "output": "$1.23",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+          "url": "https://obscurify.ai/models/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.44",
+        "cachedInput": "$0.0088",
+        "output": "$1.75",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated Thinking",
+      "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.44",
+        "cachedInput": "$0.0088",
+        "output": "$1.75",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance. Thinking variant (reasoning always on)."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated-thinking",
+          "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated-thinking"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "lyber/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$4.68",
+        "cachedInput": "$0.47",
+        "output": "$17.55",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/lyber/kimi-k3.1-pro-abliterated",
+          "url": "https://obscurify.ai/models/lyber/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "Gemma 4 26B A4B Chimera X Heretic",
+      "apiId": "google/gemma-4-26b-a4b-it-chimeraxheretic",
+      "baseModel": "Gemma 4 26B A4B",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.14",
+        "cachedInput": "$0.070",
+        "output": "$0.44",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/google/gemma-4-26b-a4b-it-chimeraxheretic",
+          "url": "https://obscurify.ai/models/google/gemma-4-26b-a4b-it-chimeraxheretic"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Obscurify.ai",
+      "alias": "MiMo V2.6 Flash Abliterated",
+      "apiId": "xiaomi/mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "subscription",
+      "plan": "Pro, Dev, or Max",
+      "price": {
+        "input": "$0.58",
+        "cachedInput": "$0.32",
+        "output": "$1.75",
+        "headline": "Pro $39/month",
+        "unit": "per 1M tokens",
+        "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+        "attribution": "Obscurify.ai 'Abliterated Models' page",
+        "source": "https://obscurify.ai/abliterated-models"
+      },
+      "sources": [
+        {
+          "label": "obscurify.ai/models/xiaomi/mimo-v2.6-flash-abliterated",
+          "url": "https://obscurify.ai/models/xiaomi/mimo-v2.6-flash-abliterated"
+        },
+        {
+          "label": "obscurify.ai/abliterated-models",
+          "url": "https://obscurify.ai/abliterated-models"
+        },
+        {
+          "label": "obscurify.ai/pricing",
+          "url": "https://obscurify.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliterated Model (Abliteration.ai)",
+      "url": "https://obscurify.ai/models/abliteration-ai/abliterated-model",
+      "reason": "Host model name/catalog do not name a base model (ADR 0011)."
+    },
+    {
+      "name": "Abliterated Large Flash (Abliteration.ai)",
+      "url": "https://obscurify.ai/models/abliteration-ai/abliterated-model-large-flash",
+      "reason": "Host model name/catalog do not name a base model (ADR 0011)."
+    },
+    {
+      "name": "Abliterated Large Flash v2 (Abliteration.ai)",
+      "url": "https://obscurify.ai/models/abliteration-ai/abliterated-model-large-flash-v2",
+      "reason": "Host model name/catalog do not name a base model (ADR 0011)."
+    },
+    {
+      "name": "Abliterated Model Large V2 (Abliteration.ai)",
+      "url": "https://obscurify.ai/models/abliteration-ai/abliterated-model-large-v2",
+      "reason": "Host model name/catalog do not name a base model (ADR 0011)."
+    }
+  ]
+}

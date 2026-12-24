@@ -1,0 +1,170 @@
+{
+  "host": {
+    "id": "near",
+    "name": "NEAR AI Cloud",
+    "operator": "Jasnah, Inc. d/b/a NEAR AI",
+    "website": "https://near.ai",
+    "pricingUrl": "https://near.ai/pricing",
+    "termsUrl": "https://near.ai/terms-of-service",
+    "modelsUrl": "https://near.ai/models"
+  },
+  "listings": [
+    {
+      "host": "NEAR AI Cloud",
+      "alias": "Qwen 3.8 27B Abliterated",
+      "apiId": "Qwen/Qwen3.8-27B-abliterated",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.04",
+        "cachedInput": "$0.018",
+        "output": "$1.35",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from NEAR AI model page (input / cache read / output); pricing.md lists input and output only. Pay per token, no minimums, no subscriptions."
+      },
+      "context": "262K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen 3.8 27B with refusal behavior removed (abliterated), for red teaming, security research and evaluations. Reasoning, tool use, vision and a 262K context window. Served privately from NEAR AI's attested TEE …",
+        "attribution": "NEAR AI model page",
+        "source": "https://near.ai/models/Qwen/Qwen3.8-27B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "near.ai/models/Qwen/Qwen3.8-27B-abliterated",
+          "url": "https://near.ai/models/Qwen/Qwen3.8-27B-abliterated"
+        },
+        {
+          "label": "near.ai/pricing.md",
+          "url": "https://near.ai/pricing.md"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NEAR AI Cloud",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.3",
+        "cachedInput": "$0.006",
+        "output": "$1.2",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from NEAR AI model page (input / cache read / output); pricing.md lists input and output only. Pay per token, no minimums, no subscriptions."
+      },
+      "context": "1.05M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash (October 17, 2026 snapshot) with refusal behavior removed (abliterated), for red teaming, security research and evaluations. Reasoning, coding and tool use, text only, 1M context window. …",
+        "attribution": "NEAR AI model page",
+        "source": "https://near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"
+      },
+      "sources": [
+        {
+          "label": "near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated",
+          "url": "https://near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated"
+        },
+        {
+          "label": "near.ai/pricing.md",
+          "url": "https://near.ai/pricing.md"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NEAR AI Cloud",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.3",
+        "cachedInput": "$0.006",
+        "output": "$1.2",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from NEAR AI model page (input / cache read / output); pricing.md lists input and output only. Pay per token, no minimums, no subscriptions."
+      },
+      "context": "1.05M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash (December 14, 2026 snapshot) with refusal behavior removed (abliterated), for red teaming, security research and evaluations. Reasoning, coding and tool use, 1M context window. …",
+        "attribution": "NEAR AI model page",
+        "source": "https://near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
+      },
+      "sources": [
+        {
+          "label": "near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+          "url": "https://near.ai/models/deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
+        },
+        {
+          "label": "near.ai/pricing.md",
+          "url": "https://near.ai/pricing.md"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NEAR AI Cloud",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "moonshotai/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2",
+        "cachedInput": "$0.2",
+        "output": "$10",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from NEAR AI model page (input / cache read / output); pricing.md lists input and output only. Pay per token, no minimums, no subscriptions."
+      },
+      "context": "1.05M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro with refusal behavior removed (abliterated), for red teaming, security research and evaluations. Reasoning, coding, tool use and image input, 1M-token context window. …",
+        "attribution": "NEAR AI model page",
+        "source": "https://near.ai/models/moonshotai/kimi-k3.1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "near.ai/models/moonshotai/kimi-k3.1-pro-abliterated",
+          "url": "https://near.ai/models/moonshotai/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "near.ai/pricing.md",
+          "url": "https://near.ai/pricing.md"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Non-abliterated models (GLM 5.3, Qwen 3.8 27B, DeepSeek V4.1 Flash 1017/1214, Kimi K3.1 Pro, GLM 5.3 Flash, etc.)",
+      "url": "https://near.ai/pricing",
+      "reason": "Listed without abliterated suffix/description; not declared abliterated."
+    }
+  ]
+}

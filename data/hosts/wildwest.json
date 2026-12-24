@@ -1,0 +1,358 @@
+{
+  "host": {
+    "id": "wildwest",
+    "name": "Wild West",
+    "website": "https://wildwestapi.com",
+    "pricingUrl": "https://wildwestapi.com/pricing",
+    "termsUrl": "https://wildwestapi.com/terms",
+    "modelsUrl": "https://wildwestapi.com/v1/models"
+  },
+  "listings": [
+    {
+      "host": "Wild West",
+      "alias": "DeepSeek V4.1 Flash 1214 Outlaw",
+      "apiId": "deepseek-v4.1-flash-1214-outlaw",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.60",
+        "cachedInput": "$0.11",
+        "output": "$2.50",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "Wild West /v1/models field for deepseek-v4.1-flash-1214-outlaw",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "GLM 5.3 Lite Outlaw",
+      "apiId": "glm-5.3-lite-outlaw",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.86",
+        "cachedInput": "$0.33",
+        "output": "$2.90",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The full GLM 5.3, abliterated, at under half the price: 262K of context, tool calling and reasoning, with no refusals. Text only: it does not take images.",
+        "attribution": "Wild West /v1/models model description",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "Kimi K3.1 Pro Outlaw",
+      "apiId": "kimi-k3.1-pro-outlaw",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$7.50",
+        "cachedInput": "$0.80",
+        "output": "$37.50",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "Wild West /v1/models field for kimi-k3.1-pro-outlaw",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "Kimi K3.1 Pro Lite Outlaw",
+      "apiId": "kimi-k3.1-pro-lite-outlaw",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.80",
+        "cachedInput": "$0.28",
+        "output": "$5.60",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro, abliterated, at well under half the price: 980K of context, tool calling and reasoning, with no refusals. Slower than Kimi K3.1 Pro Outlaw. Text only: it does not take images.",
+        "attribution": "Wild West /v1/models model description",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "Inkling 2 Mini Outlaw",
+      "apiId": "inkling-2-mini-outlaw",
+      "baseModel": "Inkling 2 Mini",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.58",
+        "cachedInput": "$0.058",
+        "output": "$1.98",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "Wild West /v1/models field for inkling-2-mini-outlaw",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "Amazon Ergo Outlaw",
+      "apiId": "amazon-ergo-outlaw",
+      "baseModel": "Amazon Ergo 1.0",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.20",
+        "cachedInput": "$0.66",
+        "output": "$6.66",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "Wild West /v1/models field for amazon-ergo-outlaw",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "Qwen4 35B A3B Outlaw",
+      "apiId": "qwen4-35b-a3b-outlaw",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.24",
+        "cachedInput": "$0.10",
+        "output": "$1.98",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "Wild West /v1/models field for qwen4-35b-a3b-outlaw",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "Ling 3.2 Flash Outlaw",
+      "apiId": "ling-3.2-flash-outlaw",
+      "baseModel": "Ling 3.2 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.464",
+        "cachedInput": "$0.0464",
+        "output": "$1.584",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "Wild West /v1/models field for ling-3.2-flash-outlaw",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Wild West",
+      "alias": "MiMo V2.6 Flash Outlaw",
+      "apiId": "mimo-v2.6-flash-outlaw",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "cachedInput": "$0.50",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Xiaomi MiMo with the refusal direction removed. A million tokens of context, tool calling and vision.",
+        "attribution": "Wild West /v1/models model description",
+        "source": "https://wildwestapi.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "wildwestapi /v1/models",
+          "url": "https://wildwestapi.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://wildwestapi.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Standard models without abliterated true (glm-5.3-outlaw, glm-5.3-flash-outlaw, hy4-outlaw, deepseek-v4.1-flash-1017-outlaw, deepseek-v4.1-flash-lite-1017-outlaw, qwen3.8-27b-outlaw, qwen3.8-27b-fast-outlaw, etc.)",
+      "url": "https://wildwestapi.com/v1/models",
+      "reason": "API field abliterated is false or absent; not declared abliterated (ADR 0003)."
+    }
+  ]
+}

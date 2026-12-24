@@ -1,0 +1,234 @@
+{
+  "host": {
+    "id": "refuseless",
+    "name": "Refuseless",
+    "operator": "DPLS Systems LLC",
+    "website": "https://refuseless.com",
+    "pricingUrl": "https://refuseless.com/pricing",
+    "termsUrl": "https://refuseless.com/terms",
+    "modelsUrl": "https://refuseless.com/models"
+  },
+  "listings": [
+    {
+      "host": "Refuseless",
+      "alias": "GLM 5.3 Abliterated",
+      "apiId": "glm-5.3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "cachedInput": "$0.15",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "Per-token USD rates from Refuseless pricing page (pay as you go)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Abliterated is Z AI's GLM-5.3 with the refusal behavior removed from the weights by abliteration.",
+        "attribution": "Refuseless model page",
+        "source": "https://refuseless.com/models/glm-5.3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "refuseless.com/models/glm-5.3-abliterated",
+          "url": "https://refuseless.com/models/glm-5.3-abliterated"
+        },
+        {
+          "label": "refuseless.com/pricing",
+          "url": "https://refuseless.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Refuseless",
+      "alias": "GLM 5.3 Flash Abliterated",
+      "apiId": "glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.025",
+        "output": "$0.50",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Flash Abliterated is Z AI's GLM-5.3-Flash with the refusal behavior removed from the weights by abliteration.",
+        "attribution": "Refuseless model page",
+        "source": "https://refuseless.com/models/glm-5.3-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "refuseless.com/models/glm-5.3-flash-abliterated",
+          "url": "https://refuseless.com/models/glm-5.3-flash-abliterated"
+        },
+        {
+          "label": "refuseless.com/pricing",
+          "url": "https://refuseless.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Refuseless",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.11",
+        "cachedInput": "$0.019",
+        "output": "$0.38",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Abliterated is DeepSeek's DeepSeek-V4.1-Flash with the refusal behavior removed from the weights by abliteration.",
+        "attribution": "Refuseless model page",
+        "source": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "refuseless.com/models/deepseek-v4.1-flash-abliterated",
+          "url": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated"
+        },
+        {
+          "label": "refuseless.com/pricing",
+          "url": "https://refuseless.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Refuseless",
+      "alias": "DeepSeek V4.1 Flash 1214 Fast Abliterated",
+      "apiId": "deepseek-v4.1-flash-abliterated-fast",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.025",
+        "output": "$0.45",
+        "unit": "per 1M tokens",
+        "note": "Fast tier listed separately on pricing page (250 tps); /models/deepseek-v4.1-flash-abliterated-fast renders the standard variant spec (model id deepseek-v4.1-flash-abliterated, max output 131,072). Base checkpoint 1214 per host name 'DeepSeek V4.1 Flash 1214 Fast Abliterated'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Fast Abliterated",
+        "attribution": "Refuseless pricing page, Abliterated models table",
+        "source": "https://refuseless.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "refuseless.com/pricing",
+          "url": "https://refuseless.com/pricing"
+        },
+        {
+          "label": "refuseless.com/models",
+          "url": "https://refuseless.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Refuseless",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.40",
+        "cachedInput": "$0.14",
+        "output": "$2.80",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro Abliterated is Moonshot AI's Kimi-K3.1-Pro with the refusal behavior removed from the weights by abliteration.",
+        "attribution": "Refuseless model page",
+        "source": "https://refuseless.com/models/kimi-k3.1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "refuseless.com/models/kimi-k3.1-pro-abliterated",
+          "url": "https://refuseless.com/models/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "refuseless.com/pricing",
+          "url": "https://refuseless.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Refuseless",
+      "alias": "Qwen4 35B Abliterated",
+      "apiId": "qwen4-35b-abliterated",
+      "baseModel": "Qwen4 35B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.05",
+        "cachedInput": "$0.0075",
+        "output": "$0.16",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B Abliterated is an open-weight model with the refusal behavior removed from the weights by abliteration.",
+        "attribution": "Refuseless model page",
+        "source": "https://refuseless.com/models/qwen4-35b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "refuseless.com/models/qwen4-35b-abliterated",
+          "url": "https://refuseless.com/models/qwen4-35b-abliterated"
+        },
+        {
+          "label": "refuseless.com/pricing",
+          "url": "https://refuseless.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Standard (non-abliterated) models",
+      "url": "https://refuseless.com/pricing",
+      "reason": "Pricing table lists 7 Standard models (e.g. DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro, Ergo 1.0) that are not abliterated."
+    }
+  ]
+}

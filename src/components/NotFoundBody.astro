@@ -2,6 +2,11 @@
 import { releases } from "../data/catalog";
 import { viewHref } from "../display";
 
+interface Props {
+  slug?: string;
+}
+
+const { slug } = Astro.props;
 const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
 const homeHref = viewHref("/", Astro.url.search, { dir });
 ---
@@ -9,7 +14,13 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
 <div class="page">
   <div class="not-found" id="main-content">
     <h1 class="page-title">Not found</h1>
-    <p>No model lives at this address. The link may be mistyped, or the model is not in the catalog.</p>
-    <p><a class="release-link" href={homeHref}>See all {releases.length} models</a></p>
+    <p>
+      {slug ? (
+        <>No release lives at <code>/models/{slug}</code>. Every page is named by its base model: <code>&lt;base&gt;-abliterated</code>.</>
+      ) : (
+        <>No model lives at this address. The link may be mistyped, or the model is not in the catalog.</>
+      )}
+    </p>
+    <p><a class="release-link" href={homeHref}>← all releases</a> · See all {releases.length} models</p>
   </div>
 </div>

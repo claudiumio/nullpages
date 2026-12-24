@@ -1,0 +1,190 @@
+{
+  "host": {
+    "id": "ai-horde",
+    "name": "AI Horde",
+    "website": "https://aihorde.net",
+    "pricingUrl": "https://haidra-org.github.io/AI-Horde/reference/service_limits/",
+    "termsUrl": "https://aihorde.net/terms",
+    "modelsUrl": "https://oai.aihorde.net/v1/models"
+  },
+  "listings": [
+    {
+      "host": "AI Horde",
+      "alias": "debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+      "apiId": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
+      "baseModel": "Gemma 4 E2B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "free",
+        "unit": "per token",
+        "note": "Free service run by volunteer workers; no paid tier. Omit the API key to use anonymous key 0000000000 with lowest queue priority. Ordinary submit limits: 2/second and 90/minute per address. OpenAI-compatible chat front: 5 concurrent open requests per source (max_inflight 1,000; max_inflight_per_source 5), nonstream timeout 300 s, stream timeout 600 s. Free text allowances depend on queue: at <=1 minute estimated backlog up to 4,096 output and 16,384 input tokens; at 5 minutes backlog the floors are 512 output and 4,096 input tokens, falling linearly between. No daily request cap published. Worker-declared max_length: 2,048."
+      },
+      "context": "16,384",
+      "maxOutput": "2,048",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This release uses Arbitrary-Rank Ablation (ARA) via Heretic.",
+        "attribution": "Austriani model card (Hugging Face)",
+        "source": "https://huggingface.co/Austriani/Gemma-4-E2B-it-ARA-Abliterated"
+      },
+      "sources": [
+        {
+          "label": "huggingface.co/Austriani/Gemma-4-E2B-it-ARA-Abliterated",
+          "url": "https://huggingface.co/Austriani/Gemma-4-E2B-it-ARA-Abliterated"
+        },
+        {
+          "label": "oai.aihorde.net/v1/models",
+          "url": "https://oai.aihorde.net/v1/models"
+        },
+        {
+          "label": "AI Horde service limits",
+          "url": "https://haidra-org.github.io/AI-Horde/reference/service_limits/"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AI Horde",
+      "alias": "G4-MeroMero-26B-A4B-it-uncensored-heretic",
+      "apiId": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+      "baseModel": "G4 MeroMero 26B A4B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "free",
+        "unit": "per token",
+        "note": "Free service run by volunteer workers; no paid tier. Omit the API key to use anonymous key 0000000000 with lowest queue priority. Ordinary submit limits: 2/second and 90/minute per address. OpenAI-compatible chat front: 5 concurrent open requests per source (max_inflight 1,000; max_inflight_per_source 5), nonstream timeout 300 s, stream timeout 600 s. Free text allowances depend on queue: at <=1 minute estimated backlog up to 4,096 output and 16,384 input tokens; at 5 minutes backlog the floors are 512 output and 4,096 input tokens, falling linearly between. No daily request cap published. Worker-declared max_length: 16,384."
+      },
+      "context": "131,072",
+      "maxOutput": "16,384",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This is a decensored version of zerofata/G4-MeroMero-26B-A4B, made using Heretic v1.2.0 with the Arbitrary-Rank Ablation (ARA) method …",
+        "attribution": "llmfan46 model card (Hugging Face)",
+        "source": "https://huggingface.co/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+      },
+      "sources": [
+        {
+          "label": "huggingface.co/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+          "url": "https://huggingface.co/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+        },
+        {
+          "label": "oai.aihorde.net/v1/models",
+          "url": "https://oai.aihorde.net/v1/models"
+        },
+        {
+          "label": "AI Horde service limits",
+          "url": "https://haidra-org.github.io/AI-Horde/reference/service_limits/"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AI Horde",
+      "alias": "Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
+      "apiId": "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
+      "baseModel": "Gemma 4 E4B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "free",
+        "unit": "per token",
+        "note": "Free service run by volunteer workers; no paid tier. Omit the API key to use anonymous key 0000000000 with lowest queue priority. Ordinary submit limits: 2/second and 90/minute per address. OpenAI-compatible chat front: 5 concurrent open requests per source (max_inflight 1,000; max_inflight_per_source 5), nonstream timeout 300 s, stream timeout 600 s. Free text allowances depend on queue: at <=1 minute estimated backlog up to 4,096 output and 16,384 input tokens; at 5 minutes backlog the floors are 512 output and 4,096 input tokens, falling linearly between. No daily request cap published. Worker-declared max_length: 4,096."
+      },
+      "context": "25,600",
+      "maxOutput": "4,096",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This is a decensored version of google/gemma-4-E4B-it, made using Heretic v1.2.0 with the Arbitrary-Rank Ablation (ARA) method",
+        "attribution": "llmfan46 model card (Hugging Face)",
+        "source": "https://huggingface.co/llmfan46/Gemma-4-E4B-it-Ultra-Uncensored-Heretic"
+      },
+      "sources": [
+        {
+          "label": "huggingface.co/llmfan46/Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
+          "url": "https://huggingface.co/llmfan46/Gemma-4-E4B-it-Ultra-Uncensored-Heretic"
+        },
+        {
+          "label": "oai.aihorde.net/v1/models",
+          "url": "https://oai.aihorde.net/v1/models"
+        },
+        {
+          "label": "AI Horde service limits",
+          "url": "https://haidra-org.github.io/AI-Horde/reference/service_limits/"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AI Horde",
+      "alias": "gemma-4-31B-it-heretic",
+      "apiId": "koboldcpp/gemma-4-31B-it-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "free",
+        "unit": "per token",
+        "note": "Free service run by volunteer workers; no paid tier. Omit the API key to use anonymous key 0000000000 with lowest queue priority. Ordinary submit limits: 2/second and 90/minute per address. OpenAI-compatible chat front: 5 concurrent open requests per source (max_inflight 1,000; max_inflight_per_source 5), nonstream timeout 300 s, stream timeout 600 s. Free text allowances depend on queue: at <=1 minute estimated backlog up to 4,096 output and 16,384 input tokens; at 5 minutes backlog the floors are 512 output and 4,096 input tokens, falling linearly between. No daily request cap published. Not listed on oai.aihorde.net/v1/models: the workers for this model declare accepts_chat_jobs=false, so it is served through the native text API only. Worker declaration: max_context_length 262,144 and max_length 262,144 (worker max_length, not a separately published output cap)."
+      },
+      "context": "262,144",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This is a decensored version of google/gemma-4-31B-it, made using Heretic v1.2.0 with the Arbitrary-Rank Ablation (ARA) method (with row-norm preservation)",
+        "attribution": "coder3101 model card (Hugging Face)",
+        "source": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic"
+      },
+      "sources": [
+        {
+          "label": "huggingface.co/coder3101/gemma-4-31B-it-heretic",
+          "url": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic"
+        },
+        {
+          "label": "AI Horde workers API",
+          "url": "https://aihorde.net/api/v2/workers?type=text"
+        },
+        {
+          "label": "AI Horde service limits",
+          "url": "https://haidra-org.github.io/AI-Horde/reference/service_limits/"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Other 17 models in oai.aihorde.net/v1/models (L3-8B-Stheno, Lunaris, Skyfall, Lumimaid, Magnum and others)",
+      "url": "https://oai.aihorde.net/v1/models",
+      "reason": "Not declared abliterated by host or editor; only 4 models above match declared abliteration cards"
+    },
+    {
+      "name": "Uncensored/heretic ids not matching the four listings",
+      "url": "https://aihorde.net/api/v2/workers?type=text",
+      "reason": "No abliteration declaration found for them; excluded under ADR 0003"
+    }
+  ]
+}

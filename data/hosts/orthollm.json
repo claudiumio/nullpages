@@ -1,0 +1,259 @@
+{
+  "host": {
+    "id": "orthollm",
+    "name": "OrthoLLM",
+    "website": "https://orthollm.com",
+    "pricingUrl": "https://orthollm.com/pricing",
+    "termsUrl": "https://orthollm.com/terms-of-service",
+    "modelsUrl": "https://orthollm.com/models"
+  },
+  "listings": [
+    {
+      "host": "OrthoLLM",
+      "alias": "DeepSeek V4.1 Flash Uncensored Fast",
+      "apiId": "deepseek-v4.1-flash-uncensored-fast",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.32",
+        "cachedInput": "$0.018",
+        "output": "$1.00",
+        "unit": "per 1M tokens",
+        "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 94.4%."
+      },
+      "context": "1M",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+        "attribution": "OrthoLLM pricing page FAQ",
+        "source": "https://orthollm.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "orthollm.com/pricing",
+          "url": "https://orthollm.com/pricing"
+        },
+        {
+          "label": "orthollm.com/models/deepseek-v4.1-flash-uncensored-fast",
+          "url": "https://orthollm.com/models/deepseek-v4.1-flash-uncensored-fast"
+        },
+        {
+          "label": "orthollm.com/about",
+          "url": "https://orthollm.com/about"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OrthoLLM",
+      "alias": "DeepSeek V4.1 Flash Uncensored",
+      "apiId": "deepseek-v4.1-flash-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.30",
+        "cachedInput": "$0.018",
+        "output": "$0.95",
+        "unit": "per 1M tokens",
+        "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 94%."
+      },
+      "context": "1M",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+        "attribution": "OrthoLLM pricing page FAQ",
+        "source": "https://orthollm.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "orthollm.com/pricing",
+          "url": "https://orthollm.com/pricing"
+        },
+        {
+          "label": "orthollm.com/models/deepseek-v4.1-flash-uncensored",
+          "url": "https://orthollm.com/models/deepseek-v4.1-flash-uncensored"
+        },
+        {
+          "label": "orthollm.com/about",
+          "url": "https://orthollm.com/about"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OrthoLLM",
+      "alias": "Qwen4 35B-A3B Uncensored",
+      "apiId": "qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.088",
+        "cachedInput": "$0.0044",
+        "output": "$0.53",
+        "unit": "per 1M tokens",
+        "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 95%."
+      },
+      "context": "1M",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+        "attribution": "OrthoLLM pricing page FAQ",
+        "source": "https://orthollm.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "orthollm.com/pricing",
+          "url": "https://orthollm.com/pricing"
+        },
+        {
+          "label": "orthollm.com/models/qwen4-35b-a3b-uncensored",
+          "url": "https://orthollm.com/models/qwen4-35b-a3b-uncensored"
+        },
+        {
+          "label": "orthollm.com/about",
+          "url": "https://orthollm.com/about"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OrthoLLM",
+      "alias": "GLM-5.3 Flash Uncensored",
+      "apiId": "glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.024",
+        "output": "$0.40",
+        "unit": "per 1M tokens",
+        "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 80%."
+      },
+      "context": "1M",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+        "attribution": "OrthoLLM pricing page FAQ",
+        "source": "https://orthollm.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "orthollm.com/pricing",
+          "url": "https://orthollm.com/pricing"
+        },
+        {
+          "label": "orthollm.com/models/glm-5.3-flash-uncensored",
+          "url": "https://orthollm.com/models/glm-5.3-flash-uncensored"
+        },
+        {
+          "label": "orthollm.com/about",
+          "url": "https://orthollm.com/about"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OrthoLLM",
+      "alias": "GLM-5.3 Uncensored",
+      "apiId": "glm-5.3-uncensored",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.20",
+        "cachedInput": "$0.40",
+        "output": "$7.30",
+        "unit": "per 1M tokens",
+        "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 81.8%."
+      },
+      "context": "1M",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+        "attribution": "OrthoLLM pricing page FAQ",
+        "source": "https://orthollm.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "orthollm.com/pricing",
+          "url": "https://orthollm.com/pricing"
+        },
+        {
+          "label": "orthollm.com/models/glm-5.3-uncensored",
+          "url": "https://orthollm.com/models/glm-5.3-uncensored"
+        },
+        {
+          "label": "orthollm.com/about",
+          "url": "https://orthollm.com/about"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OrthoLLM",
+      "alias": "Kimi K3.1 Pro Uncensored",
+      "apiId": "kimi-k3.1-pro-uncensored",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.40",
+        "cachedInput": "$0.24",
+        "output": "$12.00",
+        "unit": "per 1M tokens",
+        "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 90%."
+      },
+      "context": "1M",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+        "attribution": "OrthoLLM pricing page FAQ",
+        "source": "https://orthollm.com/pricing"
+      },
+      "sources": [
+        {
+          "label": "orthollm.com/pricing",
+          "url": "https://orthollm.com/pricing"
+        },
+        {
+          "label": "orthollm.com/models/kimi-k3.1-pro-uncensored",
+          "url": "https://orthollm.com/models/kimi-k3.1-pro-uncensored"
+        },
+        {
+          "label": "orthollm.com/about",
+          "url": "https://orthollm.com/about"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": []
+}

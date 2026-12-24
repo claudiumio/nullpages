@@ -3,6 +3,7 @@ import ArrowLeft from "@phosphor-icons/core/bold/arrow-left-bold.svg";
 import ArrowRight from "@phosphor-icons/core/bold/arrow-right-bold.svg";
 import type { Release } from "../data/catalog";
 import {
+  activeListings,
   bentoSpans,
   commonValue,
   filterDirectory,
@@ -14,27 +15,38 @@ import {
   releaseTitle,
   releaseTitleParts,
   releases,
+  sourceLabel,
 } from "../data/catalog";
 import { viewHref } from "../display";
 import Listing from "./Listing.astro";
 
 interface Props {
   release: Release;
+  includeDeprecated?: boolean;
+  deprecatedHref?: string;
 }
 
-const { release } = Astro.props;
-const crumbDir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
-const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
-const orderedListings = listingsBrazilianFirst(release);
-const cheapest = listingsCheapestFirst(release)[0];
-const orderNote = orderedListings[0].br ? "Brazilian company first, then cheapest input" : "cheapest input first";
+const { release, includeDeprecated = false, deprecatedHref = "?deprecated=1" } = Astro.props;
+const allListings = listingsCheapestFirst(release);
+const active = activeListings(release);
+const deprecatedCount = allListings.length - active.length;
+const visibleListings = includeDeprecated ? allListings : active;
+const visibleRelease: Release = { ...release, listings: visibleListings };
+const orderedListings = listingsBrazilianFirst(visibleRelease);
+const cheapest = listingsCheapestFirst(visibleRelease)[0];
+const tokenListing = cheapest;
+const orderNote = orderedListings[0]?.br
+  ? "Brazilian company first, then cheapest input"
+  : "cheapest input first";
 const title = releaseTitle(release);
 const titleParts = releaseTitleParts(release);
 const aliases = releaseAliasEntries(release);
+const model = release.model;
 const hostCount = new Set(orderedListings.map((listing) => listing.host)).size;
 const type = commonValue(orderedListings.map((listing) => listing.type));
 const unit = commonValue(orderedListings.map((listing) => listing.price.unit));
 const readDate = commonValue(orderedListings.map((listing) => listing.readDate));
+const formatCount = (value: number) => new Intl.NumberFormat("en-US").format(value);
 
 const jumps = orderedListings.map((listing, index) => ({
   href: `#listing-${index + 1}`,
@@ -51,6 +63,19 @@ const siblings = [
   { label: "Next model", rel: "next", item: newestFirst[position + 1] },
 ].filter(({ item }) => item);
 
+const seenSources = new Set<string>();
+const sources = [
+  ...orderedListings.flatMap((listing) => [
+    ...listing.sources,
+    ...(listing.br ? [{ label: sourceLabel(listing.br.termsUrl), url: listing.br.termsUrl }] : []),
+  ]),
+].filter((source) => {
+  if (seenSources.has(source.url)) return false;
+  seenSources.add(source.url);
+  return true;
+});
+const crumbDir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
+const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
 ---
 
 <div class="page release-page">
@@ -92,6 +117,15 @@ const siblings = [
       <h2 class="section-title" id="hosts-title">{hostCount === 1 ? "1 host" : `${hostCount} hosts`}</h2>
       <p class="section-note">{[hostCount > 1 && orderNote, type, unit, readDate && `read ${readDate}`].filter(Boolean).join(" · ")}</p>
     </div>
+    {deprecatedCount > 0 && (
+      <p class="section-note deprecated-note">
+        {includeDeprecated
+          ? `${deprecatedCount} deprecated ${deprecatedCount === 1 ? "listing" : "listings"} shown`
+          : `${deprecatedCount} deprecated ${deprecatedCount === 1 ? "listing" : "listings"} hidden`}
+        {" · "}
+        <a href={deprecatedHref} data-deprecated-toggle="true">{includeDeprecated ? "hide deprecated" : "show deprecated"}</a>
+      </p>
+    )}
 
     <ul class="bento">
       {orderedListings.map((listing, rowIndex) => (
@@ -138,6 +172,133 @@ const siblings = [
       we never estimate one.
     </p>
   </section>
+
+  {tokenListing && (
+    <section class="section" id="specs" aria-labelledby="specs-title">
+      <div class="section-head">
+        <h2 class="section-title" id="specs-title">Specs &amp; provenance</h2>
+        <p class="section-note">What the host publishes, plus where every number came from.</p>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-card">
+          <dl class="spec-list">
+            <div class="spec-row"><dt>Release</dt><dd>{title}</dd></div>
+            <div class="spec-row"><dt>Base model</dt><dd>{release.baseModel}</dd></div>
+            <div class="spec-row">
+              <dt>Size · base</dt>
+              <dd>{model ? model.size : <span class="np">metadata not published</span>}</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Native context · base</dt>
+              <dd>{model ? `${model.context} tokens` : <span class="np">metadata not published</span>}</dd>
+            </div>
+            <div class="spec-row">
+              <dt>License · base</dt>
+              <dd>{model ? model.license : <span class="np">metadata not published</span>}</dd>
+            </div>
+            {aliases.length > 0 && (
+              <div class="spec-row">
+                <dt>Also known as</dt>
+                <dd>
+                  {aliases.map((entry, index) => (
+                    <>
+                      {index > 0 && " · "}
+                      {entry.label} ({entry.hosts.join(", ")})
+                      {entry.apiIds.length > 0 && <> · API id {entry.apiIds.join(", ")}</>}
+                    </>
+                  ))}
+                </dd>
+              </div>
+            )}
+            {tokenListing.apiId && (
+              <div class="spec-row"><dt>Host API id · {tokenListing.host}</dt><dd><code>{tokenListing.apiId}</code></dd></div>
+            )}
+            <div class="spec-row">
+              <dt>Context · {tokenListing.host}</dt>
+              <dd>{tokenListing.context}</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Max output · {tokenListing.host}</dt>
+              <dd>
+                {tokenListing.maxOutput === "not published"
+                  ? "not published"
+                  : `${tokenListing.maxOutput} tokens`}
+              </dd>
+            </div>
+            {tokenListing.modalities && (
+              <div class="spec-row"><dt>Modalities</dt><dd>{tokenListing.modalities.join(" · ")}</dd></div>
+            )}
+            {tokenListing.price.note && (
+              <div class="spec-row"><dt>Pricing note</dt><dd>{tokenListing.price.note}</dd></div>
+            )}
+            {tokenListing.price.promo && (
+              <div class="spec-row">
+                <dt>Promo</dt>
+                <dd>{tokenListing.price.promo}{tokenListing.price.promoDetail ? ` · ${tokenListing.price.promoDetail}` : ""}</dd>
+              </div>
+            )}
+            <div class="spec-row">
+              <dt>Capabilities</dt>
+              <dd>{tokenListing.capabilities.includes("not published") ? "not published" : tokenListing.capabilities.join(" · ")}</dd>
+            </div>
+            {tokenListing.billing && (
+              <div class="spec-row"><dt>Host billing</dt><dd>{tokenListing.billing}</dd></div>
+            )}
+            {tokenListing.br && (
+              <div class="spec-row">
+                <dt>BR entity</dt>
+                <dd>
+                  {tokenListing.br.entity} — CNPJ {tokenListing.br.cnpj}, {tokenListing.br.place} ·{" "}
+                  <a href={tokenListing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms ↗</a>
+                </dd>
+              </div>
+            )}
+          </dl>
+        </div>
+
+        <div class="spec-card sources-block">
+          <h3 class="label">Sources · read {orderedListings[0].readDate}</h3>
+          <ul class="source-list weights-source-list">
+            {sources.map((source) => (
+              <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>
+            ))}
+          </ul>
+          <h3 class="label">Abliterated weights · Hugging Face{model ? ` · read ${model.readDate}` : ""}</h3>
+          {model && model.hfRepos.length > 0 ? (
+            <ul class="source-list weight-list">
+              {model.hfRepos.map((repo) => (
+                <li>
+                  <a href={repo.url} target="_blank" rel="noopener noreferrer">{repo.repo} ↗</a>
+                  <span class="repo-meta">downloads {formatCount(repo.downloads)} · likes {formatCount(repo.likes)}</span>
+                  {repo.note && <span class="repo-note">{repo.note}</span>}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="fineprint"><span class="np">metadata not published</span></p>
+          )}
+          {model && model.sources.length > 0 && (
+            <>
+              <h3 class="label">Base model sources · read {model.readDate}</h3>
+              <ul class="source-list">
+                {model.sources.map((source) => (
+                  <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>
+                ))}
+              </ul>
+            </>
+          )}
+          <p class="fineprint">
+            Prices are literal as the host prints them and as its API serves them on {orderedListings[0].readDate}.
+            Promo percentages and plan discounts are as printed by the host. “not published” means the host does not publish the value; nothing is estimated.
+            Base model size, native context, license and Hugging Face weight repositories come from the dated model registry; “metadata not published” means the registry has no entry for that base or no public repository for it.
+            Release titles are base model · abliterated; who abliterated the weights is not a field here. Each host’s commercial name and API id sit beside its listing and in “Also known as”. A base can have different abliterations from different hosts on this page, so each host may serve its own abliteration of that base.
+            The Brazilian flag marks a legal entity whose CNPJ and registered seat are printed in the host’s own terms; it never comes from server location.
+          </p>
+        </div>
+      </div>
+    </section>
+  )}
 
   <nav class="siblings" aria-label="Other models">
     {siblings.map(({ label, rel, item }) => (

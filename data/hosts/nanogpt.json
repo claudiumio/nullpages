@@ -1,0 +1,1552 @@
+{
+  "host": {
+    "id": "nanogpt",
+    "name": "NanoGPT",
+    "operator": "NanoGPT LLC (Delaware limited liability company)",
+    "website": "https://nano-gpt.com",
+    "pricingUrl": "https://nano-gpt.com/pricing",
+    "termsUrl": "https://nano-gpt.com/terms",
+    "modelsUrl": "https://nano-gpt.com/models/text"
+  },
+  "listings": [
+    {
+      "host": "NanoGPT",
+      "alias": "Abliterated Model Large",
+      "apiId": "abliteration-ai/abliterated-model-large",
+      "baseModel": "GLM 5.2",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3",
+        "cachedInput": "$0.30",
+        "output": "$5",
+        "unit": "per 1M tokens",
+        "note": "Input $3/m, Cached input $0.30/m, Output $5/m"
+      },
+      "context": "1M",
+      "maxOutput": "999,990",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliteration.ai's unrestricted large text reasoning model is derived from GLM-5.2 and weight-modified to reduce refusals compared with the base model. It supports native tool calling, structured output, automatic prompt caching, …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/abliteration-ai/abliterated-model-large",
+          "url": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Abliterated Large Flash",
+      "apiId": "abliteration-ai/abliterated-model-large-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1",
+        "cachedInput": "$0.10",
+        "output": "$2",
+        "unit": "per 1M tokens",
+        "note": "Input $1/m, Output $2/m, Cached input $0.10/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large Flash is an uncensored reasoning model based on DeepSeek V4.1-Flash-1017. It accepts text and images and returns text, with tool calling, JSON mode, JSON Schema output, and automatic prompt caching. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-flash"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-flash",
+          "url": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-flash"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Abliterated Large Flash v2",
+      "apiId": "abliteration-ai/abliterated-model-large-flash-v2",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1",
+        "cachedInput": "$0.10",
+        "output": "$2",
+        "unit": "per 1M tokens",
+        "note": "Input $1/m, Output $2/m, Cached input $0.10/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large Flash v2 accepts text and images and returns text. It supports reasoning, parallel tool calls, and automatic prompt caching. Input and output share a 1,048,576-token context window, with up to 262,144 tokens …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-flash-v2"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-flash-v2",
+          "url": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-flash-v2"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Abliterated Model Large V2",
+      "apiId": "abliteration-ai/abliterated-model-large-v2",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3",
+        "cachedInput": "$0.30",
+        "output": "$5",
+        "unit": "per 1M tokens",
+        "note": "Input $3/m, Cached input $0.30/m, Output $5/m"
+      },
+      "context": "1M",
+      "maxOutput": "999,990",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliteration.ai's default unrestricted large text reasoning model is derived from GLM-5.3 and weight-modified to reduce refusals compared with the base model. It supports native tool calling, structured output, automatic prompt …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-v2"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-v2",
+          "url": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model-large-v2"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
+      "apiId": "dealignai/qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.05",
+        "cachedInput": "$0.0075",
+        "output": "$0.16",
+        "unit": "per 1M tokens",
+        "note": "Input $0.05/m, Cached input $0.0075/m, Output $0.16/m"
+      },
+      "context": "262,144",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DealignAI's abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), listed as FP8 (vendor-stated, unverified; public checkpoint reference is mixed-precision NVFP4). …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/dealignai/qwen4-35b-a3b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/dealignai/qwen4-35b-a3b-abliterated",
+          "url": "https://nano-gpt.com/models/text/dealignai/qwen4-35b-a3b-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.375",
+        "cachedInput": "$0.0075",
+        "output": "$1.5",
+        "unit": "per 1M tokens",
+        "note": "Input $0.375/m, Cached input $0.0075/m, Output $1.50/m"
+      },
+      "context": "1M",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) version of DeepSeek V4.1 Flash 1017. Text only, with tool calling, optional reasoning and up to a 1M-token context window.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'.. Merged API variant in same release: deepseek/deepseek-v4.1-flash-1017-abliterated:thinking"
+      },
+      "context": "1M",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) version of DeepSeek V4.1 Flash 1017. Text only, with tool calling, optional reasoning and up to a 1M-token context window.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.3",
+        "cachedInput": "$0.055",
+        "output": "$1.25",
+        "unit": "per 1M tokens",
+        "note": "Input $0.30/m, Cached input $0.055/m, Output $1.25/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) variant of DeepSeek V4.1 Flash 1214 with a 1M-token context window, 131K output limit, text and image input, default reasoning (can be disabled), tool calling, parallel tools, and structured …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) variant of DeepSeek V4.1 Flash 1214 with a 1M-token context window, 131K output limit, text and image input, default reasoning (can be disabled), tool calling, parallel tools, and structured …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.22",
+        "cachedInput": "$0.033",
+        "output": "$0.836",
+        "unit": "per 1M tokens",
+        "note": "Input $0.22/m, Cached input $0.033/m, Output $0.836/m"
+      },
+      "context": "262,144",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An experimental abliterated (refusal-removed) version of DeepSeek V4.1 Flash, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-abliterated",
+          "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "deepseek/deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "262,144",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An experimental abliterated (refusal-removed) version of DeepSeek V4.1 Flash, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-abliterated",
+          "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Llama 3 70B abliterated",
+      "apiId": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "baseModel": "Llama 3.1 70B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.7",
+        "output": "$0.7",
+        "unit": "per 1M tokens",
+        "note": "Average cost: $0.0016"
+      },
+      "context": "8,192",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (removed restrictions and censorship) version of Llama 3.1 70b.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+          "url": "https://nano-gpt.com/models/text/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Llama 3 70B abliterated",
+      "apiId": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+      "baseModel": "Llama 3.1 70B Instruct",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "8,192",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (removed restrictions and censorship) version of Llama 3.1 70b.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+          "url": "https://nano-gpt.com/models/text/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen 3.8 27B Uncensored Fast by Heabsy",
+      "apiId": "heabsy/qwen3.8-27b-uncensored-fast",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1",
+        "cachedInput": "$0.22",
+        "output": "$3",
+        "unit": "per 1M tokens",
+        "note": "Input $1.00/m, Cached input $0.22/m, Output $3.00/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "235,929",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Heabsy's NVFP4 build of Qwen3.8-27B by Alibaba Cloud, with refusal removal based on huihui-ai's Huihui-Qwen3.8-27B-abliterated. Quantized and calibrated by Heabsy, with unpublished weights under the Heabsy Model License. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/heabsy/qwen3.8-27b-uncensored-fast"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/heabsy/qwen3.8-27b-uncensored-fast",
+          "url": "https://nano-gpt.com/models/text/heabsy/qwen3.8-27b-uncensored-fast"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek R1 Llama 70B Abliterated",
+      "apiId": "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
+      "baseModel": "DeepSeek R1 Distill Llama 70B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.7",
+        "output": "$0.7",
+        "unit": "per 1M tokens",
+        "note": "Average cost: $0.0019"
+      },
+      "context": "16,384",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Uncensored version of the Deepseek R1 Llama 70B model",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek R1 Llama 70B Abliterated",
+      "apiId": "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
+      "baseModel": "DeepSeek R1 Distill Llama 70B",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "16,384",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Uncensored version of the Deepseek R1 Llama 70B model",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek R1 Qwen Abliterated",
+      "apiId": "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+      "baseModel": "DeepSeek R1 Distill Qwen 32B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.4",
+        "output": "$1.4",
+        "unit": "per 1M tokens",
+        "note": "Average cost: $0.0026"
+      },
+      "context": "16,384",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Uncensored version of the Deepseek R1 Qwen 32B model",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek R1 Qwen Abliterated",
+      "apiId": "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+      "baseModel": "DeepSeek R1 Distill Qwen 32B",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "16,384",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Uncensored version of the Deepseek R1 Qwen 32B model",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Llama 3.3 70B Instruct abliterated",
+      "apiId": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+      "baseModel": "Llama 3.3 70B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.7",
+        "output": "$0.7",
+        "unit": "per 1M tokens",
+        "note": "Average cost: $0.0011"
+      },
+      "context": "16,384",
+      "maxOutput": "16,384",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (removed restrictions and censorship) version of Llama 3.3 70b.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Llama 3.3 70B Instruct abliterated",
+      "apiId": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+      "baseModel": "Llama 3.3 70B Instruct",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "16,384",
+      "maxOutput": "16,384",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (removed restrictions and censorship) version of Llama 3.3 70b.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen 2.5 32B Abliterated",
+      "apiId": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "baseModel": "Qwen2.5 32B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.7",
+        "output": "$0.7",
+        "unit": "per 1M tokens",
+        "note": "Average cost: $0.0026"
+      },
+      "context": "32,768",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Uncensored version of Qwen 2.5 32B Instruct with restrictions removed.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/Qwen2.5-32B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/Qwen2.5-32B-Instruct-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen 2.5 32B Abliterated",
+      "apiId": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "baseModel": "Qwen2.5 32B Instruct",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "32,768",
+      "maxOutput": "8,192",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Uncensored version of Qwen 2.5 32B Instruct with restrictions removed.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/huihui-ai/Qwen2.5-32B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+          "url": "https://nano-gpt.com/models/text/huihui-ai/Qwen2.5-32B-Instruct-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)",
+      "apiId": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.315",
+        "cachedInput": "$0.021",
+        "output": "$1.05",
+        "unit": "per 1M tokens",
+        "note": "Input $0.315/m, Cached input $0.021/m, Output $1.05/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "943,718",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This model is based on DeepSeek-V4.1-Flash-1017-lossless-CSF by Local Inference Lab, Inc., a non-profit organization, available at https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-lossless-CSF. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+          "url": "https://nano-gpt.com/models/text/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)",
+      "apiId": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "943,718",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This model is based on DeepSeek-V4.1-Flash-1017-lossless-CSF by Local Inference Lab, Inc., a non-profit organization, available at https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-lossless-CSF. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+          "url": "https://nano-gpt.com/models/text/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign)",
+      "apiId": "lyber/deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.3",
+        "cachedInput": "$0.02",
+        "output": "$1.2",
+        "unit": "per 1M tokens",
+        "note": "Input $0.30/m, Cached input $0.02/m, Output $1.20/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Dealign’s abliterated DeepSeek V4.1 Flash 1214 checkpoint accepts text and images, calls tools, and returns structured JSON. Reasoning is off by default.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/lyber/deepseek-v4.1-flash-1214-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/lyber/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://nano-gpt.com/models/text/lyber/deepseek-v4.1-flash-1214-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Ergo Abliterated",
+      "apiId": "lyber/ergo-abliterated",
+      "baseModel": "Amazon Ergo 1.0",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.1",
+        "output": "$3.33",
+        "unit": "per 1M tokens",
+        "note": "Input $1.10/M, Cached input $0.33/M, Output $3.33/M"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "A text-only abliterated variant of Amazon Ergo for coding and agent work. Supports function tools and always reasons at high effort.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/lyber/ergo-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/lyber/ergo-abliterated",
+          "url": "https://nano-gpt.com/models/text/lyber/ergo-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Kimi K3.1 Pro Abliterated (Lyber)",
+      "apiId": "lyber/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$4",
+        "cachedInput": "$0.40",
+        "output": "$15",
+        "unit": "per 1M tokens",
+        "note": "Input $4.00/m, Cached input $0.40/m, Output $15.00/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro Abliterated served by Lyber.ai.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/lyber/kimi-k3.1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/lyber/kimi-k3.1-pro-abliterated",
+          "url": "https://nano-gpt.com/models/text/lyber/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Obliteratus Kimi K3.1 Pro",
+      "apiId": "obliteratus/kimi-k3.1-pro-obliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2",
+        "cachedInput": "$0.20",
+        "output": "$10",
+        "unit": "per 1M tokens",
+        "note": "Input $2.00/m, Cached input $0.20/m, Output $10.00/m"
+      },
+      "context": "1M",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Obliteratus Kimi K3.1 Pro is an uncensored FP4 variant of Moonshot AI's Kimi K3.1 Pro abliterated by Obliteratus and hosted by Venice. It supports text and vision (up to 10 base64 or URL images), default reasoning with selectable …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/obliteratus/kimi-k3.1-pro-obliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/obliteratus/kimi-k3.1-pro-obliterated",
+          "url": "https://nano-gpt.com/models/text/obliteratus/kimi-k3.1-pro-obliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored)",
+      "apiId": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.019",
+        "output": "$0.45",
+        "unit": "per 1M tokens",
+        "note": "Input $0.12/m, Cached input $0.019/m, Output $0.45/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "OpenUncensored FP8 abliterated DeepSeek V4.1 Flash 1214 with a 1M-token context window, 131K output limit, text and image input, optional reasoning (off by default), tool calling, parallel and sequential tools, prompt caching, …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/openuncensored/deepseek-v4.1-flash-1214-uncensored"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/openuncensored/deepseek-v4.1-flash-1214-uncensored",
+          "url": "https://nano-gpt.com/models/text/openuncensored/deepseek-v4.1-flash-1214-uncensored"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored)",
+      "apiId": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'.. Merged API variant in same release: openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "OpenUncensored FP8 abliterated DeepSeek V4.1 Flash 1214 with a 1M-token context window, 131K output limit, text and image input, optional reasoning (off by default), tool calling, parallel and sequential tools, prompt caching, …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/openuncensored/deepseek-v4.1-flash-1214-uncensored"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/openuncensored/deepseek-v4.1-flash-1214-uncensored",
+          "url": "https://nano-gpt.com/models/text/openuncensored/deepseek-v4.1-flash-1214-uncensored"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen/qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.2",
+        "cachedInput": "$0.02",
+        "output": "$1.2",
+        "unit": "per 1M tokens",
+        "note": "Input $0.20/m, Cached input $0.02/m, Output $1.20/m"
+      },
+      "context": "524,288",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters) by slugger2333, served in FP8. It handles chat, coding and tool calling on text input. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/qwen/qwen4-35b-a3b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/qwen/qwen4-35b-a3b-abliterated",
+          "url": "https://nano-gpt.com/models/text/qwen/qwen4-35b-a3b-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen/qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "524,288",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters) by slugger2333, served in FP8. It handles chat, coding and tool calling on text input. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/qwen/qwen4-35b-a3b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/qwen/qwen4-35b-a3b-abliterated",
+          "url": "https://nano-gpt.com/models/text/qwen/qwen4-35b-a3b-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Qwen4 Abliterated (RouterHub)",
+      "apiId": "routerhub/qwen4-abliterated",
+      "baseModel": "Qwen4",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.25",
+        "cachedInput": "$0.025",
+        "output": "$1.5",
+        "unit": "per 1M tokens",
+        "note": "Input $0.25/m, Cached input $0.025/m, Output $1.50/m"
+      },
+      "context": "1M",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "RouterHub's abliterated Qwen4 variant with a 1M-token context window, 128K output limit, default reasoning (can be disabled), tool calling, and structured output.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/routerhub/qwen4-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/routerhub/qwen4-abliterated",
+          "url": "https://nano-gpt.com/models/text/routerhub/qwen4-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "MiMo V2.6 Flash Abliterated",
+      "apiId": "xiaomi/mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.5",
+        "cachedInput": "$0.275",
+        "output": "$1.5",
+        "unit": "per 1M tokens",
+        "note": "Input $0.50/m, Cached input $0.275/m, Output $1.50/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "65,536",
+      "capabilities": [
+        "reasoning",
+        "vision",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "A MiMo V2.6 Flash finetune with refusal-direction ablation, image input, a 1M-token context window, separate reasoning output, and tool calling.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/xiaomi/mimo-v2.6-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/xiaomi/mimo-v2.6-flash-abliterated",
+          "url": "https://nano-gpt.com/models/text/xiaomi/mimo-v2.6-flash-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Kimi K3.1 Pro Abliterated (YetaLabs)",
+      "apiId": "yetalabs/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.4",
+        "cachedInput": "$0.14",
+        "output": "$2.8",
+        "unit": "per 1M tokens",
+        "note": "Input $1.40/m, Cached input $0.14/m, Output $2.80/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "YetaLabs' abliterated (refusal-removed) version of Moonshot AI's Kimi K3.1 Pro. It always reasons, with low, high or max effort, and supports tool calling, structured output and up to 16 images per request. It may describe itself as an OpenAI model when asked. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/yetalabs/kimi-k3.1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/yetalabs/kimi-k3.1-pro-abliterated",
+          "url": "https://nano-gpt.com/models/text/yetalabs/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Kimi K3.1 Pro Abliterated (YetaLabs)",
+      "apiId": "yetalabs/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'. Pricing page lists 'Kimi K3.1 Pro Abliterated (YetaLabs)' among 20 models that use the input allowance at double rate (2x)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "vision",
+        "reasoning",
+        "tools",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "YetaLabs' abliterated (refusal-removed) version of Moonshot AI's Kimi K3.1 Pro. It always reasons, with low, high or max effort, and supports tool calling, structured output and up to 16 images per request. It may describe itself as an OpenAI model when asked. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/yetalabs/kimi-k3.1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/yetalabs/kimi-k3.1-pro-abliterated",
+          "url": "https://nano-gpt.com/models/text/yetalabs/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "GLM 5.3 Abliterated",
+      "apiId": "z-ai/glm-5.3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.429",
+        "cachedInput": "$0.165",
+        "output": "$1.452",
+        "unit": "per 1M tokens",
+        "note": "Input $0.429/m, Cached input $0.165/m, Output $1.452/m"
+      },
+      "context": "262,144",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An experimental abliterated (refusal-removed) version of GLM 5.3, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. Its behavior and response quality may differ from …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/z-ai/glm-5.3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/z-ai/glm-5.3-abliterated",
+          "url": "https://nano-gpt.com/models/text/z-ai/glm-5.3-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "GLM 5.3 Flash Abliterated",
+      "apiId": "z-ai/glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.242",
+        "cachedInput": "$0.088",
+        "output": "$0.88",
+        "unit": "per 1M tokens",
+        "note": "Input $0.242/m, Cached input $0.088/m, Output $0.88/m"
+      },
+      "context": "262,144",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An experimental abliterated (refusal-removed) version of GLM 5.3 Flash, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/z-ai/glm-5.3-flash-abliterated",
+          "url": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "GLM 5.3 Flash Abliterated",
+      "apiId": "z-ai/glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "262,144",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An experimental abliterated (refusal-removed) version of GLM 5.3 Flash, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. …",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/z-ai/glm-5.3-flash-abliterated",
+          "url": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Apex Flash 1 Abliterated",
+      "apiId": "z-ai/glm-5.3-flash-apex-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.15",
+        "cachedInput": "$0.075",
+        "output": "$0.5",
+        "unit": "per 1M tokens",
+        "note": "Input $0.15/m, Cached input $0.075/m, Output $0.5/m"
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "reasoning",
+        "vision",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Apex Flash 1 Abliterated is an experimental derivative of Cantina Security and Yeta's Apex Flash 1 with modified refusal behavior.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-apex-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/z-ai/glm-5.3-flash-apex-abliterated",
+          "url": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-apex-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "NanoGPT",
+      "alias": "Apex Flash 1 Abliterated",
+      "apiId": "z-ai/glm-5.3-flash-apex-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Pro",
+      "price": {
+        "headline": "$12",
+        "unit": "/ month",
+        "note": "NanoGPT Pro: 60M input tokens per week; output on included models is free; resets every Monday at 00:00 UTC; on the web and through the API (SillyTavern, Janitor AI). 5% discount on eligible paid text models; most closed models, video, voice and some uncensored models bill from balance. Model list flag: 'Included in subscription'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "reasoning",
+        "vision",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Apex Flash 1 Abliterated is an experimental derivative of Cantina Security and Yeta's Apex Flash 1 with modified refusal behavior.",
+        "attribution": "NanoGPT model directory",
+        "source": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-apex-abliterated"
+      },
+      "sources": [
+        {
+          "label": "nano-gpt.com/models/text/z-ai/glm-5.3-flash-apex-abliterated",
+          "url": "https://nano-gpt.com/models/text/z-ai/glm-5.3-flash-apex-abliterated"
+        },
+        {
+          "label": "nano-gpt.com/pricing",
+          "url": "https://nano-gpt.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliterated Model",
+      "url": "https://nano-gpt.com/models/text/abliteration-ai/abliterated-model",
+      "reason": "base model not stated on NanoGPT listing"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-uncensored",
+      "reason": "host calls it 'uncensored build' and explicitly states it is 'Separate from ... Abliterated'; no abliteration declared"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored Thinking",
+      "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-uncensored:thinking",
+      "reason": "host calls it 'uncensored build' and explicitly states it is 'Separate from ... Abliterated'; no abliteration declared"
+    },
+    {
+      "name": "Neural Daredevil 8B abliterated",
+      "url": "https://nano-gpt.com/models/text/mlabonne/NeuralDaredevil-8B-abliterated",
+      "reason": "base model not stated on NanoGPT listing"
+    }
+  ]
+}

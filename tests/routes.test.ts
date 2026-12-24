@@ -1,7 +1,16 @@
 import reactRenderer from "@astrojs/react/server.js";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { legacySlugs, listingsCheapestFirst, releases, releaseTitle } from "../src/data/catalog";
+import {
+  activeListings,
+  filterDirectory,
+  getRelease,
+  legacySlugs,
+  listingsBrazilianFirst,
+  releases,
+  releaseTitle,
+} from "../src/data/catalog";
+import { DISPLAY_LABEL, DISPLAY_SHORT } from "../src/display";
 import IndexPage from "../src/pages/index.astro";
 import ModelPage from "../src/pages/models/[slug].astro";
 
@@ -22,6 +31,10 @@ async function renderModel(slug: string, path = `/models/${slug}`) {
     params: { slug },
   });
   return { status: response.status, html: await response.text(), headers: response.headers };
+}
+
+function directorySlugs(html: string): string[] {
+  return [...html.matchAll(/class="model-card [^>]*href="\/models\/([^"?]+)/g)].map((match) => match[1]);
 }
 
 describe("Pedaco C — catalog truth and concise layout", () => {
@@ -74,13 +87,20 @@ describe("directory route", () => {
       expect(listHtml).toContain(release.baseModel);
       expect(listHtml).toContain(`href="/models/${release.slug}"`);
     }
-    for (const host of new Set(releases.flatMap((r) => r.listings.map((l) => l.host)))) {
+    const hosts = new Set(
+      releases.flatMap((release) => activeListings(release).map((listing) => listing.host)),
+    );
+    for (const host of hosts) {
       expect(listHtml).not.toContain(host);
     }
     expect(listHtml).not.toContain("offer-tag");
     expect(listHtml).not.toContain("price-promo");
-    expect(listHtml).toMatch(/Kimi K3\.1 Pro[\s\S]*?from\s*<b>\$1\.35<\/b>/);
-    expect(html).toContain("input price in USD per 1M tokens");
+    const kimiRow =
+      listHtml
+        .split('<a class="model-card release-link-wrap" href="/models/kimi-k3-1-pro-abliterated">')[1]
+        ?.split("</li>")[0] ?? "";
+    expect(kimiRow).toMatch(/from\s*<b>\$1<\/b>\s*per 1M tokens/);
+    expect(html).not.toContain("undefined");
   });
 
   it("keeps price units on model pages without leaking undefined", async () => {
@@ -89,7 +109,7 @@ describe("directory route", () => {
     for (const release of releases) {
       const { html } = await renderModel(release.slug);
       expect(html).not.toContain("undefined");
-      for (const listing of release.listings) {
+      for (const listing of activeListings(release)) {
         expect(html).toContain(listing.price.unit);
       }
     }
@@ -100,13 +120,14 @@ describe("directory route", () => {
     expect(ctx.html).toContain('href="/models/deepseek-v4-pro-abliterated"');
     const letter = await renderIndex("/?letter=G");
     const listHtml = letter.html.split('class="dir-list"')[1]?.split("</ul>")[0] ?? "";
-    expect(listHtml).toContain("GLM 5.3");
+    expect(listHtml).toContain("GLM-5.3");
     expect(listHtml).not.toContain("Kimi K3.1 Pro");
   });
 
   it("links only the filters that lead to results", async () => {
     const { html } = await renderIndex("/?host=Logits");
     const letters = html.split('class="thumb"')[1]?.split("</nav>")[0] ?? "";
+    expect(letters).toMatch(/<a[^>]*>D<\/a>/);
     expect(letters).toMatch(/<a[^>]*>K<\/a>/);
     expect(letters).toMatch(/<span[^>]*>G<\/span>/);
     expect(html).toContain('href="/?host=Logits&amp;offer=pay-as-you-go#browse"');
@@ -117,6 +138,7 @@ describe("directory route", () => {
     const { html } = await renderIndex("/?d=d2");
     expect(html).toContain('data-dir="d2"');
     expect(html).toContain('name="d" value="d2"');
+    expect(html).toContain(`title="${DISPLAY_LABEL.d2}"`);
   });
 
   it("filters by host, alias and base through the GET form", async () => {
@@ -126,15 +148,23 @@ describe("directory route", () => {
     expect(wraith.html).toContain('value="Wraith"');
 
     const logits = await renderIndex("/?q=Logits");
-    expect(logits.html).toContain("Kimi K3.1 Pro");
-    expect(logits.html).not.toContain("DeepSeek V4.1 Flash 1214");
+    const logitsExpected = releases
+      .filter((release) => activeListings(release).some((listing) => listing.host === "Logits"))
+      .map((release) => release.slug)
+      .sort();
+    expect([...directorySlugs(logits.html)].sort()).toEqual(logitsExpected);
+    expect(directorySlugs(logits.html)).toContain("kimi-k3-1-pro-abliterated");
+    expect(directorySlugs(logits.html)).not.toContain("qwen4-35b-abliterated");
 
     const filtered = await renderIndex("/?host=NotHoly&sort=cheapest&q=kimi");
     expect(filtered.html).toMatch(/<b>\$1\.62<\/b>/);
 
     const typo = await renderIndex("/?q=deepseak");
     expect(typo.html).toContain("Did you mean");
-    expect(typo.html).toContain('href="/models/deepseek-v4-pro-abliterated"');
+    const suggestion = typo.html.match(/Did you mean[\s\S]*?href="\/models\/([^"?]+)"/)?.[1];
+    expect(suggestion).toBeTruthy();
+    expect(suggestion && getRelease(suggestion)).toBeDefined();
+
     const hidden = await renderIndex("/?q=kimi&letter=G");
     expect(hidden.html).toContain('href="/?q=kimi#browse"');
 
@@ -148,13 +178,18 @@ describe("directory route", () => {
     expect(html).toContain("Most hosts");
     expect(html).toContain('name="sort"');
     expect(html).toContain('name="offer"');
+    for (const sort of ["cheapest", "providers", "oldest", "name"]) {
+      expect(html).toMatch(new RegExp(`href="/\\?(?=[^"]*q=Kimi)(?=[^"]*d=d2)(?=[^"]*sort=${sort})[^"]*"`));
+    }
     const cheapest = await renderIndex("/?sort=cheapest");
-    expect(cheapest.html.indexOf("Qwen4 35B")).toBeLessThan(
-      cheapest.html.indexOf("DeepSeek V4.1 Flash 1214"),
+    expect(directorySlugs(cheapest.html)).toEqual(
+      filterDirectory(releases, { sort: "cheapest" }).map((release) => release.slug),
     );
     const byHost = await renderIndex("/?host=Logits");
+    expect(directorySlugs(byHost.html)).toEqual(
+      filterDirectory(releases, { host: "Logits", sort: "newest" }).map((release) => release.slug),
+    );
     expect(byHost.html).toContain("Kimi K3.1 Pro");
-    expect(byHost.html.match(/class="model-card /g)?.length).toBe(1);
     expect(byHost.html).not.toContain("Qwen4 35B");
   });
 
@@ -170,32 +205,28 @@ describe("directory route", () => {
 describe("release dates on the directory", () => {
   afterEach(() => vi.useRealTimers());
 
-  const order = (html: string) =>
-    [...html.matchAll(/class="model-card [^>]*href="\/models\/([^"?]+)/g)].map((match) => match[1]);
-
   it("opens newest first, with undated models last, and lets the reader change the order", async () => {
-    const newest = order((await renderIndex()).html);
+    const newest = directorySlugs((await renderIndex()).html);
     expect(newest[0]).toBe("deepseek-v4-1-flash-1214-abliterated");
     expect(newest).toHaveLength(releases.length);
     const dated = releases.filter((release) => release.released).length;
     const undated = new Set(releases.filter((release) => !release.released).map((release) => release.slug));
     expect(newest.slice(dated).every((slug) => undated.has(slug))).toBe(true);
-    const oldest = order((await renderIndex("/?sort=oldest")).html);
+    const oldest = directorySlugs((await renderIndex("/?sort=oldest")).html);
     expect(oldest[0]).toBe("deepseek-v4-pro-abliterated");
-    expect(order((await renderIndex("/?sort=name")).html)[0]).toBe("deepseek-v4-pro-abliterated");
+    const byName = releases
+      .map((release) => ({ slug: release.slug, baseModel: release.baseModel }))
+      .sort((a, b) => a.baseModel.localeCompare(b.baseModel, "en"))[0].slug;
+    expect(directorySlugs((await renderIndex("/?sort=name")).html)[0]).toBe(byName);
   });
 
   it("filters by release window without JavaScript and keeps it in the other links", async () => {
     vi.useFakeTimers({ now: new Date("2026-12-23T12:00:00Z"), toFake: ["Date"] });
     const { html } = await renderIndex("/?released=30");
-    expect(order(html)).toEqual([
-      "deepseek-v4-1-flash-1214-abliterated",
-      "qwen4-35b-abliterated",
-      "qwen4-35b-a3b-abliterated",
-    ]);
+    expect(directorySlugs(html)).toEqual(["deepseek-v4-1-flash-1214-abliterated", "qwen4-35b-abliterated"]);
     expect(html).toContain('href="/?released=30&amp;sort=oldest#browse"');
     expect(html).toContain('name="released" value="30"');
-    expect(order((await renderIndex("/?released=junk")).html)).toHaveLength(releases.length);
+    expect(directorySlugs((await renderIndex("/?released=junk")).html)).toHaveLength(releases.length);
   });
 });
 
@@ -207,7 +238,7 @@ describe("model route", () => {
       expect(html).toContain(releaseTitle(release));
       expect(html).toContain("Each host may serve its own abliteration");
       expect(html).toContain("abliterated");
-      for (const listing of release.listings) {
+      for (const listing of activeListings(release)) {
         expect(html).toContain(listing.host);
         expect(html).toContain(listing.type);
         expect(html).toContain(listing.price.unit);
@@ -243,10 +274,124 @@ describe("model route", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it("hides deprecated listings by default and shows them with their replacement note", async () => {
+    const defaults = await renderModel("deepseek-v4-1-flash-1214-abliterated");
+    expect(defaults.status).toBe(200);
+    expect(defaults.html).not.toContain("notholy-vector-1214");
+    expect(defaults.html).toContain("1 deprecated listing hidden");
+    expect(defaults.html).toContain('href="/models/deepseek-v4-1-flash-1214-abliterated?deprecated=1"');
+    expect(defaults.html).toContain('data-deprecated-toggle="true"');
+    expect(defaults.html).toContain(">show deprecated</a>");
+
+    const shown = await renderModel(
+      "deepseek-v4-1-flash-1214-abliterated",
+      "/models/deepseek-v4-1-flash-1214-abliterated?deprecated=1",
+    );
+    expect(shown.status).toBe(200);
+    expect(shown.html).toContain("notholy-vector-1214");
+    expect(shown.html).toContain("1 deprecated listing shown");
+    expect(shown.html).toContain("replacement <code>notholy-vector</code>");
+    expect(shown.html).toContain('data-deprecated="true"');
+    expect(shown.html).toContain('href="/models/deepseek-v4-1-flash-1214-abliterated"');
+    expect(shown.html).toContain(">hide deprecated</a>");
+
+    const wisp = await renderModel("deepseek-v4-1-flash-abliterated");
+    expect(wisp.html).not.toContain("notholy-wisp");
+    expect(wisp.html).toContain("1 deprecated listing hidden");
+    const wispShown = await renderModel(
+      "deepseek-v4-1-flash-abliterated",
+      "/models/deepseek-v4-1-flash-abliterated?deprecated=1",
+    );
+    expect(wispShown.html).toContain("notholy-wisp");
+    expect(wispShown.html).toContain("replacement <code>notholy-vector-1214</code>");
+
+    const abliteration = await renderModel("glm-5-3-abliterated");
+    expect(abliteration.html).not.toContain('data-deprecated="true"');
+    expect(abliteration.html).toContain("1 deprecated listing hidden");
+    const abliterationShown = await renderModel(
+      "glm-5-3-abliterated",
+      "/models/glm-5-3-abliterated?deprecated=1",
+    );
+    expect(abliterationShown.html).toContain('data-deprecated="true"');
+    expect(abliterationShown.html).toContain("<code>abliterated-model-large</code>");
+  });
+
+  it("keeps direction alongside the deprecated toggle and strips retired compare", async () => {
+    const defaults = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2");
+    expect(defaults.html).toContain('data-dir="d2"');
+    expect(defaults.html).toContain('href="/models/glm-5-3-abliterated?d=d2&amp;deprecated=1"');
+
+    const shown = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2&deprecated=1");
+    expect(shown.html).toContain('data-dir="d2"');
+    expect(shown.html).toContain("hide deprecated");
+    expect(shown.html).toContain('href="/models/glm-5-3-abliterated?d=d2"');
+
+    const legacy = await renderModel(
+      "glm-5-3-abliterated",
+      "/models/glm-5-3-abliterated?compare=1&deprecated=1",
+    );
+    expect(legacy.html).toContain('data-deprecated="true"');
+    expect(legacy.html).toContain("hide deprecated");
+    expect(legacy.html).not.toContain("compare=1");
+    expect(legacy.html).not.toContain('id="panel-b"');
+  });
+
+  it("renders Arli AI Core plan context with the model maximum in the note", async () => {
+    const glm = await renderModel("glm-4-6-abliterated");
+    expect(glm.html).toContain("Arli AI");
+    expect(glm.html).toContain("Core");
+    expect(glm.html).toContain("32,768");
+    expect(glm.html).toContain("Model maximum context 202,752 tokens; plan context caps model context.");
+    const deepseek = await renderModel("deepseek-v4-1-flash-1214-abliterated");
+    expect(deepseek.html).toContain("32,768");
+    expect(deepseek.html).toContain("Model maximum context 524,288 tokens; plan context caps model context.");
+  });
+
+  it("renders base registry metadata and Hugging Face weight repositories", async () => {
+    const glm = await renderModel("glm-5-3-abliterated");
+    expect(glm.html).toContain("Size · base");
+    expect(glm.html).toContain("753B total");
+    expect(glm.html).toContain("Native context · base");
+    expect(glm.html).toContain("1,048,576 tokens");
+    expect(glm.html).toContain("License · base");
+    expect(glm.html).toContain("GLM-5.3 License");
+    expect(glm.html).toContain("Abliterated weights · Hugging Face · read 2026-12-22");
+    expect(glm.html).toContain("https://huggingface.co/");
+    expect(glm.html).toContain("downloads ");
+    expect(glm.html).toContain("likes ");
+    expect(glm.html).toContain("Base model sources · read 2026-12-22");
+    expect(glm.html).not.toContain('<span class="np">metadata not published</span>');
+
+    const qwen4 = await renderModel("qwen4-35b-abliterated");
+    expect(qwen4.html).toContain("35B total, 3B active (+20B n-gram embedding, 2B MTP)");
+    expect(qwen4.html).toContain("Apache-2.0");
+    expect(qwen4.html).not.toContain('<span class="np">metadata not published</span>');
+
+    const deepseekPro = await renderModel("deepseek-v4-pro-abliterated");
+    expect(deepseekPro.html).toContain("1.6T total, 49B active");
+    expect(deepseekPro.html).toContain("MIT");
+    expect(deepseekPro.html).toContain("Abliterated weights · Hugging Face · read 2026-12-22");
+    expect(deepseekPro.html).toContain('<span class="np">metadata not published</span>');
+  });
+
+  it("renders literal metadata not published when the registry lacks a base", async () => {
+    for (const slug of ["qwen4-abliterated", "neuraldaredevil-8b-abliterated"]) {
+      const { status, html } = await renderModel(slug);
+      expect(status).toBe(200);
+      expect(html).toContain('<span class="np">metadata not published</span>');
+      expect(html).toContain("Abliterated weights · Hugging Face");
+      expect(html).not.toContain("Abliterated weights · Hugging Face · read");
+      expect(html.match(/metadata not published/g)?.length).toBeGreaterThanOrEqual(4);
+    }
+  });
+
   it("links every host on the page and the neighbouring models", async () => {
     const { html } = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2");
     const targets = [...html.matchAll(/href="#(listing-\d+|names)"/g)].map((match) => match[1]);
-    const hosts = ["listing-1", "listing-2", "listing-3"];
+    const release = getRelease("glm-5-3-abliterated");
+    expect(release).toBeDefined();
+    const active = release ? activeListings(release) : [];
+    const hosts = active.map((_, index) => `listing-${index + 1}`);
     expect(targets).toEqual([...hosts, "names"]);
     for (const id of targets) expect(html).toContain(`id="${id}"`);
     expect(html).toContain('href="/models/glm-5-3-flash-abliterated?d=d2" rel="prev"');
@@ -257,12 +402,13 @@ describe("model route", () => {
 
   it("gives the largest tile to the Brazilian company, or to the cheapest host without one", async () => {
     for (const release of releases) {
+      const active = activeListings(release);
       const { html } = await renderModel(release.slug);
       const lead = html.split('id="listing-1"')[1].split("</li>")[0];
-      const host =
-        release.listings.find((listing) => listing.br)?.host ?? listingsCheapestFirst(release)[0].host;
-      expect(lead, release.slug).toContain(`class="host-name">${host}<`);
-      expect(html.split('class="tile-cheapest"').length - 1).toBe(release.listings.length > 1 ? 1 : 0);
+      const expectedHost = listingsBrazilianFirst({ ...release, listings: active })[0].host;
+      expect(lead, release.slug).toContain(`class="host-name">${expectedHost}<`);
+      const hostCount = new Set(active.map((listing) => listing.host)).size;
+      expect(html.split('class="tile-cheapest"').length - 1, release.slug).toBe(hostCount > 1 ? 1 : 0);
     }
   });
 
@@ -270,6 +416,20 @@ describe("model route", () => {
     const { status, html } = await renderModel("does-not-exist");
     expect(status).toBe(404);
     expect(html).toContain("Not found");
+  });
+
+  it("renders the 404 page route with status 404 and home link", async () => {
+    const container = await AstroContainer.create();
+    container.addServerRenderer({ renderer: reactRenderer });
+    const NotFour = (await import("../src/pages/404.astro")).default;
+    const response = await container.renderToResponse(NotFour, {
+      request: new Request("http://localhost/does-not-exist?d=d2"),
+    });
+    expect(response.status).toBe(404);
+    const html = await response.text();
+    expect(html).toContain("Not found");
+    expect(html).toContain('href="/?d=d2"');
+    expect(html).toContain("← all releases");
   });
 
   it("does not redirect Object.prototype keys as legacy slugs", async () => {
@@ -296,8 +456,12 @@ describe("query preservation, labels and document metadata", () => {
     expect(html).toContain('href="/?q=Kimi&amp;d=d2"');
     expect(html).toContain('aria-label="Appearance"');
     expect(html).toContain(">Appearance</span>");
-    expect(html).toContain("CRT-09 (green)");
-    expect(html).toContain("VT-52 (amber)");
+    expect(html).toContain(`title="${DISPLAY_LABEL.d1}"`);
+    expect(html).toContain(`title="${DISPLAY_LABEL.d2}"`);
+    expect(html).toContain(`>${DISPLAY_SHORT.d1}</a>`);
+    expect(html).toContain(`>${DISPLAY_SHORT.d2}</a>`);
+    expect(html).not.toContain("CRT-09");
+    expect(html).not.toContain("VT-52");
     expect(html).not.toContain("Split view");
   });
 
@@ -308,9 +472,12 @@ describe("query preservation, labels and document metadata", () => {
 
     const model = await renderModel("qwen4-35b-abliterated", "/models/qwen4-35b-abliterated?d=d2");
     expect(model.html).toContain('href="/?d=d2"');
-    expect(model.html).toContain("CRT-09 (green)");
-    expect(model.html).toContain("VT-52 (amber)");
-    expect(model.html).not.toContain("Phosphor Ledger");
+    expect(model.html).toContain(`title="${DISPLAY_LABEL.d1}"`);
+    expect(model.html).toContain(`title="${DISPLAY_LABEL.d2}"`);
+    expect(model.html).toContain(`>${DISPLAY_SHORT.d1}</a>`);
+    expect(model.html).toContain(`>${DISPLAY_SHORT.d2}</a>`);
+    expect(model.html).not.toContain("CRT-09");
+    expect(model.html).not.toContain("VT-52");
   });
 
   it("renders a styled HTML 404 with home link and proper color-scheme and canonical", async () => {

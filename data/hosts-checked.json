@@ -1,0 +1,923 @@
+{
+  "readDate": "2026-12-22",
+  "hosts": [
+    {
+      "id": "aion-labs",
+      "name": "Aion Labs",
+      "website": "https://aionlabs.ai",
+      "pricingUrl": "https://aionlabs.ai/pricing",
+      "modelsUrl": "https://api.aionlabs.ai/v1/models",
+      "note": "Checked 2026-12-22. aionlabs.ai home/pricing/docs HTTP 200; api.aionlabs.ai/v1/models HTTP 200 (6 models). Pricing: 'Free $0 Try the API and browser chat with 20,000 tokens a day. We verify your card without charging it.' Models: Aion 3.0 Mini, Aion 2.0, Aion-RP 1.0 (8B), etc. 0 abliterat/heretic/uncensor in JSON home/pricing; home one uncensor hit ('Uncensored models for roleplay and long-form fiction').",
+      "candidatesNotIncluded": [
+        {
+          "name": "Aion Labs API",
+          "url": "https://aionlabs.ai/pricing",
+          "reason": "Official pages/API HTTP 200. Free tier exists ($0, '20,000 tokens a day' for API and browser chat, card verified without charge; top-up removes cap), but official /v1/models returns 6 models and home/models/pricing have 0 'abliterated'/'heretic'/'uncensored' hits except home saying 'Uncensored models for roleplay and long-form fiction'; no abliteration declared."
+        }
+      ]
+    },
+    {
+      "id": "apillmfree",
+      "name": "AILLMFree (apillmfree.com)",
+      "website": "https://apillmfree.com",
+      "pricingUrl": "https://apillmfree.com/",
+      "modelsUrl": "https://api.apillmfree.com/v1/models",
+      "note": "Free and keyless API; per-IP limits: 1 request/second (burst 3), 2 parallel requests, 10,000 requests or 10,000,000 tokens per day (reset 00:00 UTC); context 32,000, max response 16,000, body 1 MB. No abliterated model declared.",
+      "candidatesNotIncluded": [
+        {
+          "name": "free-ai",
+          "url": "https://api.apillmfree.com/v1/models",
+          "reason": "Only one model id (free-ai, owned_by apillmfree.com), described as an uncensored fine-tune / fast open-weight model; no abliteration declared and no canonical base model linked (ADR 0003/0011)"
+        }
+      ]
+    },
+    {
+      "id": "axforge",
+      "name": "AxForge",
+      "website": "https://axforge.ai",
+      "modelsUrl": "https://api.axforge.ai/v1/models",
+      "note": "Checked 2026-12-22. axforge.ai home HTTP 200; api.axforge.ai/v1/models HTTP 401. Home: 'Free tier Every new account includes 3M free serverless tokens every 30 days, after a card check (nothing charged).' 0 abliterated/uncensored/heretic hits on home.",
+      "candidatesNotIncluded": [
+        {
+          "name": "AxForge API",
+          "url": "https://axforge.ai/",
+          "reason": "Home HTTP 200; /v1/models returns HTTP 401 'Invalid API key. Create one at https://console.axforge.ai/keys.' Home says 'Free tier Every new account includes 3M free serverless tokens every 30 days, after a card check (nothing charged)', but home has 0 'abliterated'/'uncensored'/'heretic' hits and no abliterated model is declared."
+        }
+      ]
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "website": "https://www.baseten.co",
+      "pricingUrl": "https://www.baseten.co/pricing/",
+      "modelsUrl": "https://www.baseten.co/library/",
+      "note": "0 matches for abliterated/uncensored/heretic in https://www.baseten.co/pricing/ and /library/ (2026-12-22).",
+      "candidatesNotIncluded": []
+    },
+    {
+      "id": "bf16",
+      "name": "bf16.ai",
+      "website": "https://bf16.ai",
+      "pricingUrl": "https://bf16.ai/pricing",
+      "termsUrl": "https://bf16.ai/terms",
+      "modelsUrl": "https://api.bf16.ai/v1/models",
+      "note": "Checked 2026-12-22. bf16.ai home/pricing/terms/llms.txt HTTP 200; api.bf16.ai/v1/models HTTP 200 (42 'uncensored' hits in JSON, 0 abliterat/heretic). Home: '$0.20 free signup credit Prepaid USD balance No monthly fee'; 'Start with $0.20 free credit, valid for 30 days, no card. Unused purchased credit is refundable within 14 days... free credit is not.' llms.txt: 'uncensored open-weight models — refusal behaviour removed from the weights, not papered over with a prompt'; billing: 'Prepaid. You top up a USD balance'; top-ups from $10 to $2000. Pricing rate table: Free No payment 3 concurrent / 180 RPM; Tier 1 $10+ 10 / 600; etc.",
+      "candidatesNotIncluded": [
+        {
+          "name": "bf16.ai uncensored API",
+          "url": "https://bf16.ai/pricing",
+          "reason": "Official pages/API HTTP 200. No recurring free tier: prepaid USD balance with one-time integer top-ups $10–$2,000 and 'Start with $0.20 free credit, valid for 30 days, no card' (one-time signup trial, not recurring); L0 'Free' is only a rate-limit tier at $0 lifetime top-ups (3 concurrent, 180 RPM) and calls still spend balance. Official pages/llms.txt say 'uncensored' and 'refusal behaviour removed from the weights' but have 0 'abliterated'/'abliteration' hits; /v1/models has 0 abliterated hits."
+        }
+      ]
+    },
+    {
+      "id": "boundless",
+      "name": "Boundless",
+      "website": "https://boundless.network",
+      "pricingUrl": "https://boundless.network/pricing",
+      "modelsUrl": "https://boundless.network/pricing",
+      "note": "Pricing page describes 'Defensive Access — Abliterated models for security teams, with Zero Data Retention' requiring application/approval; 'Defensive Access has its own rates'. Per-token table lists only non-abliterated models. Host not included: 0 listings with public price/API. Operator/terms not published on pricing page.",
+      "candidatesNotIncluded": [
+        {
+          "name": "DeepSeek V4.1 Flash 1017 Abliterated",
+          "url": "https://boundless.network/pricing",
+          "reason": "Only under Defensive Access; requires application/approval ('Apply for access'); no per-token abliterated price published ('Defensive Access has its own rates')."
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "url": "https://boundless.network/pricing",
+          "reason": "Defensive Access, approval-gated; no per-token abliterated price published."
+        },
+        {
+          "name": "Kimi K3.1 Pro Abliterated",
+          "url": "https://boundless.network/pricing",
+          "reason": "Defensive Access, approval-gated; no per-token abliterated price published."
+        },
+        {
+          "name": "GLM-5.3 Flash Abliterated",
+          "url": "https://boundless.network/pricing",
+          "reason": "Defensive Access, approval-gated; no per-token abliterated price published."
+        },
+        {
+          "name": "Inkling 2 Mini Abliterated",
+          "url": "https://boundless.network/pricing",
+          "reason": "Defensive Access, approval-gated; no per-token abliterated price published."
+        },
+        {
+          "name": "Qwen4 35B A3B Uncensored",
+          "url": "https://boundless.network/pricing",
+          "reason": "Defensive Access, approval-gated; labeled Uncensored only."
+        }
+      ]
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "website": "https://www.cerebras.ai",
+      "pricingUrl": "https://www.cerebras.ai/pricing",
+      "modelsUrl": "https://inference-docs.cerebras.ai/models/overview",
+      "note": "Official pricing footnote: 'Add a valid payment method to receive a one-time $5 promotional credit. The credit expires 30 days after activation. You will not be charged or automatically enrolled in paid usage.' Free/Developer tier exists but no abliterated model found.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Cerebras Free/Developer tier and model catalog",
+          "url": "https://www.cerebras.ai/pricing",
+          "reason": "No abliterated model in official model docs; one-time $5 promotional credit requires adding a valid payment method and expires 30 days after activation"
+        }
+      ]
+    },
+    {
+      "id": "clod",
+      "name": "CLōD",
+      "website": "https://clod.io",
+      "pricingUrl": "https://clod.io/pricing",
+      "modelsUrl": "https://api.clod.io/v1/models",
+      "note": "Checked 2026-12-22. clod.io home/pricing/docs HTTP 200; api.clod.io/v1/models HTTP 200 (catalog, 0 abliterat/heretic/uncensor). Pricing Free Usage: '50 requests and 200K tokens per day', 'Up to 8,000 input and 2,000 output tokens per free text request', 'See the models page for which models are free'; paid top-up from $5.",
+      "candidatesNotIncluded": [
+        {
+          "name": "CLōD Free Usage / API",
+          "url": "https://clod.io/pricing",
+          "reason": "Official pages/API HTTP 200. Free Usage tier declares 50 requests and 200K tokens/day for free text models (plus free video/images), but official /v1/models has 0 'abliterated'/'uncensored'/'heretic' hits; no abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "website": "https://developers.cloudflare.com/workers-ai/",
+      "pricingUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "modelsUrl": "https://developers.cloudflare.com/workers-ai/models/",
+      "note": "Checked 2026-12-22. developers.cloudflare.com/workers-ai/models/ and /platform/pricing/ HTTP 200. Pricing: 'Our free allocation allows anyone to use a total of 10,000 Neurons per day at no charge.' 0 abliterat/uncensor/heretic hits on models docs.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Cloudflare Workers AI",
+          "url": "https://developers.cloudflare.com/workers-ai/models/",
+          "reason": "Official docs HTTP 200. Free Workers plan includes 10,000 Neurons per day, but models docs and pricing page have 0 'abliterated'/'uncensored'/'heretic' hits; no abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "website": "https://cohere.com",
+      "pricingUrl": "https://cohere.com/pricing",
+      "modelsUrl": "https://docs.cohere.com/docs/models",
+      "note": "Checked 2026-12-22. docs.cohere.com/docs/models and cohere.com/pricing HTTP 200. Pricing FAQ: 'API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis.' Models page mentions North Mini Code available on OpenRouter as cohere/north-mini-code:free but no abliterated models.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Cohere models API",
+          "url": "https://docs.cohere.com/docs/models",
+          "reason": "Official models docs and pricing HTTP 200. Official models list has 0 'abliterated'/'uncensored'/'heretic' hits; pricing says Trial API keys are free but rate limited and not permitted for production or commercial use, while Production keys are pay-as-you-go. No abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "darkin",
+      "name": "Darkin Ai",
+      "website": "https://darkin.ai",
+      "pricingUrl": "https://darkin.ai/pricing",
+      "modelsUrl": "https://darkin.ai/",
+      "note": "Domain did not resolve on 2026-12-22 (curl exit 6 'Could not resolve host: darkin.ai'; Firecrawl DNS resolution failed). Cached page listed 4 abliterated ids.",
+      "candidatesNotIncluded": [
+        {
+          "name": "deepseek-v4.1-flash-abliterated / glm-5.3-abliterated / glm-5.3-flash-abliterated / kimi-k3.1-pro-abliterated",
+          "url": "https://darkin.ai/pricing",
+          "reason": "Domain not resolvable on 2026-12-22; only deepseek-v4.1-flash-abliterated showed a price ($0.28 input / $1 output / $0.07 cache read) in cached page; not verifiable live"
+        },
+        {
+          "name": "Dark Genius (dark-genius.ai / darkgenius.ai)",
+          "url": "https://dark-genius.ai/",
+          "reason": "Neither domain resolves (curl exit 6, 2026-12-22); no official site found by web search"
+        }
+      ]
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "website": "https://deepinfra.com",
+      "pricingUrl": "https://deepinfra.com/pricing",
+      "modelsUrl": "https://deepinfra.com/models",
+      "note": "Official models JSON scanned 2026-12-22.",
+      "candidatesNotIncluded": [
+        {
+          "name": "cognitivecomputations/dolphin-2.9.1-llama-3-70b",
+          "url": "https://deepinfra.com/cognitivecomputations/dolphin-2.9.1-llama-3-70b",
+          "reason": "Catalog calls it 'more compliant but uncensored' fine-tune; no abliteration declared"
+        },
+        {
+          "name": "cognitivecomputations/dolphin-2.6-mixtral-8x7b",
+          "url": "https://deepinfra.com/cognitivecomputations/dolphin-2.6-mixtral-8x7b",
+          "reason": "Catalog calls it 'uncensored' fine-tune; no abliteration declared"
+        }
+      ]
+    },
+    {
+      "id": "experiential-labs",
+      "name": "Experiential Labs",
+      "website": "https://experientiallabs.ai",
+      "pricingUrl": "https://experientiallabs.ai/pricing",
+      "modelsUrl": "https://experientiallabs.ai/uncensored",
+      "note": "Checked 2026-12-22. experientiallabs.ai/uncensored, /pricing, platform docs pricing/credits and model page all HTTP 200. /uncensored: 'Abliteration removes the direction in the weights that produces refusals.' Pricing: Free $0/mo, '1M free tokens a day Shared across core models GPT-6 Luna DeepSeek V4.1 Flash 1017 Clef Decision endpoint'; 'Free limits 10 RPM and 250K TPM per core model, with 1M tokens/day shared across GPT-6 Luna, DeepSeek V4.1 Flash 1017 and Clef.' Docs: 'Free has no signup or monthly general credits' and 'Paid calls need funded credits.' Pricing table lists DeepSeek V4.1 Flash 1017 Uncensored / GLM-5.3 Flash Uncensored without the $0 Free column. API base https://api.experientiallabs.ai/v1.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Experiential Labs uncensored/abliterated models",
+          "url": "https://experientiallabs.ai/uncensored",
+          "reason": "Official pages HTTP 200. Free plan ($0/mo) covers only core models GPT-6 Luna, DeepSeek V4.1 Flash 1017 and Clef (10 RPM and 250K TPM per core model, 1M input/output tokens per UTC day shared), and Free needs a temporary $1 card verification charge (refunded). The abliterated models documented on /uncensored (e.g. GLM-5.3 Flash Uncensored glm-5.3-flash-uncensored, DeepSeek V4.1 Flash 1214 Uncensored deepseek-v4.1-flash-1214-uncensored) sit outside the Free core allowance; the model page shows $0.23 in / $0.022 cached / $0.90 out per 1M tokens and says 'Paid calls need funded credits'. /v1/models returned HTTP 401 without a key."
+        }
+      ]
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "website": "https://fireworks.ai",
+      "pricingUrl": "https://docs.fireworks.ai/serverless/pricing",
+      "modelsUrl": "https://fireworks.ai/models",
+      "note": "0 matches for abliterated/uncensored/heretic in https://docs.fireworks.ai/serverless/pricing and https://fireworks.ai/models (2026-12-22).",
+      "candidatesNotIncluded": []
+    },
+    {
+      "id": "glhf",
+      "name": "GLHF",
+      "website": "https://glhf.chat",
+      "note": "glhf.chat returned HTTP 526 (origin SSL) and www.glhf.chat did not resolve DNS on 2026-12-22.",
+      "candidatesNotIncluded": [
+        {
+          "name": "GLHF API",
+          "url": "https://glhf.chat/",
+          "reason": "Official site returned HTTP 526 (Cloudflare originSSL) on 2026-12-22; www.glhf.chat did not resolve; no official docs reachable to verify models or free tier"
+        }
+      ]
+    },
+    {
+      "id": "gonka-broker",
+      "name": "Gonka Broker",
+      "website": "https://gonkabroker.com",
+      "pricingUrl": "https://gonkabroker.com/",
+      "modelsUrl": "https://proxy.gonkabroker.com/v1/models",
+      "note": "Checked 2026-12-22. gonkabroker.com HTTP 200; proxy.gonkabroker.com/v1/models HTTP 200. Home: 'Free tokens every month Every account includes a free tier of at least 1M tokens of any model, renewed every calendar month. No credit card. If you top up, your free tokens are still spent first.' 0 abliterat/uncensor/heretic hits in home and catalog.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Gonka Broker API",
+          "url": "https://gonkabroker.com/",
+          "reason": "Home and /v1/models HTTP 200. Free tier: 'at least 1M tokens of any model, renewed every calendar month. No credit card.' But official catalog has 0 'abliterated'/'uncensored'/'heretic' hits; no abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "google-gemini",
+      "name": "Google Gemini",
+      "website": "https://ai.google.dev",
+      "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "modelsUrl": "https://ai.google.dev/gemini-api/docs/models",
+      "note": "Checked 2026-12-22. https://ai.google.dev/gemini-api/docs/models (served/redirected to aistudio.google.com docs) and https://ai.google.dev/gemini-api/docs/pricing HTTP 200. Official docs mention free & paid tiers but 0 abliterated/uncensored/heretic hits.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Gemini API models",
+          "url": "https://ai.google.dev/gemini-api/docs/models",
+          "reason": "Official Gemini API models/pricing docs HTTP 200. Models page has 0 'abliterated'/'uncensored'/'heretic' hits; Gemini models are standard aligned Google models. Pricing says 'Start building free of charge with generous limits', but there is no abliterated model to list."
+        }
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "website": "https://groq.com",
+      "pricingUrl": "https://console.groq.com/docs/rate-limits",
+      "modelsUrl": "https://console.groq.com/docs/models",
+      "note": "No abliterated/uncensored model in the official Groq models docs or Free Plan rate-limit table, read 2026-12-22. Free Plan exists; all listed models are standard or safety models.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Groq Free Plan models (openai/gpt-oss-120b, openai/gpt-oss-20b, openai/gpt-oss-safeguard-20b, qwen/qwen3.8-27b, meta-llama/llama-prompt-guard-2-22m, meta-llama/llama-prompt-guard-2-86m, canopylabs/orpheus-arabic-saudi, canopylabs/orpheus-v1-english, whisper-large-v3, whisper-large-v3-turbo)",
+          "url": "https://console.groq.com/docs/rate-limits",
+          "reason": "Official Free Plan table lists no abliterated model; 10 RPM/100 RPD defaults (gpt-oss-safeguard-20b 3 RPM/100 RPD; prompt guards 15K TPM/500K TPD; whisper 1.8K ASH/7.2K ASD)"
+        }
+      ]
+    },
+    {
+      "id": "hemmingway",
+      "name": "Hemmingway",
+      "website": "https://hemmingway.io",
+      "pricingUrl": "https://hemmingway.io/pricing",
+      "termsUrl": "https://hemmingway.io/terms",
+      "modelsUrl": "https://hemmingway.io/models",
+      "note": "Checked 2026-12-22. hemmingway.io pricing/platform/models/unlocked/docs/terms HTTP 200; wise.hemmingway.io/v1/models HTTP 200. Docs: 'New API accounts include $0.50 in free starter credit (~500 requests, no card required). Prepaid keys cost $0.72/1M input tokens ($0.072 cached) and $2.70/1M output tokens'; minimum credit purchase $5. Unlocked: 'Free to try (no card), $5 7-day pass, or $9/mo Plus, $29/mo Pro, $79/mo Max'; API https://wise.hemmingway.io/v1 ($0.50 free starter credit; $0.72 in / $2.70 out per 1M). No abliteration declaration; operator Hemmingway AI (Pty) Ltd.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Hemmingway API / Hemmingway Unlocked",
+          "url": "https://hemmingway.io/docs",
+          "reason": "Official pages/API HTTP 200. No recurring free tier: new API accounts get a one-time $0.50 free starter credit (~500 requests, no card), then prepaid keys cost $0.72 in / $0.072 cached / $2.70 out per 1M (min $5 top-up); Unlocked is 18+ uncensored writing with a $5 7-day pass or subscription. Official /models, /unlocked and /docs have 0 'abliterated'/'abliteration' or 'heretic' hits; Unlocked is described as uncensored without declaring abliteration."
+        }
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Inference Providers",
+      "website": "https://huggingface.co",
+      "pricingUrl": "https://huggingface.co/pricing",
+      "modelsUrl": "https://router.huggingface.co/v1/models",
+      "note": "0 matches for abliterated/uncensored/heretic in https://router.huggingface.co/v1/models (316 KB JSON, 2026-12-22). Hub search for 'abliterated' returns downloadable weights, which ADR 0004 keeps out. Router has 109 models; no abliterated model and no is_free model. Pricing docs for Inference Providers: Free Users monthly credits 'None - yes (credits purchase required)'; PRO $2.00/month.",
+      "candidatesNotIncluded": [
+        {
+          "name": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
+          "url": "https://huggingface.co/cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
+          "reason": "Routed via venice paid (is_free false); no abliteration declared"
+        },
+        {
+          "name": "NousResearch/Hermes-4-405B",
+          "url": "https://huggingface.co/NousResearch/Hermes-4-405B",
+          "reason": "Routed via nebius paid (is_free false); no abliteration declared"
+        },
+        {
+          "name": "Abliterated repositories on Hugging Face Hub (e.g. SC117/Qwen4-35B-A3B-abliterated-UD-GGUF, huihui-ai/*)",
+          "url": "https://huggingface.co/api/models?search=abliterated&limit=100&sort=downloads",
+          "reason": "weights/GGUF only; not routed by Inference Providers (inferenceProviderMapping null); ADR 0004 excludes weight hosts"
+        }
+      ]
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "website": "https://inference.net",
+      "pricingUrl": "https://inference.net/pricing",
+      "modelsUrl": "https://inference.net/solutions/hosted-abliterated-models/",
+      "note": "Page states 'Instant open access with no approval queue, 500 RPM Free (1,000 RPM Paid) defaults' where Free is a rate-limit tier, not free credit. Pricing mentions start pay-as-you-go per token with $5 welcome credit on first eligible payment. No free token tier.",
+      "candidatesNotIncluded": [
+        {
+          "name": "deepseek-v4.1-flash-1017-cyber",
+          "url": "https://inference.net/solutions/hosted-abliterated-models/",
+          "reason": "Hosted abliterated model but pay-as-you-go only: $0.30 input / $0.007 cached / $1.00 output per 1M; context 1,040,000, max output 393,216; '500 RPM Free (1,000 RPM Paid)' is a rate-limit tier, and '$5 welcome credit on your first eligible payment' is not a free tier"
+        },
+        {
+          "name": "kimi-k3.1-pro-cyber",
+          "url": "https://inference.net/solutions/hosted-abliterated-models/",
+          "reason": "Hosted abliterated model but pay-as-you-go only: $2.00 input / $0.20 cached / $10.00 output per 1M; context 1,048,576, max output 1,048,576; no free tier"
+        }
+      ]
+    },
+    {
+      "id": "inpherio",
+      "name": "Inpherio",
+      "website": "https://inpherio.co.uk",
+      "pricingUrl": "https://inpherio.co.uk/pricing",
+      "modelsUrl": "https://inpherio.co.uk/v1/models",
+      "note": "Checked 2026-12-22. inpherio.co.uk home/pricing HTTP 200; inpherio.co.uk/v1/models HTTP 200 (173 models); /docs HTTP 404. Home: 'Each free model has its own hourly limit (up to 20 calls an hour, shown next to it) and 25 free calls a day in total' with verified email + 2FA. Catalog hits: hermes3:8b tags ['tools','uncensored']; dolphin3:8b tags ['uncensored']; 0 abliterat/heretic.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Inpherio free API / uncensored-tagged models",
+          "url": "https://inpherio.co.uk/pricing",
+          "reason": "Official pages/API HTTP 200. Free API tier declares 25 free calls a day total and up to 20 calls/hour per free model (verified email + 2FA, no card), but catalog has 0 'abliterated'/'heretic' hits. Two models carry an 'uncensored' tag (hermes3:8b, dolphin3:8b) with no abliteration declared."
+        }
+      ]
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "website": "https://kilo.ai",
+      "pricingUrl": "https://kilo.ai/gateway",
+      "modelsUrl": "https://api.kilo.ai/api/gateway/models",
+      "note": "Checked 2026-12-22. kilo.ai/gateway HTTP 200; api.kilo.ai/api/gateway/models HTTP 200 (478 models; 15 isFree). Gateway pricing: Free $0/forever 'Access to default free models'. Catalog: abliter=0, heretic=0, uncensor=4, all uncensored models paid with descriptions; no abliteration declaration.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Kilo Gateway free models",
+          "url": "https://kilo.ai/gateway",
+          "reason": "Gateway page and models API HTTP 200. Free tier '$0 /forever' gives access to default free models (API flags 15 isFree entries, e.g. upstage/solar-mini-4-5-free, nvidia/nemotron-3.5-lightning:free), but catalog has 0 'abliterated'/'heretic' hits; the 4 'uncensored' hits are paid fine-tunes (thedrummer/cydonia-24b-v4.1 and cognitivecomputations/dolphin-mistral-24b-venice-edition etc.) with no abliteration declared."
+        }
+      ]
+    },
+    {
+      "id": "llm7",
+      "name": "LLM7.io",
+      "website": "https://llm7.io",
+      "modelsUrl": "https://api.llm7.io/v1/models",
+      "note": "Checked 2026-12-22. llm7.io home HTTP 200 (JS shell); docs.llm7.io index/quickstart/models-api/models guides HTTP 200; api.llm7.io/v1/models HTTP 200 (92 models; tiers: 88 pro, 3 turbo, 1 none). Catalog: 0 abliterat/heretic, 4 uncensor, all pro. Docs quickstart: 'The OpenAI SDK requires an API token from dash.llm7.io.' Home/model list claims no-key access not verified; not used.",
+      "candidatesNotIncluded": [
+        {
+          "name": "LLM7 uncensored models / API",
+          "url": "https://docs.llm7.io/quickstart",
+          "reason": "Official docs and /v1/models HTTP 200. Catalog has 4 uncensored models, all tier 'pro' with per-token prices (deepseek-v4.1-flash-uncensored $0.40 in / $0.80 out per 1M; gemma-4-uncensored $0.20/$0.30; glm-5-3-flash-uncensored $0.24/$0.33; glm-5.3-uncensored $2.00/$3.00) and 0 'abliterated'/'heretic' hits. Official quickstart requires an API token from dash.llm7.io; no recurring free tier is published, and turbo models (gpt-oss:20b etc.) also show positive per-token prices."
+        }
+      ]
+    },
+    {
+      "id": "mancer",
+      "name": "Mancer",
+      "website": "https://mancer.tech",
+      "pricingUrl": "https://mancer.tech/pricing",
+      "termsUrl": "https://mancer.tech/terms",
+      "modelsUrl": "https://mancer.tech/models",
+      "note": "Checked 2026-12-22. mancer.tech home/models/pricing/terms HTTP 200. Models page: 'MythoLite | LLaMA 2 | 13B Creative, Roleplay | 2560 | 150 | FREE FREE'; pricing FAQ: 'Some models are free, while most have a per token credit cost'; 'Mancer does not provide an interface'. Terms: Sunlit Software, Inc. dba Mancer AI (updated June 6, 2024). 0 hits for abliterat/heretic/uncensor on official pages.",
+      "candidatesNotIncluded": [
+        {
+          "name": "MythoLite (free model)",
+          "url": "https://mancer.tech/models",
+          "reason": "Official pages HTTP 200. Mancer has a free model, MythoLite (LLaMA 2 13B, context 2,560, max output 150, price FREE FREE), but official home/models/pricing pages contain 0 'abliterated'/'abliteration' hits and do not declare abliteration; home describes 'jail broken' / 'unconstrained' models generally. MythoLite is not declared abliterated."
+        },
+        {
+          "name": "Mancer uncensored catalog",
+          "url": "https://mancer.tech/models",
+          "reason": "Rest of the official model list is paid per token in credits (e.g. MythoMax LLaMA 2 13B 0.120 input / 0.200 output credits per token); no abliteration declared."
+        }
+      ]
+    },
+    {
+      "id": "meganova",
+      "name": "MegaNova",
+      "website": "https://www.meganova.ai",
+      "pricingUrl": "https://www.meganova.ai/pricing",
+      "modelsUrl": "https://api.meganova.ai/v1/models",
+      "note": "Checked 2026-12-22. meganova.ai home/pricing HTTP 200; docs free-model-quota and tier-1 HTTP 200; api.meganova.ai/v1/models HTTP 200 (167 models). Tier 1 docs: 'Free registration — no credit card required'; 'Manta Mini 1.0: 50 RPD', 'Manta Flash 1.0: 50 RPD', 'L3-8B-Stheno-v3.2: 50 RPD'. Pricing: 'Free Daily Quota: 550 messages/day (eligible models only)'. Footer: Nebula Nova Inc. Delaware, USA / Montréal, Canada. Catalog hits: abliter=0, heretic=0, uncensor=2 (TheDrummer/Cydonia-24B-v4.1 and v4.3).",
+      "candidatesNotIncluded": [
+        {
+          "name": "MegaNova free daily quota models",
+          "url": "https://docs.meganova.ai/free-model-quota",
+          "reason": "Official pages/API HTTP 200. Free quota exists (Tier 1 no card: 50 RPD for Manta Mini 1.0 and Manta Flash 1.0 in docs; pricing says 550 messages/day eligible models), but official /v1/models catalog has 0 'abliterated'/'heretic' hits and no free model is declared abliterated."
+        },
+        {
+          "name": "Cydonia-24B-v4.1 / Cydonia-24B-v4.3 (TheDrummer)",
+          "url": "https://api.meganova.ai/v1/models",
+          "reason": "Only 'uncensored' hits in the official catalog; descriptions call them 'uncensored instruction-tuned' models for creative writing, with no abliteration declared."
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "website": "https://mistral.ai",
+      "pricingUrl": "https://mistral.ai/pricing",
+      "note": "Pricing page: 'Pay-as-you-go pricing across all Mistral models'; FAQ: 'Mistral's Free plan provides limited access to Vibe ... On the Free plan, you also get access to Mistral Studio.' No free API tier; no abliterated model listed.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Mistral Free plan (Vibe and Mistral Studio) and API catalog",
+          "url": "https://mistral.ai/pricing",
+          "reason": "Free plan gives access to Vibe and Mistral Studio, not free API; API is pay-as-you-go across all Mistral models; no abliterated model in official catalog"
+        }
+      ]
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope",
+      "website": "https://modelscope.cn",
+      "modelsUrl": "https://api-inference.modelscope.cn/v1/models",
+      "note": "Checked 2026-12-22. modelscope.cn home HTTP 200; api-inference.modelscope.cn/v1/models HTTP 200 (43 models, 0 abliterat/uncensor/heretic); docs pages returned JS shell/Chinese docs index, API-Inference free limits not verified.",
+      "candidatesNotIncluded": [
+        {
+          "name": "ModelScope API-Inference",
+          "url": "https://api-inference.modelscope.cn/v1/models",
+          "reason": "Official API-Inference catalog HTTP 200 lists 43 models with 0 'abliterated'/'uncensored'/'heretic' hits; site home HTTP 200 also 0 hits. No abliterated model declared; free-tier limits for API-Inference were not verified in the public docs reachable here."
+        }
+      ]
+    },
+    {
+      "id": "morse",
+      "name": "Morse",
+      "website": "https://trymorse.ai",
+      "pricingUrl": "https://trymorse.ai/plans",
+      "modelsUrl": "https://inference.trymorse.ai/v1/models",
+      "note": "PAYG API credits prepaid from $10 at console.trymorse.ai/credits (docs: 'a key pays from them'). Plans: Free, Pro $19/month, Max $49/month (app plans; 'In Morse apps, not API keys'), and Ultra $499/month ('Unlimited DeepSeek V4.1 Flash 1214 on one API key. Standard and Abliterated. ... no per-token billing'). /v1/models returned 90 models; 4 ids mention abliteration; none include because base model is not named. Operator not named in privacy/terms pages. No listings.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Abliterated Model (abliteration/abliterated-model)",
+          "url": "https://trymorse.ai/inference/models/abliteration/abliterated-model",
+          "reason": "API label 'Abliterated Model' / model page 'uncensored model from Abliteration, trained to answer instead of refusing'; no base model named (ADR 0011)."
+        },
+        {
+          "name": "Abliterated Large Flash (abliteration/abliterated-model-large-flash)",
+          "url": "https://trymorse.ai/inference/models/abliteration/abliterated-model-large-flash",
+          "reason": "API label 'Abliterated Large Flash'; model page does not name a base model (ADR 0011)."
+        },
+        {
+          "name": "Abliterated Large v2 (abliteration/abliterated-model-large-v2)",
+          "url": "https://trymorse.ai/inference/models/abliteration/abliterated-model-large-v2",
+          "reason": "API label 'Abliterated Large v2'; model page does not name a base model (ADR 0011)."
+        },
+        {
+          "name": "DeepSeek V4.1 Flash 1017 Uncensored (deepseek/deepseek-v4.1-flash-1017-abliterated)",
+          "url": "https://trymorse.ai/inference/models/deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "reason": "Model id contains 'abliterated' but host model page says 'uncensored open-weight model... post-trained to stop refusing'; API field is uncensored:true, no abliteration field; excluded pending host statement."
+        },
+        {
+          "name": "Other uncensored models (deepseek/deepseek-v4.1-flash-1214-uncensored, amazon/ergo-1.0-uncensored, moonshotai/kimi-k3.1-pro-uncensored, qwen/qwen3.8-27b-uncensored, qwen/qwen4-35b-a3b-uncensored, xiaomi/mimo-v2.6-flash-uncensored, z-ai/glm-5.3-uncensored, z-ai/glm-5.3-flash-uncensored, google/gemma-4-26b-a4b-uncensored, prism-ml/ternary-bonsai-2.5-27b-uncensored, thinkingmachines/inkling-2-mini-uncensored)",
+          "url": "https://inference.trymorse.ai/v1/models",
+          "reason": "API declares uncensored:true only; no abliteration declaration (ADR 0003)."
+        }
+      ]
+    },
+    {
+      "id": "muapi",
+      "name": "Muapi",
+      "website": "https://muapi.ai",
+      "pricingUrl": "https://muapi.ai/pricing",
+      "termsUrl": "https://muapi.ai/terms",
+      "modelsUrl": "https://api.muapi.ai/api/v1/models",
+      "note": "Checked 2026-12-22. muapi.ai/abliterated-llm-api, /abliterated-model-api, /pricing, /terms HTTP 200; api.muapi.ai/api/v1/models HTTP 200. Landing: 'Abliterated LLM API — 24 Abliterated, Obliterated & Derestricted Models... Create one Muapi API key and call every model on this page with a plain REST request'; pricing table shows e.g. qwen-4-35b-a3b-abliterated $0.40/M in · $2.40/M out; qwen-3.8-27b-abliterated etc. Terms: service by Vadoo Internet Services Private Limited. No free tier/quota found on pricing or terms.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Muapi Abliterated LLM API",
+          "url": "https://muapi.ai/abliterated-llm-api",
+          "reason": "Official pages/API HTTP 200. Abliterated models are declared (24 on /abliterated-llm-api, e.g. qwen-4-35b-a3b-abliterated at $0.40/M in / $2.40/M out; 173 'abliter' hits in /models catalog), but billing is per token via API key and neither pricing nor terms publish a recurring free quota or free trial credit; 'Try in Playground' is a playground link, not free API usage."
+        }
+      ]
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius Token Factory",
+      "website": "https://tokenfactory.nebius.com",
+      "pricingUrl": "https://tokenfactory.nebius.com/model-catalog.md",
+      "modelsUrl": "https://tokenfactory.nebius.com/api/public/models_info",
+      "note": "0 matches for abliterated/uncensored/heretic in official /api/public/models_info JSON (24 models, 2026-12-22); the model-catalog.md page returns 403 to curl (Cloudflare) but the JSON is public. No free tier published on official pricing/docs (checked 2026-12-22); https://api.tokenfactory.nebius.com/v1/models without a token returns 401 'token is not present'.",
+      "candidatesNotIncluded": []
+    },
+    {
+      "id": "nomask",
+      "name": "NoMask",
+      "website": "https://nomask.ai",
+      "pricingUrl": "https://nomask.ai/",
+      "termsUrl": "https://nomask.ai/terms",
+      "modelsUrl": "https://nomask.ai/models",
+      "note": "Checked 2026-12-22. nomask.ai home/chat/terms HTTP 200; docs.nomask.ai introduction/billing/auth HTTP 200 (markdown). Home: 44 models; 'Start free. Pay when you need more. Free has no expiry... Free: $0.00 forever. Pro: $18.00 / month.' FAQ: 'Guests can use the chat models included in the Free plan, within its daily message allowance'; 'Pro models, Pay-per-use models, Image Studio, the API all need an account.' Billing docs: 'Prepaid. You buy credits; requests spend their USD value. When that balance reaches zero, requests return 402 insufficient_balance'. Home has 9 abliterat hits; chat 4; terms 0.",
+      "candidatesNotIncluded": [
+        {
+          "name": "NoMask free chat / abliterated models",
+          "url": "https://nomask.ai/",
+          "reason": "Official pages/docs HTTP 200. The Free plan is $0.00 forever chat access ('Guests can use the chat models included in the Free plan, within its daily message allowance'), while the developer API is prepaid-only ('Prepaid. You buy credits; requests spend their USD value'; API requires an account) with no free API quota or free API credit published. Official home lists abliterated chat models (e.g. DeepSeek V4.1 Flash 1214 Abliterated, GLM 5.3 Flash Abliterated, Qwen3.8 27B Abliterated), but no recurring free API tier exists to list."
+        }
+      ]
+    },
+    {
+      "id": "norefuse",
+      "name": "NoRefuse",
+      "website": "https://norefuse.org",
+      "pricingUrl": "https://norefuse.org/uncensored-ai-api-pricing",
+      "termsUrl": "https://norefuse.org/terms",
+      "modelsUrl": "https://api.norefuse.org/v1/models",
+      "note": "Checked 2026-12-22. norefuse.org home/pricing/terms HTTP 200; docs.norefuse.org home/models/auth/quickstart HTTP 200; https://api.norefuse.org/v1/models HTTP 200 (19 entries: 18 production + legacy free alias). Home: 'Weight-level abliterated models with 0s server chat logs'; '10 free daily compare turns'. Terms §2: 'Free Shared Pool (256K context): Unauthenticated visitors receive up to 10 free browser runs per UTC day...' and 'Developer API Gateway (api.norefuse.org): Paid balances, 30-day passes, and sk-... keys ...'. Pricing model row: 'DeepSeek V4.1 Free deepseek-v4.1-flash-free $0.00 Free 256K / 16K $0.00 $0.000 $0.00 Free / Browser Chat'. API model objects: deepseek-v4.1-flash-free {tier:free, group:free, context_length:262144, max_output_tokens:16384, pricing 0}; deepseek-v4.1-flash-abliterated-free {alias_of:deepseek-v4.1-flash-free, same limits/price}. Docs auth: 'Token Group: default / norefuse can call all 18 models. free is restricted to deepseek-v4.1-flash-free (and its backward-compatible aliases).' llms-full: 'Free 256K Baseline'.",
+      "candidatesNotIncluded": [
+        {
+          "name": "NoRefuse free tier / deepseek-v4.1-flash-abliterated-free",
+          "url": "https://norefuse.org/uncensored-ai-api-pricing",
+          "reason": "Official pages and API HTTP 200. Recurring free usage documented in Terms is browser-only: 'Unauthenticated visitors receive up to 10 free browser runs per UTC day on a shared concurrency pool' (1,500-character prompt cap per llms.txt); the Developer API Gateway is described as 'Paid balances, 30-day passes, and sk-... keys ... unlock 1M priority inference outside browser trial counters'. The catalog exposes a $0.00 tier/model deepseek-v4.1-flash-free (262,144 context / 16,384 max output) with alias deepseek-v4.1-flash-abliterated-free, and docs say authenticated keys in the 'free' group are restricted to it, but pricing labels that row 'Free / Browser Chat', docs call it 'free baseline', and no API-group RPM/RPD or recurring free API quota is published. New accounts get a one-time $0.10 starter credit."
+        }
+      ]
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM (build.nvidia.com)",
+      "website": "https://build.nvidia.com",
+      "modelsUrl": "https://integrate.api.nvidia.com/v1/models",
+      "note": "Free trial available with an API key; usage is rate-limited per model, limits not published. Trial forum statements: https://forums.developer.nvidia.com/t/request-more-4-000-credits-option-on-build-nvidia-com/344567 (read 2026-12-22). No abliterated model found.",
+      "candidatesNotIncluded": [
+        {
+          "name": "NVIDIA NIM public model list (32 ids: bigcode/starcoder2-15b, fastino/gliner2-pii, gemma-3-12b/4b, minimax-m3.1-flash, kimi-k3.1-pro, nvidia/cosmos, nvidia/nemotron-3-ultra-550b-a55b, nemotron-3.5-*, qwen/qwen4-35b-a3b, step-5-preview, thinkingmachines/inkling-2-*, z-ai/glm-5.3-flash and others)",
+          "url": "https://integrate.api.nvidia.com/v1/models",
+          "reason": "No abliterated model in public /v1/models; free trial limits vary per model and are not published (NVIDIA moderator: 'We no longer use a credit-based system for build.nvidia.com ... replaced by rate limits for trial usage. The rate limits vary for each model, and we do not publish those.'; trial period not limited by time)"
+        }
+      ]
+    },
+    {
+      "id": "ollama-cloud",
+      "name": "Ollama Cloud",
+      "website": "https://ollama.com",
+      "pricingUrl": "https://ollama.com/pricing",
+      "modelsUrl": "https://ollama.com/search?c=cloud",
+      "note": "Pricing page: $0 Pay as you go includes 'Run models locally', 'No subscription', '3 concurrent requests', 'No service fees'; Pro $16.67/mo yearly ($20 monthly) includes $60 usage credits per month. No free cloud credits tier.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Ollama Cloud models (20 cloud-enabled models including deepseek-v4.1-flash, deepseek-v4-pro, ergo, gemma4, glm-5.3, gpt-oss:120b)",
+          "url": "https://ollama.com/search?c=cloud",
+          "reason": "No abliterated model in cloud catalog; no free cloud token allowance: $0 plan is 'Pay as you go' / 'Pay per token for every cloud model' with local models included; local GGUF is out of scope under ADR 0004"
+        }
+      ]
+    },
+    {
+      "id": "one-ai-api-key",
+      "name": "One AI API Key",
+      "website": "https://oneaiapikey.com",
+      "pricingUrl": "https://oneaiapikey.com/pricing",
+      "modelsUrl": "https://oneaiapikey.com/models/free",
+      "note": "Free browser: 22 ids, Chat/Code use step-5:free and Uncensored Chat uses qwen4-35b-uncensored:free; all share 100 requests and 3,000,000 tokens/day (reset 00:00 UTC) with 3 requests at a time; no card or API key needed. Verified Go is $5/month with one API key, 300 request credits and 10M tokens/day.",
+      "candidatesNotIncluded": [
+        {
+          "name": "qwen4-35b-uncensored:free",
+          "url": "https://oneaiapikey.com/models/qwen4-35b-uncensored",
+          "reason": "Free model usable in browser chat only; API requires Verified Go ($5/month); labeled Uncensored without an abliterated declaration (ctx 1.05M, max output 131.1K)"
+        },
+        {
+          "name": "step-5:free and the other 22 free browser model ids",
+          "url": "https://oneaiapikey.com/models/free",
+          "reason": "Free browser catalogue only (no API without Verified Go); no abliterated declaration"
+        }
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "website": "https://openrouter.ai",
+      "pricingUrl": "https://openrouter.ai/pricing",
+      "modelsUrl": "https://openrouter.ai/api/v1/models",
+      "note": "Official models API scanned 2026-12-22: 488 models, 14 with :free pricing, 0 with 'abliter' in id/name/description. Free limits (https://openrouter.ai/docs/api-reference/limits): under $10 credits purchased 20 RPM / 50 requests/day; $10+ 20 RPM / 1000 requests/day; failed attempts count. Pricing page markets a Free plan with 50 requests/day.",
+      "candidatesNotIncluded": [
+        {
+          "name": "thedrummer/cydonia-24b-v4.1 (TheDrummer: Cydonia 24B V4.1)",
+          "url": "https://openrouter.ai/thedrummer/cydonia-24b-v4.1",
+          "reason": "Catalog describes it as an uncensored fine-tune of Mistral Small 3.2 24B; no abliteration declared"
+        },
+        {
+          "name": "cognitivecomputations/dolphin-mistral-24b-venice-edition (Venice: Uncensored)",
+          "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+          "reason": "Catalog describes it as a fine-tuned Mistral-Small-24B-Instruct-2501 variant made with Venice.ai; no abliteration declared"
+        },
+        {
+          "name": "nousresearch/hermes-4-405b",
+          "url": "https://openrouter.ai/nousresearch/hermes-4-405b",
+          "reason": "No abliteration declared; not a :free model"
+        },
+        {
+          "name": "gryphe/mythomax-l2-13b",
+          "url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+          "reason": "No abliteration declared; not a :free model"
+        },
+        {
+          "name": "OpenRouter :free lineup (14 ids: prime-intellect/intellect-4:free, scaledown/toolcall-fast:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free, scaledown/toolcall:free, liquid/lfm-3-1.7b:free, nvidia/nemotron-3.5-super-vl:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-26b-a4b-it:free, google/gemma-4-31b-it:free)",
+          "url": "https://openrouter.ai/api/v1/models",
+          "reason": "All 14 :free models have no abliterated/uncensored declaration; free usage limits: under $10 credits purchased 20 RPM / 50 requests/day, $10+ 20 RPM / 1000 requests/day; failed attempts count"
+        }
+      ]
+    },
+    {
+      "id": "outrun",
+      "name": "Outrun",
+      "website": "https://outrun.to",
+      "pricingUrl": "https://outrun.to/pricing",
+      "termsUrl": "https://outrun.to/terms",
+      "modelsUrl": "https://outrun.to/uncensored-llm-api",
+      "note": "Checked 2026-12-22. outrun.to/uncensored, /uncensored-llm-api, /pricing and /terms HTTP 200. /uncensored-llm-api: 'Outrun has 40 uncensored and abliterated text model IDs on one OpenAI-compatible key at https://api.outrun.to/v1, from $0.10 per 1M input tokens'; qwen4-35b-abliterated row shows Input $0.11, Output $0.35, Cached $0.02, and 'Refusals removed in the model weights'. No free model is listed; free API credit is one-time $0.10 per eligible new account.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Outrun uncensored/abliterated LLM API",
+          "url": "https://outrun.to/uncensored-llm-api",
+          "reason": "Official pages HTTP 200. No recurring free tier: site banner says 'Eligible new accounts get $0.10 in free API credit. Once per account; abuse limits apply.' Text models are paid per token from a prepaid balance; official page lists 40 uncensored/abliterated text model IDs, e.g. qwen4-35b-abliterated at $0.11 in / $0.35 out per 1M tokens."
+        }
+      ]
+    },
+    {
+      "id": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "website": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "pricingUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "modelsUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models",
+      "note": "Checked 2026-12-22. oai.endpoints.kepler.ai.cloud.ovh.net/v1/models HTTP 200 (33 models, 0 abliterat/uncensor/heretic); OVH AI Endpoints page and help page HTTP 200. Help page: 'Anonymous : 2 requests per minute, per IP and per model. Authenticated with an API access key : 400 requests per minute, per PCI project and per model.' No abliterated model.",
+      "candidatesNotIncluded": [
+        {
+          "name": "OVHcloud AI Endpoints",
+          "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-getting-started",
+          "reason": "Official models API and docs HTTP 200. /v1/models lists 33 models with 0 'abliterated'/'uncensored'/'heretic' hits; OVH docs say anonymous access is limited to '2 requests per minute, per IP and per model' (authenticated API key 400 RPM). No abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "parasail",
+      "name": "Parasail",
+      "website": "https://www.parasail.io",
+      "pricingUrl": "https://www.parasail.io/pricing",
+      "modelsUrl": "https://www.parasail.io/models",
+      "note": "0 matches for abliterated/uncensored/heretic in https://www.parasail.io/pricing and /models (2026-12-22). api.parasail.io/v1/models returned 401.",
+      "candidatesNotIncluded": []
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "website": "https://poe.com",
+      "pricingUrl": "https://poe.com/subscription_plans",
+      "modelsUrl": "https://poe.com/explore",
+      "note": "",
+      "candidatesNotIncluded": [
+        {
+          "name": "Poe subscription plans",
+          "url": "https://poe.com/subscription_plans",
+          "reason": "monthly/yearly point plans exist, but no declared abliterated model found on publicly available Poe pages; no listing written"
+        }
+      ]
+    },
+    {
+      "id": "pollinations",
+      "name": "Pollinations",
+      "website": "https://pollinations.ai",
+      "pricingUrl": "https://enter.pollinations.ai/models",
+      "modelsUrl": "https://gen.pollinations.ai/models",
+      "note": "0 matches for abliterated/heretic in https://gen.pollinations.ai/models (535 KB JSON, 2026-12-22). Catalog has 529 models; text.pollinations.ai/models returns only openai-fast (GPT-6 Luna, Azure, anonymous tier). Help page: 'Earn credit through Quests or look for the Free badge in Models. Free models have usage limits and still require a positive eligible balance.' 'Free models (except agents) share 20 requests per minute and 2,000 per rolling 24 hours across all your keys.'",
+      "candidatesNotIncluded": [
+        {
+          "name": "uncensored entries in gen.pollinations.ai/models",
+          "url": "https://gen.pollinations.ai/models",
+          "reason": "4 'uncensored' string hits, none abliterated/heretic; no abliteration declared"
+        },
+        {
+          "name": "community/vendouple/anima",
+          "url": "https://gen.pollinations.ai/models",
+          "reason": "Uncensored image model, not text; no abliteration declaration"
+        },
+        {
+          "name": "community/vendouple/uncensored-image-v2",
+          "url": "https://gen.pollinations.ai/models",
+          "reason": "Uncensored image model, not text; no abliteration declaration"
+        },
+        {
+          "name": "openai-fast",
+          "url": "https://text.pollinations.ai/models",
+          "reason": "Only anonymous text model returned; not abliterated; free models (except agents) share 20 requests/minute and 2,000 per rolling 24 hours across all keys, require a positive eligible balance; first API key adds $0.25 Quest balance"
+        }
+      ]
+    },
+    {
+      "id": "quiverai",
+      "name": "QuiverAI",
+      "website": "https://quiver.ai",
+      "pricingUrl": "https://quiver.ai/pricing",
+      "note": "",
+      "candidatesNotIncluded": [
+        {
+          "name": "QuiverAI",
+          "url": "https://quiver.ai",
+          "reason": "SVG/vector-design AI platform (generates/edits vector graphics); not a host of abliterated LLMs"
+        }
+      ]
+    },
+    {
+      "id": "runcrate",
+      "name": "Runcrate",
+      "website": "https://www.runcrate.ai",
+      "pricingUrl": "https://www.runcrate.ai/pricing",
+      "modelsUrl": "https://api.runcrate.ai/v1/models",
+      "note": "Checked 2026-12-22. runcrate.ai (www.runcrate.ai) home/pricing/docs HTTP 200; api.runcrate.ai/v1/models HTTP 200 (112 models, 0 hits). Pricing footer: Aeonmind, LLC, Delaware, USA. Pricing: 'Inference ... billed per token'; 'Get an API key $10 buys...'; no recurring free inference tier shown on pricing page.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Runcrate Inference API",
+          "url": "https://www.runcrate.ai/pricing",
+          "reason": "Official pages/API HTTP 200. /v1/models lists 112 models with 0 'abliterated'/'uncensored'/'heretic' hits; pricing is prepaid per-token and has no recurring free inference allowance published (only 'Storage volumes... egress free' and credit top-up). No abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "website": "https://siliconflow.com",
+      "pricingUrl": "https://siliconflow.com/pricing",
+      "modelsUrl": "https://api.siliconflow.cn/v1/models",
+      "note": "Checked 2026-12-22. siliconflow.com home/pricing HTTP 200 (0 abliterat/uncensor/heretic); api.siliconflow.cn/v1/models HTTP 401 {\"code\":30014,...,\"message\":\"Token is invalid.\"}. Pricing: 'you can start with $1 in free credits.' No recurring free tier verified; no abliterated model.",
+      "candidatesNotIncluded": [
+        {
+          "name": "SiliconFlow API",
+          "url": "https://siliconflow.com/pricing",
+          "reason": "Home and pricing pages HTTP 200 have 0 'abliterated'/'uncensored'/'heretic' hits; pricing says 'you can start with $1 in free credits' (not recurring free tier). Official /v1/models returned HTTP 401 'Token is invalid' without a key. No abliterated model found on official pages."
+        }
+      ]
+    },
+    {
+      "id": "smartcodedbot",
+      "name": "SmartCodedBot LLM",
+      "website": "https://llm.smartcodedbot.com/uncensored",
+      "pricingUrl": "https://llm.smartcodedbot.com/uncensored",
+      "modelsUrl": "https://llm.smartcodedbot.com/uncensored",
+      "note": "Page states 4 abliterated models live and 0 free models live; the free tier sits beside them but explicitly excludes abliterated models. Prices per 1M: DeepSeek V4.1 Flash 1017 $0.30/$1.20 (ctx 1,048,576), DeepSeek V4.1 Flash 1214 $0.30/$1.20 (1,048,576), Qwen3.8-27B $0.04/$1.35 (262,144), Kimi K3.1 Pro $2/$10 (327,680).",
+      "candidatesNotIncluded": [
+        {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated",
+          "url": "https://llm.smartcodedbot.com/uncensored",
+          "reason": "Abliterated, paid metered only; FAQ says 'Why are these not on the free tier? They cost real money per token upstream, and the free allowance is funded differently. Metered only, no exceptions.'"
+        },
+        {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+          "url": "https://llm.smartcodedbot.com/uncensored",
+          "reason": "Abliterated, paid metered only (same FAQ); not on the free tier"
+        },
+        {
+          "name": "Qwen/Qwen3.8-27B-abliterated",
+          "url": "https://llm.smartcodedbot.com/uncensored",
+          "reason": "Abliterated, paid metered only (same FAQ); not on the free tier"
+        },
+        {
+          "name": "moonshotai/kimi-k3.1-pro-abliterated",
+          "url": "https://llm.smartcodedbot.com/uncensored",
+          "reason": "Abliterated, paid metered only (same FAQ); not on the free tier"
+        }
+      ]
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "website": "https://targon.com",
+      "note": "targon.ai is a parked domain; targon.com sells GPU cloud capacity rather than a free model API.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Targon inference API (targon.ai)",
+          "url": "https://targon.ai/",
+          "reason": "Domain is parked/for sale ('Targon.ai for sale | Spaceship.com') on 2026-12-22; no API or docs"
+        },
+        {
+          "name": "Targon GPU cloud (targon.com)",
+          "url": "https://targon.com/",
+          "reason": "GPU cloud (VMs/bare metal/concurrency; 'Talk to sales'), no free inference API found; not an abliterated model host"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "website": "https://www.together.ai",
+      "pricingUrl": "https://www.together.ai/pricing",
+      "modelsUrl": "https://www.together.ai/models",
+      "note": "0 matches for abliterated/uncensored/heretic in https://www.together.ai/models and /pricing (1.2 MB each, 2026-12-22). https://api.together.xyz/v1/models returned 401 without key.",
+      "candidatesNotIncluded": []
+    },
+    {
+      "id": "uncensored",
+      "name": "Uncensored AI",
+      "website": "https://uncensored.com",
+      "modelsUrl": "https://uncensored.com/models",
+      "note": "Operator Found Tech LLC (llms.txt: 'operated in Austin and San Francisco by Found Tech LLC... Incorporated: Wyoming, United States in 2025'); footer address 1309 Coffeen Avenue STE 17591, Sheridan, Wyoming 82801. Homepage/llms.txt do not mention abliterated; /abliterated-models returns 404; the one model URL containing 'abliterated' is chat-only and not declared abliterated. API platform exists for other models but no abliterated priced API listing found. No listings.",
+      "candidatesNotIncluded": [
+        {
+          "name": "DeepSeek V4.1 Flash Uncensored (URL deepseek-v4-1-flash-1017-abliterated)",
+          "url": "https://uncensored.com/models/deepseek-v4-1-flash-1017-abliterated",
+          "reason": "'Available in chat'; Access: Web, iOS, Android; Variant: Uncensored; no API price or abliteration declaration; page only says 'uncensored build of DeepSeek V4.1 Flash... based on its October 17, 2026 snapshot'. /abliterated-models returned 404."
+        },
+        {
+          "name": "Other uncensored chat models (Qwen 3.6 Plus Uncensored, Claude Opus 5.5 Uncensored, etc.)",
+          "url": "https://uncensored.com/models",
+          "reason": "Host labels them Uncensored; no abliteration declared and chat-only access (no API price)."
+        }
+      ]
+    },
+    {
+      "id": "uncensored-llm-sbs",
+      "name": "uncensored-llm.sbs",
+      "website": "https://uncensored-llm.sbs",
+      "note": "Host claimed by third-party directory; no official site reachable on 2026-12-22.",
+      "candidatesNotIncluded": [
+        {
+          "name": "uncensored-llm.sbs",
+          "url": "https://uncensored-llm.sbs",
+          "reason": "DNS did not resolve (curl: Could not resolve host) on 2026-12-22; listed only in a third-party directory (RitOnchain/awesome-uncensored-ai-apis)"
+        }
+      ]
+    },
+    {
+      "id": "unrestrictable",
+      "name": "Unrestrictable",
+      "website": "https://unrestrictable.ai",
+      "pricingUrl": "https://unrestrictable.ai/pricing",
+      "note": "Free use is chat-only; API access requires a $5+ prepaid top-up or a paid plan. Catalog has 362 uncensored models; abliterated entries are paid.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Abliterated catalog models (including DeepSeek V4.1 Flash 1214 Abliterated and GLM-5.3 Flash Abliterated)",
+          "url": "https://unrestrictable.ai/pricing",
+          "reason": "Abliterated models are paid API only (DeepSeek V4.1 Flash 1214 Abliterated listed at $0.3638 input / $0.3638 output per 1M, context 1,000K); free tier is browser chat only (3 turns/day without account, +3 messages/day signed in); API requires prepaid top-up of $5 or more"
+        }
+      ]
+    },
+    {
+      "id": "vaaya",
+      "name": "Vaaya",
+      "website": "https://vaaya.ai",
+      "pricingUrl": "https://vaaya.ai/pricing",
+      "modelsUrl": "https://vaaya.ai/api/llm/v1/models",
+      "note": "Checked 2026-12-22. vaaya.ai home/pricing/docs HTTP 200; vaaya.ai/api/llm/v1/models HTTP 200 (346 models; vaaya/free pricing prompt/completion/request 0, context_length 131072). Pricing: 'GPT-OSS, DeepSeek and Gemma are free up to 200,000 tokens a day: free LLM API.' Catalog: 0 abliterat/uncensor/heretic hits.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Vaaya free LLM API",
+          "url": "https://vaaya.ai/pricing",
+          "reason": "Official pages/API HTTP 200. Free LLM API is declared ('GPT-OSS, DeepSeek and Gemma are free up to 200,000 tokens a day') and /v1/models includes vaaya/free at $0 pricing, but the 346-model catalog has 0 'abliterated'/'uncensored'/'heretic' hits; no abliterated model declared."
+        }
+      ]
+    },
+    {
+      "id": "yeta",
+      "name": "Yeta Labs",
+      "website": "https://yeta.ai",
+      "pricingUrl": "https://yeta.ai/models/",
+      "modelsUrl": "https://yeta.ai/models/",
+      "note": "Checked 2026-12-22. yeta.ai home and /models HTTP 200; /pricing and /docs HTTP 404. Models page: 'Open and uncensored model APIs. Self-hosted on Yeta's own GPUs. Pay per token.' Table: deepseek-v4.1-flash-uncensored 1M $0.08 $0.01 $0.35; deepseek-v4.1-flash 1M $0.08 $0.01 $0.35; glm-5.3-flash 262K $0.08 $0.03 $0.42. 'Looking for an uncensored LLM API? DeepSeek V4.1 Flash Uncensored is DeepSeek V4.1 Flash with its refusal behavior removed...' No abliteration term; api.yeta.ai did not resolve in earlier check.",
+      "candidatesNotIncluded": [
+        {
+          "name": "deepseek-v4.1-flash-uncensored",
+          "url": "https://yeta.ai/models/",
+          "reason": "Official /models HTTP 200. Pay per token, no free tier: deepseek-v4.1-flash-uncensored is $0.08 in / $0.01 cached / $0.35 out per 1M tokens. Page says 'with its refusal behavior removed' but has 0 'abliterated'/'abliteration' hits and does not declare abliteration. /pricing and /docs returned HTTP 404."
+        }
+      ]
+    },
+    {
+      "id": "z-ai",
+      "name": "Z.AI",
+      "website": "https://z.ai",
+      "pricingUrl": "https://docs.z.ai/guides/overview/pricing",
+      "modelsUrl": "https://docs.z.ai/guides/overview/overview",
+      "note": "Checked 2026-12-22. First docs URL /guides/llm/glm-4.7-flash returned HTTP 404; docs.z.ai/llms.txt, guides/overview/overview.md and guides/overview/pricing.md HTTP 200. Models are GLM-5.4, GLM-5.3, GLM-5.3-Flash, GLM-5.3-FlashX, GLM-5.2, GLM-5-Turbo; pricing is USD per 1M tokens and cached-input-storage 'Limited-time Free'; no abliterated/uncensored model.",
+      "candidatesNotIncluded": [
+        {
+          "name": "Z.AI GLM API",
+          "url": "https://docs.z.ai/guides/overview/pricing",
+          "reason": "Official docs/pricing/llms.txt HTTP 200. Model docs cover GLM-5.4, GLM-5.3, GLM-5.3-Flash/FlashX etc. with 0 'abliterated'/'uncensored'/'heretic' hits; pricing page has only 'Limited-time Free' cached input storage, no free recurring token quota published. No abliterated model declared."
+        }
+      ]
+    }
+  ]
+}

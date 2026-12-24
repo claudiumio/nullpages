@@ -6,8 +6,15 @@
   "preview_urls": false,
   "main": "./.cloudflare/output/v1/workers/default/bundle/entry.mjs",
   "assets": {
-    "directory": "./.cloudflare/output/v1/workers/default/assets"
+    "directory": "./.cloudflare/output/v1/workers/default/assets",
+    "binding": "ASSETS"
   },
+  "routes": [
+    {
+      "pattern": "nullpages.aeglelabs.dev",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true
   }

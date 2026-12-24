@@ -1,0 +1,2151 @@
+{
+  "host": {
+    "id": "featherless",
+    "name": "Featherless",
+    "operator": "Featherless (Delaware limited liability company)",
+    "website": "https://featherless.ai",
+    "pricingUrl": "https://featherless.ai/pricing",
+    "termsUrl": "https://featherless.ai/terms",
+    "modelsUrl": "https://featherless.ai/models?training=abliterated"
+  },
+  "listings": [
+    {
+      "host": "Featherless",
+      "alias": "Featherless / OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+      "apiId": "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+      "baseModel": "Muse Glimmer 1.5 30B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.2",
+        "cachedInput": "$0.04",
+        "output": "$4.4",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "128k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "Featherless listing tag under ?training=abliterated filter",
+        "source": "https://featherless.ai/models?training=abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+          "url": "https://featherless.ai/models/OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / OBLITERATUS/Qwen3.8-27B-OBLITERATED",
+      "apiId": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6",
+        "cachedInput": "$0.15",
+        "output": "$12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "OBLITERATUS/Qwen3.8-27B-OBLITERATED is a 27 billion parameter Qwen3.8-based language model developed by OBLITERATUS, specifically engineered for genuinely uncensored responses. This model excels at providing real answers without …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/OBLITERATUS/Qwen3.8-27B-OBLITERATED"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/OBLITERATUS/Qwen3.8-27B-OBLITERATED",
+          "url": "https://featherless.ai/models/OBLITERATUS/Qwen3.8-27B-OBLITERATED"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6",
+        "cachedInput": "$0.15",
+        "output": "$12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Huihui-Qwen3.8-27B-abliterated is a 27 billion parameter language model based on the Qwen3.8 architecture, developed by huihui-ai. This model has undergone 'abliteration' to remove refusal behaviors, making it an uncensored version of the original Qwen3.8-27B. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+      "baseModel": "Qwen3.5 9B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.68",
+        "output": "$1",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Huihui-Qwen3.5-9B-abliterated is a 9 billion parameter language model developed by huihui-ai, based on the Qwen3.5-9B architecture. This model has undergone an \"abliteration\" process to significantly reduce its safety filtering and refusal behaviors. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-9B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-9B-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "apiId": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+      "baseModel": "Qwen2.5 7B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.68",
+        "cachedInput": "$0.136",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2 is a 7.6 billion parameter instruction-tuned causal language model, derived from Qwen/Qwen2.5-7B-Instruct. This model has been modified using an 'abliteration' technique to remove …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+          "url": "https://featherless.ai/models/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated",
+      "baseModel": "Qwen3-VL 4B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated model is a 4 billion parameter vision-language instruction model, based on the Qwen3-VL architecture. This version has undergone 'abliteration' to remove refusal behaviors in …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+      "apiId": "llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+      "baseModel": "G4 MeroMero 26B A4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic is a 26 billion parameter instruction-tuned language model based on the zerofata/G4-MeroMero-26B-A4B architecture, fine-tuned to significantly reduce content refusals. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+          "url": "https://featherless.ai/models/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "apiId": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+      "baseModel": "Qwen3 8B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.468",
+        "output": "$1.82",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Huihui-Qwen3-8B-abliterated-v2 is an 8 billion parameter Qwen3-based causal language model with a 32768 token context length. Developed by huihui-ai, this model has undergone 'abliteration' to significantly reduce …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3-8B-abliterated-v2"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+      "baseModel": "Qwen3 4B Instruct 2507",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Huihui-Qwen3-4B-Instruct-2507-abliterated is a 4 billion parameter instruction-tuned causal language model developed by huihui-ai, based on the Qwen3-4B-Instruct-2507 architecture. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+      "baseModel": "Qwen3.5 4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Huihui-Qwen3.5-4B-abliterated by huihui-ai is a 4.5 billion parameter language model, fine-tuned from Qwen/Qwen3.5-4B using TRL. This model is specifically designed with significantly reduced safety filtering, making it an …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-4B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-4B-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+      "apiId": "MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+      "baseModel": "Qwen3.5 4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2 is a 4 billion parameter Qwen3.5-4B fine-tune developed by MuXodious, utilizing P-E-W's Heretic engine with Self-Organizing Maps & Magnitude-Preserving Orthogonal Ablation (SOMPOA) for model ablation. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+          "url": "https://featherless.ai/models/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / coder3101/gemma-4-31B-it-heretic",
+      "apiId": "coder3101/gemma-4-31B-it-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.48",
+        "cachedInput": "$0.1",
+        "output": "$1.44",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The coder3101/gemma-4-31B-it-heretic is a 31 billion parameter instruction-tuned multimodal language model, a decensored version of Google's Gemma-4-31B-it. This model, created using the Heretic tool with Arbitrary-Rank Ablation, …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/coder3101/gemma-4-31B-it-heretic"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/coder3101/gemma-4-31B-it-heretic",
+          "url": "https://featherless.ai/models/coder3101/gemma-4-31B-it-heretic"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / CyberBuddyAI/CyberBuddy-CyberOps-9B",
+      "apiId": "CyberBuddyAI/CyberBuddy-CyberOps-9B",
+      "baseModel": "Qwen3.5 9B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.431",
+        "cachedInput": "$0.0862",
+        "output": "$1.12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The okohol/Qwen3.5-9B-CyberOps model is a 9 billion parameter variant of Qwen/Qwen3.5-9B, specifically modified to remove refusal behaviors. Developed using the Heretic framework, this model is intended for authorized security …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/CyberBuddyAI/CyberBuddy-CyberOps-9B"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/CyberBuddyAI/CyberBuddy-CyberOps-9B",
+          "url": "https://featherless.ai/models/CyberBuddyAI/CyberBuddy-CyberOps-9B"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
+      "apiId": "OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
+      "baseModel": "Ornith 1.5 9B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.431",
+        "cachedInput": "$0.0862",
+        "output": "$1.12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "OBLITERATUS/Ornith-1.5-9B-OBLITERATED is a 9 billion parameter Qwen3.5 hybrid model, derived from Ornith-1.5-9B, with its safety alignment removed via precision abliteration surgery. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/OBLITERATUS/Ornith-1.5-9B-OBLITERATED"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
+          "url": "https://featherless.ai/models/OBLITERATUS/Ornith-1.5-9B-OBLITERATED"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6",
+        "cachedInput": "$0.15",
+        "output": "$12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated by huihui-ai is a 27 billion parameter language model with a 32768 token context length. It is an uncensored variant of …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "apiId": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+      "baseModel": "Llama 3.1 8B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.05",
+        "cachedInput": "$0.028",
+        "output": "$0.08",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated is an 8 billion parameter instruction-tuned language model based on Meta's Llama 3.1 architecture, featuring a 32K context length. This model is an uncensored variant created using …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+          "url": "https://featherless.ai/models/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated",
+      "apiId": "huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated",
+      "baseModel": "Qwen2.5-VL 3B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.32",
+        "cachedInput": "$0.016",
+        "output": "$1.6",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated model is a 3 billion parameter, instruction-tuned, vision-language model based on the Qwen2.5-VL-3B-Instruct architecture. Developed by huihui-ai, this model has been 'abliterated' …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Qwen3-32B-abliterated",
+      "apiId": "huihui-ai/Qwen3-32B-abliterated",
+      "baseModel": "Qwen3 32B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.408",
+        "cachedInput": "$0.0816",
+        "output": "$1.972",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Qwen3-32B-abliterated model is a 32 billion parameter causal language model derived from Qwen/Qwen3-32B, specifically modified to remove refusal behaviors. Developed by huihui-ai, this model utilizes an abliteration …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Qwen3-32B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Qwen3-32B-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Qwen3-32B-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+      "apiId": "DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+      "baseModel": "Qwen2.5 1.5B VibeThinker",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.04",
+        "cachedInput": "$0.008",
+        "output": "$0.08",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated model is a 1.5 billion parameter Qwen2.5-based language model, uncensored using the Heretic v1.0.1 method. It features a significantly reduced refusal rate …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+          "url": "https://featherless.ai/models/DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated",
+      "baseModel": "Qwen3.5 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6",
+        "cachedInput": "$0.15",
+        "output": "$12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated is a 27 billion parameter language model derived from Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled. This model has undergone an \"abliteration\" process to …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated",
+      "baseModel": "Qwen3.5 4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated model is a 4.5 billion parameter language model based on the Qwen3.5 architecture, derived from Jackrong/Qwen3.5-4B-Claude-4.6-Opus-Reasoning-Distilled. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2",
+      "apiId": "huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.1",
+        "output": "$0.36",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2 is a 31 billion parameter instruction-tuned causal language model, derived from Google's Gemma-4-31B-it. This model has been modified using 'abliteration' techniques to …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated",
+      "apiId": "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated",
+      "baseModel": "Qwen3.6 35B A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.07",
+        "output": "$4",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated model is a 35.1 billion parameter language model based on the Qwen3.6 architecture. It is an uncensored version of …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / ai-anytime/qwen-1.5b-abliterated",
+      "apiId": "ai-anytime/qwen-1.5b-abliterated",
+      "baseModel": "Qwen 1.5B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.04",
+        "cachedInput": "$0.008",
+        "output": "$0.08",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "ai-anytime/qwen-1.5b-abliterated is a 1.5 billion parameter Qwen2.5-Instruct model with a 32768-token context length, directionally ablated to reduce refusal tendencies. This model was created using an activation-engineering …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/ai-anytime/qwen-1.5b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/ai-anytime/qwen-1.5b-abliterated",
+          "url": "https://featherless.ai/models/ai-anytime/qwen-1.5b-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / JonathanColetti/Qwen3.8-27B-Uncensored",
+      "apiId": "JonathanColetti/Qwen3.8-27B-Uncensored",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6",
+        "cachedInput": "$0.15",
+        "output": "$12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "JonathanColetti/Qwen3.8-27B-Uncensored is a 27 billion parameter Qwen3_5ForConditionalGeneration model, derived from Qwen/Qwen3.8-27B, with its refusal behavior substantially reduced using the Heretic method. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/JonathanColetti/Qwen3.8-27B-Uncensored"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/JonathanColetti/Qwen3.8-27B-Uncensored",
+          "url": "https://featherless.ai/models/JonathanColetti/Qwen3.8-27B-Uncensored"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / heretic-org/Qwen3.8-27B-heretic-ara",
+      "apiId": "heretic-org/Qwen3.8-27B-heretic-ara",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6",
+        "cachedInput": "$0.15",
+        "output": "$12",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The heretic-org/Qwen3.8-27B-heretic-ara is a 27 billion parameter causal language model with a vision encoder, derived from Qwen/Qwen3.8-27B and decensored using the Heretic tool with Arbitrary-Rank Ablation (ARA) method. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/heretic-org/Qwen3.8-27B-heretic-ara"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/heretic-org/Qwen3.8-27B-heretic-ara",
+          "url": "https://featherless.ai/models/heretic-org/Qwen3.8-27B-heretic-ara"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / xtools-at/Qwen3.5-4B-DeepThought-STEM",
+      "apiId": "xtools-at/Qwen3.5-4B-DeepThought-STEM",
+      "baseModel": "Qwen3.5 4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "cachedInput": "$0.08",
+        "output": "$0.8",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "Featherless listing tag under ?training=abliterated filter",
+        "source": "https://featherless.ai/models?training=abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/xtools-at/Qwen3.5-4B-DeepThought-STEM",
+          "url": "https://featherless.ai/models/xtools-at/Qwen3.5-4B-DeepThought-STEM"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+      "apiId": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+      "baseModel": "Llama 3.3 70B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.65",
+        "cachedInput": "$0.52",
+        "output": "$0.75",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "huihui-ai/Llama-3.3-70B-Instruct-abliterated is a 70 billion parameter instruction-tuned causal language model derived from Meta's Llama-3.3-70B-Instruct, featuring a 32768 token context length. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "alias": "Featherless / huihui-ai/Qwen3-8B-abliterated",
+      "apiId": "huihui-ai/Qwen3-8B-abliterated",
+      "baseModel": "Qwen3 8B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.468",
+        "output": "$1.82",
+        "unit": "per 1M tokens",
+        "note": "Per-model serverless rate from Featherless model page."
+      },
+      "context": "32k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The huihui-ai/Qwen3-8B-abliterated model is an 8 billion parameter language model based on the Qwen3 architecture, specifically modified to be uncensored. It was created by huihui-ai using an abliteration technique to remove refusal behaviors. …",
+        "attribution": "Featherless model card",
+        "source": "https://featherless.ai/models/huihui-ai/Qwen3-8B-abliterated"
+      },
+      "sources": [
+        {
+          "label": "featherless.ai/models/huihui-ai/Qwen3-8B-abliterated",
+          "url": "https://featherless.ai/models/huihui-ai/Qwen3-8B-abliterated"
+        },
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Muse Glimmer 1.5 30B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.8 27B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / OBLITERATUS/Qwen3.8-27B-OBLITERATED"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.8 27B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.8-27B-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 9B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-9B-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen2.5 7B Instruct",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3-VL 4B Instruct",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "G4 MeroMero 26B A4B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3 8B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3-8B-abliterated-v2"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3 4B Instruct 2507",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 4B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-4B-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 4B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Gemma 4 31B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / coder3101/gemma-4-31B-it-heretic"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 9B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / CyberBuddyAI/CyberBuddy-CyberOps-9B"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Ornith 1.5 9B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / OBLITERATUS/Ornith-1.5-9B-OBLITERATED"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.8 27B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Llama 3.1 8B Instruct",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen2.5-VL 3B Instruct",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3 32B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Qwen3-32B-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen2.5 1.5B VibeThinker",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 27B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 4B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Gemma 4 31B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.6 35B A3B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen 1.5B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / ai-anytime/qwen-1.5b-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.8 27B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / JonathanColetti/Qwen3.8-27B-Uncensored"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.8 27B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / heretic-org/Qwen3.8-27B-heretic-ara"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3.5 4B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / xtools-at/Qwen3.5-4B-DeepThought-STEM"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Llama 3.3 70B Instruct",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+    },
+    {
+      "host": "Featherless",
+      "baseModel": "Qwen3 8B",
+      "type": "chat only",
+      "plan": "Chat plan",
+      "price": {
+        "headline": "$25",
+        "unit": "/ month",
+        "note": "Unlimited tokens; 32K context; 4 concurrent units; any model in the catalogue. Chat plan is limited to human typed interactive chat use only."
+      },
+      "context": "32K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "Unlimited tokens",
+        "4 concurrent units",
+        "human-driven chat only"
+      ],
+      "declaredAbliterated": false,
+      "quote": {
+        "text": "Chat plan is for interactive, human-driven use by the purchaser. Not for reselling, app/API traffic, background automation, or benchmarking. Misuse may lead to cancellation without refund.",
+        "attribution": "Featherless plan terms, printed under the Chat plan on its pricing page (read 2026-12-22)",
+        "source": "https://featherless.ai/pricing"
+      },
+      "caveat": "Plan-level row: the Chat plan covers Featherless models for human-driven chat; the pricing footnote quoted here excludes API traffic, reselling and automation.",
+      "sources": [
+        {
+          "label": "featherless.ai/pricing",
+          "url": "https://featherless.ai/pricing"
+        },
+        {
+          "label": "featherless.ai/terms",
+          "url": "https://featherless.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "alias": "Featherless / huihui-ai/Qwen3-8B-abliterated"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic",
+      "url": "https://featherless.ai/models/SolsticeAI/Arete-27B-Unlocked-Uncensored-Heretic",
+      "reason": "listed under ?training=abliterated, but the model page does not tie it to a base model, so it is left out per ADR 0011; total abliterated-tagged catalogue is 1,398 (first 30 trending rows fetched, 29 listed except this one)."
+    }
+  ]
+}

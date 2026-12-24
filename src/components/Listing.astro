@@ -41,7 +41,7 @@ function attribution(text: string): string {
 }
 ---
 
-<li class="tile" id={id} data-offer={listing.type} data-span={span} data-lead={lead ? "" : undefined} data-cheapest={cheapest ? "" : undefined}>
+<li class="tile" id={id} data-offer={listing.type} data-span={span} data-lead={lead ? "" : undefined} data-cheapest={cheapest ? "" : undefined} data-deprecated={listing.deprecated ? "true" : undefined}>
   <div class="tile-head">
     {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
     <h3 class="host-name">{listing.host}</h3>
@@ -50,6 +50,11 @@ function attribution(text: string): string {
     {cheapest && <span class="tile-cheapest"><Lowest class="icon" aria-hidden="true" />Cheapest input</span>}
     {showType && <OfferTag type={listing.type} />}
   </div>
+  {listing.deprecated && (
+    <p class="tile-deprecated">
+      deprecated{listing.replacement && <> · replacement <code>{listing.replacement}</code></>}
+    </p>
+  )}
 
   <dl class="tile-prices">
     {price.input ? (

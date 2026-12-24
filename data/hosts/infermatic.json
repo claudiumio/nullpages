@@ -1,0 +1,67 @@
+{
+  "host": {
+    "id": "infermatic",
+    "name": "Infermatic",
+    "operator": "Infermatic, Inc. (Delaware Corporation)",
+    "website": "https://infermatic.ai",
+    "pricingUrl": "https://infermatic.ai/pricing",
+    "termsUrl": "https://infermatic.ai/terms-and-conditions/",
+    "modelsUrl": "https://infermatic.ai/models/"
+  },
+  "listings": [
+    {
+      "host": "Infermatic",
+      "alias": "Gemma 4 Gembrain 31B",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Model card tier: Plus, 'Plus and Pro.' Plus $20/month: All 18 models, 1,500 monthly credits for 7 frontier models, 2 parallel requests, 18 API requests per minute, API access. Pro $49/month: Everything in Plus, 1,500 monthly credits, 3 parallel requests, 24 API requests per minute. Essential $9/month (10 models) and Standard $16/month (14 models) do not include it. API model id not published without a key (GET /v1/models)."
+      },
+      "context": "66K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This is a decensored version of Nimbz/Gemma-4-Gembrain-31B, made using Heretic v1.2.0 with the Arbitrary-Rank Ablation (ARA) method",
+        "attribution": "Infermatic model card (Hugging Face), model card text",
+        "source": "https://huggingface.co/Infermatic/Gemma-4-Gembrain-31B-it-uncensored-heretic-FP8-Dynamic"
+      },
+      "sources": [
+        {
+          "label": "infermatic.ai/models",
+          "url": "https://infermatic.ai/models/"
+        },
+        {
+          "label": "infermatic.ai/pricing",
+          "url": "https://infermatic.ai/pricing"
+        },
+        {
+          "label": "infermatic.ai/terms-and-conditions",
+          "url": "https://infermatic.ai/terms-and-conditions/"
+        },
+        {
+          "label": "huggingface.co/Infermatic/Gemma-4-Gembrain-31B-it-uncensored-heretic-FP8-Dynamic",
+          "url": "https://huggingface.co/Infermatic/Gemma-4-Gembrain-31B-it-uncensored-heretic-FP8-Dynamic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Other Infermatic models (Cydonia 24B v4.3, L3.3 70B Magnum, etc.)",
+      "url": "https://infermatic.ai/models/",
+      "reason": "Infermatic advertises 'uncensored' models; their linked HF model cards checked (17 cards) contain no abliteration declaration except Gemma 4 Gembrain 31B"
+    },
+    {
+      "name": "Plans $9/$16 and free plan",
+      "url": "https://infermatic.ai/pricing",
+      "reason": "no abliterated-declared model found; Gemma 4 Gembrain 31B is Plus ($20) and Pro ($49) only"
+    }
+  ]
+}

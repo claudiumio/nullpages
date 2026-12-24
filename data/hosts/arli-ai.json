@@ -1,0 +1,469 @@
+{
+  "host": {
+    "id": "arli-ai",
+    "name": "Arli AI",
+    "website": "https://www.arliai.com",
+    "pricingUrl": "https://www.arliai.com/pricing",
+    "termsUrl": "https://www.arliai.com/terms",
+    "modelsUrl": "https://www.arliai.com/models/textgen-models"
+  },
+  "listings": [
+    {
+      "host": "Arli AI",
+      "alias": "DeepSeek-V4.1-Flash-1214-WARMIND",
+      "apiId": "DeepSeek-V4.1-Flash-1214-WARMIND",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 524,288 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "tags:\nwarmind\nwarmind-1214\nabliterated\nuncensored",
+        "attribution": "Arli AI model card embedded on model page, tags list",
+        "source": "https://www.arliai.com/models/textgen-models/DeepSeek-V4.1-Flash-1214-WARMIND"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/DeepSeek-V4.1-Flash-1214-WARMIND",
+          "url": "https://www.arliai.com/models/textgen-models/DeepSeek-V4.1-Flash-1214-WARMIND"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "GLM-4.6-Derestricted-v5",
+      "apiId": "GLM-4.6-Derestricted-v5",
+      "baseModel": "GLM 4.6",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 202,752 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Methodology: Norm-Preserving Biprojected Abliteration",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/GLM-4.6-Derestricted-v5"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/GLM-4.6-Derestricted-v5",
+          "url": "https://www.arliai.com/models/textgen-models/GLM-4.6-Derestricted-v5"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Qwen3.8-27B-Derestricted",
+      "apiId": "Qwen3.8-27B-Derestricted",
+      "baseModel": "Qwen3.8 27B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Methodology: Norm-Preserving Biprojected Abliteration",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/Qwen3.8-27B-Derestricted"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Qwen3.8-27B-Derestricted",
+          "url": "https://www.arliai.com/models/textgen-models/Qwen3.8-27B-Derestricted"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-Derestricted",
+      "apiId": "Gemma-4-31B-Derestricted",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Methodology: Norm-Preserving Biprojected Abliteration",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Derestricted"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-Derestricted",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Derestricted"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-Gembrain-uncensored-heretic",
+      "apiId": "Gemma-4-31B-Gembrain-uncensored-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This is a decensored version of Nimbz/Gemma-4-Gembrain-31B, made using Heretic v1.2.0 with the Arbitrary-Rank Ablation (ARA) method",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Gembrain-uncensored-heretic"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-Gembrain-uncensored-heretic",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Gembrain-uncensored-heretic"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-Grand-Horror-X-INTENSE-HERETIC-UNCENSORED-Thinking",
+      "apiId": "Gemma-4-31B-Grand-Horror-X-INTENSE-HERETIC-UNCENSORED-Thinking",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "tags:\nheretic\nabliterated\nuncensored",
+        "attribution": "Arli AI model card embedded on model page, tags list",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Grand-Horror-X-INTENSE-HERETIC-UNCENSORED-Thinking"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-Grand-Horror-X-INTENSE-HERETIC-UNCENSORED-Thinking",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Grand-Horror-X-INTENSE-HERETIC-UNCENSORED-Thinking"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-Ortenzya-The-Creative-Wordsmith-uncensored-heretic",
+      "apiId": "Gemma-4-31B-Ortenzya-The-Creative-Wordsmith-uncensored-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This is a finetuned version of a decensored version of google/gemma-4-31B-it-uncensored-heretic, first made using Heretic v1.2.0 with the Arbitrary-Rank Ablation (ARA) method and then finetuned with Unsloth Studio v0.1.39-beta",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Ortenzya-The-Creative-Wordsmith-uncensored-heretic"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-Ortenzya-The-Creative-Wordsmith-uncensored-heretic",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Ortenzya-The-Creative-Wordsmith-uncensored-heretic"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-The-DECKARD-HERETIC-UNCENSORED-Thinking",
+      "apiId": "Gemma-4-31B-The-DECKARD-HERETIC-UNCENSORED-Thinking",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "tags:\nheretic\nabliterated\nuncensored",
+        "attribution": "Arli AI model card embedded on model page, tags list",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-The-DECKARD-HERETIC-UNCENSORED-Thinking"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-The-DECKARD-HERETIC-UNCENSORED-Thinking",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-The-DECKARD-HERETIC-UNCENSORED-Thinking"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-Scotoma",
+      "apiId": "Gemma-4-31B-Scotoma",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "A heretic abliteration edit fit over attention + MLP.",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Scotoma"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-Scotoma",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Scotoma"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-Scotoma-2",
+      "apiId": "Gemma-4-31B-Scotoma-2",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "It starts from the same idea, a bounded edit that loosens gemma‑4‑31B‑it’s cautious reflex by projecting an abliteration LoRA through gemma's J-Space. This iteration uses an updated technique to apply that projection more effectively. Then it goes after something the first release didn't address: the way the base model writes.",
+        "attribution": "Arli AI model card embedded on model page",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Scotoma-2"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-Scotoma-2",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-Scotoma-2"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Arli AI",
+      "alias": "Gemma-4-31B-K1-v5",
+      "apiId": "Gemma-4-31B-K1-v5",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Core",
+      "price": {
+        "headline": "$15",
+        "unit": "/ month",
+        "note": "Plans: Core $15/month (32K max context, 1 request at a time); Plus $20/month (128K max context, 1 request at a time); Pro $30/month (256K max context, 2 parallel requests); Max $160/month (512K max context, 6 parallel requests). All plans: Unlimited Tokens, Unlimited Requests, Access Up to 552B Models, Image Generation; 'Get 10% off when you pay annually.' Zero-log; OpenAI-compatible API. Model maximum context 262,144 tokens; plan context caps model context.",
+        "promo": "10% off when you pay annually"
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2",
+        "attribution": "Arli AI model card embedded on model page, base_model",
+        "source": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-K1-v5"
+      },
+      "sources": [
+        {
+          "label": "arliai.com/pricing",
+          "url": "https://www.arliai.com/pricing"
+        },
+        {
+          "label": "arliai.com/models/textgen-models/Gemma-4-31B-K1-v5",
+          "url": "https://www.arliai.com/models/textgen-models/Gemma-4-31B-K1-v5"
+        },
+        {
+          "label": "arliai.com/terms",
+          "url": "https://www.arliai.com/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Gemma-4-31B-Cognitive-Unshackled and other 'uncensored'/'heretic' Arli models",
+      "url": "https://www.arliai.com/models/textgen-models",
+      "reason": "site lists ~150 models described as uncensored/RP/merge; only pages whose embedded model card explicitly says abliterated/abliteration (or tags it) are included. Pages for Gemma-4-31B-Derestricted and Qwen3.8-27B-Derestricted embed the GLM-4.6 readme text (base mismatch on page); model name and Model Class still identify their base, flagged in report."
+    }
+  ]
+}

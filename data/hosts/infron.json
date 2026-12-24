@@ -1,0 +1,68 @@
+{
+  "host": {
+    "id": "infron",
+    "name": "Infron",
+    "website": "https://infron.ai",
+    "pricingUrl": "https://infron.ai/collections/free-models",
+    "modelsUrl": "https://infron.ai/models/z-ai/glm-5.3-flash-abliterated:free"
+  },
+  "listings": [
+    {
+      "host": "Infron",
+      "alias": "GLM 5.3 Flash Abliterated (Free)",
+      "apiId": "z-ai/glm-5.3-flash-abliterated:free",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "free tier",
+      "price": {
+        "input": "$0.00",
+        "cachedInput": "$0.00",
+        "output": "$0.00",
+        "headline": "Free",
+        "unit": "per 1M tokens",
+        "note": "All :free models: Personal or shared team balance must be $5 or more; the balance is not consumed by free usage; 1000 requests per day per team, shared across all free models combined; daily counter resets at 00:00 UTC; rate limits vary by model; free variants are billed at $0.00 per token. Provider: Astorias AI, region US, quantization nvfp4, zero data retention; standard service tier.",
+        "promo": "Requires $5+ balance (not consumed)"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "streaming",
+        "function calling",
+        "json mode",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Flash Abliterated is a derivative of the GLM-5.3-Flash open-weight language model, with weight-level modifications intended to reduce refusal behavior.",
+        "attribution": "Infron model page",
+        "source": "https://infron.ai/models/z-ai/glm-5.3-flash-abliterated:free"
+      },
+      "sources": [
+        {
+          "label": "infron.ai/models/z-ai/glm-5.3-flash-abliterated:free",
+          "url": "https://infron.ai/models/z-ai/glm-5.3-flash-abliterated:free"
+        },
+        {
+          "label": "infron.ai/docs/overview/free-models",
+          "url": "https://infron.ai/docs/overview/free-models"
+        },
+        {
+          "label": "infron.ai/collections/free-models",
+          "url": "https://infron.ai/collections/free-models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "qwen/qwen4-35b-a3b-uncensored:free",
+      "url": "https://infron.ai/collections/free-models",
+      "reason": "Free :free model but listed as uncensored without an abliterated declaration"
+    },
+    {
+      "name": "Paid abliterated variants on Infron (for example qwen4-35b-a3b-abliterated)",
+      "url": "https://infron.ai/models",
+      "reason": "Abliterated but paid; not part of the :free lineup"
+    }
+  ]
+}

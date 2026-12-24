@@ -1,81 +1,256 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import catalog from "../src/data/catalog.json";
-import { validateCatalog } from "../src/data/catalog-schema";
+import { buildCatalog, type HostFile, type ReleaseDetails } from "../src/data/build-catalog";
+import catalogJson from "../src/data/catalog.json";
+import {
+  type ModelRegistryFile,
+  validateCatalog,
+  validateHostFiles,
+  validateModelRegistry,
+  validateReleaseDetails,
+} from "../src/data/catalog-schema";
 
-function cloneCatalog() {
-  return structuredClone(catalog) as typeof catalog;
+const root = join(__dirname, "..");
+const hostFiles = readdirSync(join(root, "data/hosts"))
+  .filter((name) => name.endsWith(".json"))
+  .sort()
+  .map((name) => JSON.parse(readFileSync(join(root, "data/hosts", name), "utf8")) as HostFile);
+const legacySlugs = JSON.parse(readFileSync(join(root, "data/legacy-slugs.json"), "utf8")) as Record<
+  string,
+  string
+>;
+const modelsRegistry = JSON.parse(readFileSync(join(root, "data/models.json"), "utf8")) as ModelRegistryFile;
+const modelAliases = JSON.parse(readFileSync(join(root, "data/model-aliases.json"), "utf8")) as Record<
+  string,
+  string
+>;
+const releaseDetails = JSON.parse(
+  readFileSync(join(root, "data/release-details.json"), "utf8"),
+) as ReleaseDetails;
+
+function cloneHostFiles() {
+  return structuredClone(hostFiles);
 }
 
-describe("catalog validation", () => {
-  it("accepts the committed catalog", () => {
-    expect(validateCatalog(catalog)).toEqual([]);
+function cloneCatalog() {
+  return structuredClone(catalogJson) as typeof catalogJson;
+}
+
+describe("host file validation", () => {
+  it("accepts the committed host files", () => {
+    expect(validateHostFiles(hostFiles)).toEqual([]);
+  });
+
+  it("accepts the committed model registry and aliases", () => {
+    expect(validateModelRegistry(modelsRegistry, modelAliases)).toEqual([]);
+  });
+
+  it("keeps the generated catalog in sync with the host files, registry and aliases", () => {
+    expect(buildCatalog(hostFiles, legacySlugs, modelsRegistry.models, modelAliases, releaseDetails)).toEqual(
+      catalogJson,
+    );
   });
 
   it("rejects a listing without an offer type", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].listings[0].type = "";
-    expect(validateCatalog(broken).join("\n")).toContain("offer type");
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].type = "";
+    expect(validateHostFiles(broken).join("\n")).toContain("invalid or missing offer type");
   });
 
   it("rejects a listing without a source", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].listings[0].sources = [];
-    expect(validateCatalog(broken).join("\n")).toContain("without a source");
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].sources = [];
+    expect(validateHostFiles(broken).join("\n")).toContain("without a source");
+  });
+
+  it("rejects a non-https source URL", () => {
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].sources[0].url = "http://example.com/models";
+    expect(validateHostFiles(broken).join("\n")).toContain("must be https");
+  });
+
+  it("rejects a price without a unit", () => {
+    const broken = cloneHostFiles() as any;
+    delete broken[0].listings[0].price.unit;
+    expect(validateHostFiles(broken).join("\n")).toContain("price without unit");
+  });
+
+  it("rejects absent price with a unit", () => {
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].price = { unit: "USD per 1M tokens" };
+    expect(validateHostFiles(broken).join("\n")).toContain("absent price");
   });
 
   it("rejects a BR seal without a CNPJ", () => {
-    const broken = cloneCatalog() as any;
-    delete broken.releases[0].listings[0].br.cnpj;
-    expect(validateCatalog(broken).join("\n")).toContain("CNPJ");
+    const broken = cloneHostFiles() as any;
+    const withBr = broken.find((file: HostFile) => file.host.br);
+    delete withBr.host.br.cnpj;
+    expect(validateHostFiles(broken).join("\n")).toContain("CNPJ");
   });
 
-  it("rejects a release date that is invalid, unsourced or after its read date", () => {
-    for (const change of [{ date: "2026-02-30" }, { source: undefined }, { date: "2026-12-24" }]) {
-      const broken = cloneCatalog() as any;
-      Object.assign(broken.releases[0].released, change);
-      expect(validateCatalog(broken)).not.toEqual([]);
+  it("rejects an invalid read date", () => {
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].readDate = "2026-13-40";
+    expect(validateHostFiles(broken).join("\n")).toContain("invalid read date");
+  });
+
+  it("rejects duplicate host ids and names", () => {
+    const broken = cloneHostFiles() as any;
+    const copy = structuredClone(broken[0]);
+    copy.host.pricingUrl = "https://dup.example/pricing";
+    copy.host.termsUrl = "https://dup.example/terms";
+    for (const listing of copy.listings) {
+      listing.host = copy.host.name;
+      listing.sources = [{ label: "dup.example", url: "https://dup.example/models" }];
+      listing.quote.source = "https://dup.example/models";
     }
+    broken.push(copy);
+    const errors = validateHostFiles(broken).join("\n");
+    expect(errors).toContain("duplicate host id");
+    expect(errors).toContain("duplicate host name");
   });
 
-  it("rejects an invalid catalog read date", () => {
-    const broken = cloneCatalog() as any;
-    broken.readDate = "22/12/2026";
-    const errors = validateCatalog(broken).join("\n");
-    expect(errors).toContain("catalog: invalid read date");
+  it("rejects an abliterated name as the base model", () => {
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].baseModel = "Kimi K3.1 Pro Abliterated";
+    expect(validateHostFiles(broken).join("\n")).toContain("canonical base name");
   });
 
-  it("rejects an invalid listing read date without relying on the catalog date", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].listings[0].readDate = "2026-13-40";
-    const errors = validateCatalog(broken).join("\n");
+  it("rejects a listing declared not abliterated outside chat only", () => {
+    const broken = cloneHostFiles() as any;
+    const token = broken[0].listings.find((listing: any) => listing.type === "pay-as-you-go");
+    token.declaredAbliterated = false;
+    expect(validateHostFiles(broken).join("\n")).toContain("not declared abliterated");
+  });
+
+  it("rejects a chat only listing without the restriction quote", () => {
+    const broken = cloneHostFiles() as any;
+    const chat = broken.find((file: HostFile) =>
+      file.listings.some((listing) => listing.type === "chat only"),
+    );
+    const entry = chat.listings.find((listing: any) => listing.type === "chat only");
+    delete entry.quote;
+    expect(validateHostFiles(broken).join("\n")).toContain("must quote the host terms");
+    entry.quote = { text: "A friendly chat plan.", attribution: "Terms", source: entry.sources[0].url };
+    expect(validateHostFiles(broken).join("\n")).toContain("does not state the chat-only restriction");
+  });
+
+  it("rejects a chat only listing without the caveat", () => {
+    const broken = cloneHostFiles() as any;
+    const chat = broken.find((file: HostFile) =>
+      file.listings.some((listing) => listing.type === "chat only"),
+    );
+    const entry = chat.listings.find((listing: any) => listing.type === "chat only");
+    delete entry.caveat;
+    expect(validateHostFiles(broken).join("\n")).toContain("must carry the caveat");
+  });
+
+  it("rejects visible text outside English", () => {
+    const broken = cloneHostFiles() as any;
+    broken[0].listings[0].capabilities.push("模型 sem censura");
+    expect(validateHostFiles(broken).join("\n")).toContain("not in English");
+  });
+
+  it("rejects a candidate without a source", () => {
+    const broken = cloneHostFiles() as any;
+    const withCandidate = broken.find((file: HostFile) => (file.candidatesNotIncluded ?? []).length > 0);
+    withCandidate.candidatesNotIncluded[0].url = "ftp://example.com/model";
+    expect(validateHostFiles(broken).join("\n")).toContain("URL must be https");
+  });
+});
+
+describe("model registry validation", () => {
+  function cloneRegistry() {
+    return structuredClone(modelsRegistry);
+  }
+
+  it("rejects duplicate base models", () => {
+    const broken = cloneRegistry() as any;
+    broken.models.push(structuredClone(broken.models[0]));
+    expect(validateModelRegistry(broken, modelAliases).join("\n")).toContain("duplicate baseModel");
+  });
+
+  it("rejects a missing size, license or invalid read date", () => {
+    const broken = cloneRegistry() as any;
+    delete broken.models[0].size;
+    broken.models[0].license = "";
+    broken.models[0].readDate = "2026-13-40";
+    const errors = validateModelRegistry(broken, modelAliases).join("\n");
+    expect(errors).toContain("missing size");
+    expect(errors).toContain("missing license");
     expect(errors).toContain("invalid read date");
   });
 
-  it("rejects a catalog read date in the future", () => {
-    const broken = cloneCatalog() as any;
-    broken.readDate = "2099-01-01";
-    expect(validateCatalog(broken).join("\n")).toContain("in the future");
+  it("rejects a registry entry without sources and a repo without https or counts", () => {
+    const broken = cloneRegistry() as any;
+    const withRepo = broken.models.find((model: any) => model.hfRepos.length > 0);
+    withRepo.sources = [];
+    withRepo.hfRepos[0].url = "http://example.com/model";
+    withRepo.hfRepos[0].downloads = -1;
+    withRepo.hfRepos[0].likes = "many";
+    const errors = validateModelRegistry(broken, modelAliases).join("\n");
+    expect(errors).toContain("without a source");
+    expect(errors).toContain("URL must be https");
+    expect(errors).toContain("downloads must be a non-negative number");
+    expect(errors).toContain("likes must be a non-negative number");
   });
 
-  it("rejects a listing read date after the catalog read date", () => {
-    const broken = cloneCatalog() as any;
-    broken.readDate = "2026-12-01";
-    for (const release of broken.releases) {
-      for (const listing of release.listings) listing.readDate = "2026-12-01";
-    }
-    broken.releases[0].listings[0].readDate = "2026-12-02";
-    expect(validateCatalog(broken).join("\n")).toContain("after catalog read date");
+  it("rejects an alias pointing at itself or a missing base", () => {
+    const brokenAliases = { ...modelAliases, "GLM 5.3": "GLM 5.3", "Ghost Base": "Missing Base" };
+    const errors = validateModelRegistry(modelsRegistry, brokenAliases).join("\n");
+    expect(errors).toContain("alias points to itself");
+    expect(errors).toContain('target "Missing Base" is missing');
   });
 
-  it("rejects a malformed https URL that passes the prefix regex", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].listings[0].sources[0].url = "https://[";
-    expect(validateCatalog(broken).join("\n")).toContain("URL must be https");
+  it("rejects visible text outside English in the registry", () => {
+    const broken = cloneRegistry() as any;
+    broken.models[0].sources[0].label = "模型 sem censura";
+    expect(validateModelRegistry(broken, modelAliases).join("\n")).toContain("not in English");
+  });
+});
+
+describe("release details validation", () => {
+  it("accepts the committed release details", () => {
+    expect(validateReleaseDetails(releaseDetails)).toEqual([]);
+  });
+
+  it("rejects invalid taglines, dates, sources and non-English visible text", () => {
+    const broken = structuredClone(releaseDetails) as any;
+    const [slug] = Object.keys(broken);
+    broken[slug].tagline = "";
+    broken[slug].released.date = "2026-02-30";
+    broken[slug].released.source.url = "http://example.com/release";
+    broken[slug].released.readDate = "2099-01-01";
+    const errors = validateReleaseDetails(broken).join("\n");
+    expect(errors).toContain("tagline must be a non-empty string");
+    expect(errors).toContain("invalid release date");
+    expect(errors).toContain("URL must be https");
+    expect(errors).toContain("invalid release read date");
+    broken[slug].tagline = "模型 sem censura";
+    expect(validateReleaseDetails(broken).join("\n")).toContain("not in English");
+  });
+
+  it("rejects a release date after its own read date and a malformed slug", () => {
+    const broken = structuredClone(releaseDetails) as any;
+    const [slug] = Object.keys(broken);
+    broken[slug].released.date = "2026-12-30";
+    broken[slug].released.readDate = "2026-12-23";
+    broken.Not_A_Slug = { tagline: "Visible tagline." };
+    const errors = validateReleaseDetails(broken).join("\n");
+    expect(errors).toContain("invalid release read date");
+    expect(errors).toContain("slug must be kebab-case");
+  });
+});
+
+describe("built catalog validation", () => {
+  it("accepts the committed catalog", () => {
+    expect(validateCatalog(catalogJson)).toEqual([]);
   });
 
   it("rejects duplicate listing ids", () => {
     const broken = cloneCatalog() as any;
-    broken.releases[1].listings[1].id = broken.releases[1].listings[0].id;
+    broken.releases[0].listings.push(structuredClone(broken.releases[0].listings[0]));
     expect(validateCatalog(broken).join("\n")).toContain("duplicate listing id");
   });
 
@@ -85,30 +260,10 @@ describe("catalog validation", () => {
     expect(validateCatalog(broken).join("\n")).toContain("unknown host");
   });
 
-  it("rejects a non-https source URL", () => {
+  it("rejects a legacy slug pointing nowhere", () => {
     const broken = cloneCatalog() as any;
-    broken.releases[0].listings[0].sources[0].url = "http://notholy.com/en/models";
-    expect(validateCatalog(broken).join("\n")).toContain("must be https");
-  });
-
-  it("rejects absent price with a unit", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].listings[0].price = { unit: "USD per 1M tokens" };
-    expect(validateCatalog(broken).join("\n")).toContain("absent price");
-  });
-
-  it("rejects visible text outside English", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].tagline = "模型 sem censura";
-    expect(validateCatalog(broken).join("\n")).toContain("not in English");
-  });
-
-  it("rejects a chat only listing without the host quote", () => {
-    const broken = cloneCatalog() as any;
-    const listing = broken.releases[0].listings[0];
-    listing.type = "chat only";
-    listing.caveat = "Plan terms apply.";
-    expect(validateCatalog(broken).join("\n")).toContain("chat only listing must quote");
+    broken.legacySlugs["old-model"] = "missing-release";
+    expect(validateCatalog(broken).join("\n")).toContain("does not exist");
   });
 
   it("rejects a release with no abliteration claim", () => {
@@ -117,33 +272,9 @@ describe("catalog validation", () => {
     expect(validateCatalog(broken).join("\n")).toContain("abliteration claim");
   });
 
-  it("rejects a chat only listing without a caveat", () => {
+  it("rejects visible text outside English", () => {
     const broken = cloneCatalog() as any;
-    const listing = broken.releases[0].listings[0];
-    listing.type = "chat only";
-    listing.quote = {
-      text: "Chat plan is for interactive, human-driven use only. Not for API traffic.",
-      attribution: "Terms (read 2026-12-22)",
-      source: { label: "example.com/terms", url: "https://example.com/terms" },
-    };
-    delete listing.caveat;
-    expect(validateCatalog(broken).join("\n")).toContain("chat only listing must carry the caveat");
-  });
-
-  it("rejects a slug that does not match its base model", () => {
-    const broken = cloneCatalog() as any;
-    broken.releases[0].slug = "unrelated-name-abliterated";
-    expect(validateCatalog(broken).join("\n")).toContain("slug must match base model");
-  });
-
-  it("rejects a legacy slug that collides with a live release slug", () => {
-    const broken = cloneCatalog() as any;
-    broken.legacySlugs[broken.releases[0].slug] = broken.releases[1].slug;
-    expect(validateCatalog(broken).join("\n")).toContain("collides with release slug");
-  });
-
-  it("ships no catalog copy written in Portuguese", () => {
-    expect(validateCatalog(catalog).join("\n")).not.toContain("English");
-    expect(JSON.stringify(catalog)).not.toContain("Brasil");
+    broken.releases[0].summary = "模型 sem censura";
+    expect(validateCatalog(broken).join("\n")).toContain("not in English");
   });
 });

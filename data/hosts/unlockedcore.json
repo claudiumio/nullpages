@@ -1,0 +1,281 @@
+{
+  "host": {
+    "id": "unlockedcore",
+    "name": "UnlockedCORE",
+    "website": "https://unlockedcore.com",
+    "pricingUrl": "https://unlockedcore.com/pricing",
+    "modelsUrl": "https://unlockedcore.com/models"
+  },
+  "listings": [
+    {
+      "host": "UnlockedCORE",
+      "alias": "CyberHarvey Edition",
+      "apiId": "uc-cyberharvey",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.52",
+        "output": "$5.04",
+        "unit": "per 1M tokens",
+        "note": "Based on Kimi K3.1 Pro Abliterated (profile/fine-tune of an abliterated model). Cached input printed as '—'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "uc-cyberharvey · Abliterated · UnlockedCORE’s coding profile based on Kimi K3.1 Pro Abliterated.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-cyberharvey"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-cyberharvey",
+          "url": "https://unlockedcore.com/models/uc-cyberharvey"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UnlockedCORE",
+      "alias": "DeepSeek v4 Pro",
+      "apiId": "uc-deepseek-v4-pro-abliterated",
+      "baseModel": "DeepSeek V4 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.60",
+        "output": "$2.40",
+        "unit": "per 1M tokens",
+        "note": "Cached input printed as '—'."
+      },
+      "context": "1,000,000",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-deepseek-v4-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-deepseek-v4-pro-abliterated",
+          "url": "https://unlockedcore.com/models/uc-deepseek-v4-pro-abliterated"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UnlockedCORE",
+      "alias": "DeepSeek V4.1 Flash 1214",
+      "apiId": "uc-deepseek-v41-flash-1214",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.45",
+        "output": "$1.875",
+        "unit": "per 1M tokens",
+        "note": "Cached input printed as '—'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-deepseek-v41-flash-1214"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-deepseek-v41-flash-1214",
+          "url": "https://unlockedcore.com/models/uc-deepseek-v41-flash-1214"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UnlockedCORE",
+      "alias": "GLM 5.3",
+      "apiId": "uc-glm5-3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.60",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "Page also prints max input 917,504. Cached input printed as '—'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-glm5-3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-glm5-3-abliterated",
+          "url": "https://unlockedcore.com/models/uc-glm5-3-abliterated"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UnlockedCORE",
+      "alias": "GLM 5.3 Flash",
+      "apiId": "uc-glm5-3flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.45",
+        "output": "$1.50",
+        "unit": "per 1M tokens",
+        "note": "Page also prints max input 917,504. Cached input printed as '—'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-glm5-3flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-glm5-3flash-abliterated",
+          "url": "https://unlockedcore.com/models/uc-glm5-3flash-abliterated"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UnlockedCORE",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "uc-kimi-k31-pro",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.10",
+        "output": "$4.20",
+        "unit": "per 1M tokens",
+        "note": "Cached input printed as '—'."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-kimi-k31-pro"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-kimi-k31-pro",
+          "url": "https://unlockedcore.com/models/uc-kimi-k31-pro"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UnlockedCORE",
+      "alias": "Qwen4 Abliterated",
+      "apiId": "uc-qwen4-abliterated",
+      "baseModel": "Qwen4",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.375",
+        "output": "$2.25",
+        "unit": "per 1M tokens",
+        "note": "Host does not state the Qwen4 variant. Text-only. Cached input printed as '—'."
+      },
+      "context": "1,000,000",
+      "maxOutput": "128,000",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "This abliterated chat model accepts text and replies with text. Supports tool calls.",
+        "attribution": "UnlockedCORE model page",
+        "source": "https://unlockedcore.com/models/uc-qwen4-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unlockedcore.com/models/uc-qwen4-abliterated",
+          "url": "https://unlockedcore.com/models/uc-qwen4-abliterated"
+        },
+        {
+          "label": "unlockedcore.com/pricing",
+          "url": "https://unlockedcore.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Great Man Base / Great Man Flash / Great Man Flash v2 / Great Man Ultra v2",
+      "url": "https://unlockedcore.com/pricing",
+      "reason": "Host labels them Abliterated but only gives its own 'Great Man' name with no base model link; per ADR 0011 not included"
+    },
+    {
+      "name": "Seed V2 1 Turbo Uncensored / Seed V2 Pro Uncensored / Dolphin Mistral 24b / DeepSeek v4. Pro Flash",
+      "url": "https://unlockedcore.com/pricing",
+      "reason": "Host labels them Uncensored, not Abliterated"
+    }
+  ]
+}

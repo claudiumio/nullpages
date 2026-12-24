@@ -1,12 +1,12 @@
 export type Direction = "d1" | "d2";
 
 export const DISPLAY_LABEL: Record<Direction, string> = {
-  d1: "CRT-09 (green)",
-  d2: "VT-52 (amber)",
+  d1: "Phosphor Ledger",
+  d2: "Amber Mainframe",
 };
 
 export const DISPLAY_SHORT: Record<Direction, string> = {
-  d1: "Green",
+  d1: "Phosphor",
   d2: "Amber",
 };
 

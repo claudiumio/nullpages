@@ -1,89 +1,27 @@
 import raw from "./catalog.json";
+import { priceNumber, listingsCheapestFirst as sortCheapestFirst } from "./order";
+import { type Catalog, type Host, type Listing, OFFER_TYPES, type Price, type Release } from "./types";
 
-export type OfferType = "subscription" | "pay-as-you-go" | "free tier" | "chat only";
-export type Direction = "d1" | "d2";
-
-export const OFFER_TYPES: OfferType[] = ["subscription", "pay-as-you-go", "free tier", "chat only"];
-
-export interface SourceLink {
-  label: string;
-  url: string;
-}
-
-export interface BrInfo {
-  entity: string;
-  cnpj: string;
-  place: string;
-  termsUrl: string;
-}
-
-export interface Evidence {
-  text: string;
-  attribution: string;
-  source: SourceLink;
-}
-
-export interface Price {
-  input?: string;
-  cachedInput?: string;
-  output?: string;
-  headline?: string;
-  unit: string;
-  note?: string;
-  promo?: string;
-  promoDetail?: string;
-}
-
-export interface Listing {
-  id: string;
-  host: string;
-  alias?: string;
-  apiId?: string;
-  type: OfferType;
-  plan?: string;
-  br?: BrInfo;
-  price: Price;
-  context: string;
-  maxOutput: string;
-  contextExact?: number;
-  maxOutputExact?: number;
-  capabilities: string[];
-  modalities?: string[];
-  billing?: string;
-  abliteration?: Evidence;
-  quote?: Evidence;
-  caveat?: string;
-  sources: SourceLink[];
-  readDate: string;
-}
-
-export interface Release {
-  slug: string;
-  baseModel: string;
-  tagline: string;
-  released?: { date: string; source: SourceLink; readDate: string };
-  listings: Listing[];
-}
-
-export interface Host {
-  name: string;
-  operator?: string;
-  country?: string;
-  pricingUrl: string;
-  termsUrl: string;
-  modelsUrl?: string;
-  modelsPageUrl?: string;
-}
-
-export interface Catalog {
-  readDate: string;
-  hosts: Host[];
-  directorySources: SourceLink[];
-  legacySlugs: Record<string, string>;
-  releases: Release[];
-}
+export type {
+  BrInfo,
+  Catalog,
+  Direction,
+  Evidence,
+  HfRepo,
+  Host,
+  Listing,
+  ModelRecord,
+  OfferType,
+  Price,
+  Release,
+  ReleasedInfo,
+  SourceLink,
+} from "./types";
+export { OFFER_TYPES };
 
 export const catalog: Catalog = raw as Catalog;
+
+export const READ_DATE: string = catalog.readDate;
 
 export const releases: Release[] = [...catalog.releases].sort((a, b) =>
   a.baseModel.localeCompare(b.baseModel, "en"),
@@ -95,6 +33,24 @@ export const directoryNote = {
   readDate: catalog.readDate,
   sources: catalog.directorySources,
 };
+
+export function getHost(name: string): Host | undefined {
+  return catalog.hosts.find((host) => host.name === name);
+}
+
+export function activeListings(releaseOrListings: Release | Listing[]): Listing[] {
+  const listings = Array.isArray(releaseOrListings) ? releaseOrListings : releaseOrListings.listings;
+  return listings.filter((listing) => !listing.deprecated);
+}
+
+export function directoryHosts(): Host[] {
+  const listed = new Set(
+    releases.flatMap((release) => activeListings(release).map((listing) => listing.host)),
+  );
+  return catalog.hosts
+    .filter((host) => listed.has(host.name))
+    .sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
 
 export function getRelease(slug: string): Release | undefined {
   return releases.find((release) => release.slug === slug);
@@ -122,7 +78,7 @@ export interface AliasEntry {
 
 export function releaseAliasEntries(release: Release): AliasEntry[] {
   const entries = new Map<string, AliasEntry>();
-  for (const listing of release.listings) {
+  for (const listing of activeListings(release)) {
     const label = listing.alias ?? listing.apiId;
     if (!label) continue;
     const entry = entries.get(label) ?? { label, hosts: [], apiIds: [] };
@@ -136,33 +92,29 @@ export function releaseAliasEntries(release: Release): AliasEntry[] {
 }
 
 export function releaseAliases(release: Release): string[] {
-  return [
-    ...new Set(release.listings.map((listing) => listing.alias).filter((v): v is string => Boolean(v))),
-  ];
+  return releaseAliasEntries(release).map((entry) => entry.label);
 }
 
-function priceNumber(value: string | undefined): number {
-  if (!value) return Number.POSITIVE_INFINITY;
-  const parsed = Number.parseFloat(value.replace(/[^0-9.]/g, ""));
-  return Number.isFinite(parsed) ? parsed : Number.POSITIVE_INFINITY;
-}
-
-export function listingsCheapestFirst(release: Release): Listing[] {
-  return [...release.listings].sort((a, b) => {
-    const aToken = Boolean(a.price.input);
-    const bToken = Boolean(b.price.input);
-    if (aToken !== bToken) return aToken ? -1 : 1;
-    if (!aToken) return 0;
-    const byInput = priceNumber(a.price.input) - priceNumber(b.price.input);
-    if (byInput !== 0) return byInput;
-    return priceNumber(a.price.output) - priceNumber(b.price.output);
-  });
+export function listingsCheapestFirst(releaseOrListings: Release | Listing[]): Listing[] {
+  const listings = Array.isArray(releaseOrListings) ? releaseOrListings : releaseOrListings.listings;
+  return sortCheapestFirst(listings);
 }
 
 export function hostPage(listing: Listing, baseModel: string): string {
-  const base = baseModel.toLowerCase().replaceAll(" ", "-");
+  const slug = baseModel
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
   const urls = listing.sources.map((source) => source.url);
-  return urls.find((url) => url.includes(base)) ?? urls.find((url) => url.endsWith("/pricing")) ?? urls[0];
+  const ownPages = urls.filter((url) => !/huggingface|\/terms$|^https?:\/\/api\./i.test(url));
+  const modelPage =
+    ownPages.find((url) => url.includes(`${slug}-abliterated`)) ?? ownPages.find((url) => url.includes(slug));
+  if (modelPage) return modelPage;
+  const host = getHost(listing.host);
+  if (host) return host.pricingUrl;
+  return ownPages.find((url) => url.endsWith("/pricing")) ?? ownPages[0] ?? urls[0];
 }
 
 export function listingsBrazilianFirst(release: Release): Listing[] {
@@ -182,23 +134,38 @@ export function normalizeSearch(value: string): string {
     .trim();
 }
 
-export function releaseMatchesQuery(release: Release, query: string): boolean {
-  const tokens = normalizeSearch(query).split(" ").filter(Boolean);
+function queryTokens(query: string): string[] {
+  return normalizeSearch(query).split(" ").filter(Boolean);
+}
+
+function listingHaystack(listing: Listing): string {
+  return normalizeSearch(
+    [listing.alias ?? "", listing.host, listing.plan ?? "", listing.apiId ?? "", listing.type].join(" "),
+  );
+}
+
+export function listingMatchesQuery(listing: Listing, query: string): boolean {
+  const tokens = queryTokens(query);
   if (tokens.length === 0) return true;
+  const haystack = listingHaystack(listing);
+  return tokens.every((token) => haystack.includes(token));
+}
+
+export function releaseMatchesQuery(release: Release, query: string): boolean {
+  const tokens = queryTokens(query);
+  if (tokens.length === 0) return true;
+  const listings = activeListings(release);
   const haystack = normalizeSearch(
     [
       release.baseModel,
       releaseTitle(release),
+      release.summary,
+      release.tagline,
       releaseContextLabel(release),
       ...releaseCapabilities(release),
       releaseMatchesTab(release, "tools") ? "tool calling tools" : "",
       releaseMatchesTab(release, "image") ? "image input images vision" : "",
-      ...release.listings.flatMap((listing) => [
-        listing.alias ?? "",
-        listing.host,
-        listing.plan ?? "",
-        listing.apiId ?? "",
-      ]),
+      ...listings.map(listingHaystack),
     ].join(" "),
   );
   return tokens.every((token) => haystack.includes(token));
@@ -253,7 +220,7 @@ export function bentoSpans(count: number): number[] {
 }
 
 export function lowestInputPrice(release: Release): number {
-  const priced = release.listings
+  const priced = activeListings(release)
     .map((listing) => priceNumber(listing.price.input))
     .filter((value) => Number.isFinite(value));
   return priced.length > 0 ? Math.min(...priced) : Number.POSITIVE_INFINITY;
@@ -264,11 +231,11 @@ export type DirectoryTab = "all" | "ctx1m" | "image" | "reasoning" | "tools";
 export const DIRECTORY_TABS: DirectoryTab[] = ["all", "ctx1m", "image", "reasoning", "tools"];
 
 export function releaseHostCount(release: Release): number {
-  return new Set(release.listings.map((listing) => listing.host)).size;
+  return new Set(activeListings(release).map((listing) => listing.host)).size;
 }
 
 export function releaseContextExact(release: Release): number {
-  const values = release.listings
+  const values = activeListings(release)
     .map((listing) => {
       if (listing.contextExact) return listing.contextExact;
       const suffixed = listing.context.match(/([\d.,]+)\s*([KM])(?:\b|$)/i);
@@ -293,7 +260,7 @@ export function releaseContextLabel(release: Release): string {
 
 export function releaseCapabilities(release: Release): Set<string> {
   const caps = new Set<string>();
-  for (const listing of release.listings) {
+  for (const listing of activeListings(release)) {
     for (const cap of listing.capabilities) {
       const key = cap.toLowerCase();
       caps.add(key === "tools" ? "tool calling" : key);
@@ -326,13 +293,16 @@ export function matchingListings(
   release: Release,
   { offer, host }: { offer?: string; host?: string },
 ): Listing[] {
-  return release.listings.filter(
+  return activeListings(release).filter(
     (listing) => (!offer || listing.type === offer) && (!host || listing.host === host),
   );
 }
 
 export function filterDirectory(items: Release[], options: DirectoryFilters): Release[] {
-  const offer = options.offer && OFFER_TYPES.includes(options.offer as OfferType) ? options.offer : undefined;
+  const offer =
+    options.offer && OFFER_TYPES.includes(options.offer as (typeof OFFER_TYPES)[number])
+      ? options.offer
+      : undefined;
   const host = options.host?.trim() || undefined;
   const tab = options.tab && DIRECTORY_TABS.includes(options.tab) ? options.tab : "all";
   const letter = options.letter?.trim().toUpperCase() || "";
@@ -362,8 +332,8 @@ export function filterDirectory(items: Release[], options: DirectoryFilters): Re
   if (options.sort === "providers") {
     return [...filtered].sort(
       (a, b) =>
-        new Set(b.listings.map((l) => l.host)).size - new Set(a.listings.map((l) => l.host)).size ||
-        a.baseModel.localeCompare(b.baseModel, "en"),
+        new Set(activeListings(b).map((l) => l.host)).size -
+          new Set(activeListings(a).map((l) => l.host)).size || a.baseModel.localeCompare(b.baseModel, "en"),
     );
   }
   return [...filtered].sort((a, b) => a.baseModel.localeCompare(b.baseModel, "en"));
@@ -379,10 +349,12 @@ export interface PriceSegment {
   value: string;
 }
 
-export function tokenPriceSegments(price: Price): PriceSegment[] {
+export function tokenPriceSegments(price: Partial<Price>): PriceSegment[] {
   const segments: PriceSegment[] = [];
   if (price.input) segments.push({ label: "input", value: price.input });
   if (price.cachedInput) segments.push({ label: "cache", value: price.cachedInput });
   if (price.output) segments.push({ label: "output", value: price.output });
   return segments;
 }
+
+export { priceNumber };

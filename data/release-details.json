@@ -1,0 +1,123 @@
+{
+  "deepseek-v4-1-flash-1214-abliterated": {
+    "tagline": "The 1214 checkpoint of DeepSeek V4.1 Flash. Most hosts add tool calling and image input.",
+    "released": {
+      "date": "2026-12-14",
+      "source": {
+        "label": "api-docs.deepseek.com/updates",
+        "url": "https://api-docs.deepseek.com/updates/"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "kimi-k3-1-pro-abliterated": {
+    "tagline": "Long context and image input. Input prices differ sharply between hosts, so compare before you pick.",
+    "released": {
+      "date": "2026-10-23",
+      "source": {
+        "label": "forum.moonshot.ai",
+        "url": "https://forum.moonshot.ai/t/kimi-k3-1-pro-has-launched-start-exploring-now/629"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "qwen4-35b-abliterated": {
+    "tagline": "Low input prices and image input. NotHoly lets you turn reasoning off.",
+    "released": {
+      "date": "2026-12-04",
+      "source": {
+        "label": "github.com/QwenLM/Qwen4",
+        "url": "https://github.com/QwenLM/Qwen4"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "glm-5-3-abliterated": {
+    "tagline": "GLM-5.3 with tool calling. Context depends on the host, from 256K to 1M tokens.",
+    "released": {
+      "date": "2026-08-14",
+      "source": {
+        "label": "z.ai/blog/glm-5.3",
+        "url": "https://z.ai/blog/glm-5.3"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "glm-5-3-flash-abliterated": {
+    "tagline": "The smaller GLM-5.3, with image input at some hosts; context runs from 256K to 1M tokens.",
+    "released": {
+      "date": "2026-08-26",
+      "source": {
+        "label": "docs.z.ai/release-notes",
+        "url": "https://docs.z.ai/release-notes/new-released"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "deepseek-v4-1-flash-abliterated": {
+    "tagline": "DeepSeek V4.1 Flash as the host lists it, with no checkpoint named.",
+    "released": {
+      "date": "2026-09-10",
+      "source": {
+        "label": "api-docs.deepseek.com/updates",
+        "url": "https://api-docs.deepseek.com/updates/"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "deepseek-v4-1-flash-1017-abliterated": {
+    "tagline": "The 1017 checkpoint of DeepSeek V4.1 Flash, with a context up to 1M tokens.",
+    "released": {
+      "date": "2026-10-17",
+      "source": {
+        "label": "api-docs.deepseek.com/updates",
+        "url": "https://api-docs.deepseek.com/updates/"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "deepseek-v4-pro-abliterated": {
+    "tagline": "The Pro model of DeepSeek V4, with a 1M-token context.",
+    "released": {
+      "date": "2026-04-24",
+      "source": {
+        "label": "api-docs.deepseek.com/updates",
+        "url": "https://api-docs.deepseek.com/updates/"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "mimo-v2-6-flash-abliterated": {
+    "tagline": "MiMo V2.6 Flash with image input, tool calling and a 1M-token context.",
+    "released": {
+      "date": "2026-09-22",
+      "source": {
+        "label": "mimo.xiaomi.com/mimo-v2-6",
+        "url": "https://mimo.xiaomi.com/mimo-v2-6"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "qwen3-8-27b-abliterated": {
+    "tagline": "A 27B Qwen3.8 with image input and structured output at some hosts. Context depends on the host.",
+    "released": {
+      "date": "2026-08-14",
+      "source": {
+        "label": "github.com/QwenLM/Qwen3.8",
+        "url": "https://github.com/QwenLM/Qwen3.8"
+      },
+      "readDate": "2026-12-23"
+    }
+  },
+  "ling-3-1-flash-abliterated": {
+    "tagline": "Ling 3.1 Flash with a 1M-token context.",
+    "released": {
+      "date": "2026-09-30",
+      "source": {
+        "label": "developer.ant-ling.com/blogs",
+        "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.1-flash"
+      },
+      "readDate": "2026-12-23"
+    }
+  }
+}
