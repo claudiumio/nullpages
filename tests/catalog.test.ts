@@ -350,7 +350,7 @@ describe("catalog helpers", () => {
     }
   });
 
-  it("attaches registry metadata to matching bases and leaves unknown bases without it", () => {
+  it("attaches registry metadata to matching bases and keeps unconfirmed fields null", () => {
     const glm = getRelease("glm-5-3-abliterated");
     expect(glm?.model?.baseModel).toBe("GLM-5.3");
     expect(glm?.model?.size).toBe("753B total");
@@ -360,8 +360,18 @@ describe("catalog helpers", () => {
     expect(glm?.model?.hfRepos.length).toBe(5);
     expect(getRelease("qwen4-35b-abliterated")?.model?.baseModel).toBe("Qwen4 35B");
     expect(getRelease("amazon-ergo-abliterated")?.model?.baseModel).toBe("Amazon Ergo");
-    expect(getRelease("qwen4-abliterated")?.model).toBeUndefined();
-    expect(getRelease("neuraldaredevil-8b-abliterated")?.model).toBeUndefined();
+    // Hosts name only the Qwen4 family, so the variant's size and license stay unconfirmed.
+    expect(getRelease("qwen4-abliterated")?.model).toMatchObject({
+      size: null,
+      context: "1,000,000",
+      license: null,
+      hfRepos: [],
+    });
+    expect(getRelease("neuraldaredevil-8b-abliterated")?.model).toMatchObject({
+      size: "8.03B total",
+      context: "8,192",
+      license: "Llama 3 Community License",
+    });
     expect(getRelease("deepseek-v4-pro-abliterated")?.model?.hfRepos).toEqual([]);
   });
 

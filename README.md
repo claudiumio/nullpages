@@ -125,8 +125,8 @@ repositories (repo, URL, downloads, likes, optional note) and source links.
 `data/model-aliases.json` maps host-given base names to registry names before listings are
 grouped; aliases that do not match a registry record stay as their own pages. Registry
 metadata is shown beside the host specs and under weights, dated with the registry read
-date. When the registry has no entry for a base, or no weight repository for it, the page
-prints the literal `metadata not published` instead of guessing.
+date. When the registry has no entry for a base, a `null` size, context or license, or no
+weight repository for it, the page prints the literal `metadata not published` instead of guessing.
 
 Curated release copy and release dates live in `data/release-details.json`, keyed by
 release slug: an optional `tagline` and an optional `released` object with the maker's

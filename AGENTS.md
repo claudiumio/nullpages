@@ -39,8 +39,8 @@ that generated file is stale.
 - `data/models.json` is the dated base-model registry (size, native context, license,
   read date, Hugging Face weight repos, sources); `data/model-aliases.json` maps
   host-given base names to registry names before grouping. Never invent missing registry
-  fields: a base without a record, or a record without weight repos, renders the literal
-  `metadata not published`. `G4 MeroMero 26B A4B` stays its own base.
+  fields: a `null` size, context or license, a base without a record, or a record without
+  weight repos renders the literal `metadata not published`. `G4 MeroMero 26B A4B` stays its own base.
 - `data/release-details.json`, keyed by release slug, carries optional curated `tagline`
   copy and optional `released` metadata (maker's announcement date, source URL/label and
   read date). Without an entry, the builder falls back to the generated host/listing
