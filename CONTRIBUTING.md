@@ -55,7 +55,9 @@ Follow the steps in [README.md](README.md#data). In short:
 - Essential content (directory, model pages, prices, tags, seals, quotes, source links,
   search and theme controls) must render without JavaScript; query state lives in the URL.
 - Keep visible copy in English and host quotes verbatim.
-- No marketing copy, login, analytics, cookies or institutional footer.
+- No marketing copy, login or institutional footer. Cloudflare Web Analytics stays on: the maintainer
+  uses it to count visits. The `aeglelabs.dev` zone injects the script and the per-response CSP nonce
+  from `src/middleware.ts` lets it load. The app itself sets no cookies.
 - Add or update a test in `tests/` for any new catalog invariant or behavior.
 - Do not commit secrets, API keys, tokens or personal data. The app needs no runtime
   secrets.

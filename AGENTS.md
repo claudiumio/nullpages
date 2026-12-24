@@ -69,8 +69,8 @@ pages (`@astrojs/react/container-renderer` renderer via `addServerRenderer`).
   (`@phosphor-icons/core`), inline as SVG, `aria-hidden`, beside a text label or inside a named control. Host names use Departure Mono in the tile header,
   and indicators (cheapest input, Brazilian company, promo) are badges, cheapest input the filled one.
 - No marketing copy, login or institutional footer. Cloudflare Web Analytics stays on: the maintainer
-  uses it to count visits. The `aeglelabs.dev` zone injects it and the CSP in `astro.config.mjs` allows
-  it. The app itself sets no cookies.
+  uses it to count visits. The `aeglelabs.dev` zone injects the script and the per-response CSP nonce
+  from `src/middleware.ts` lets it load. The app itself sets no cookies.
 
 ## Deploy
 

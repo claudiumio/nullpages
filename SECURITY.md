@@ -1,7 +1,7 @@
 # Security Policy
 
 NullPages is a stateless, read-only directory. It has no accounts, database, user input
-storage, cookies or runtime secrets; the catalog ships with the build.
+storage, cookies of its own or runtime secrets; the catalog ships with the build.
 
 ## Reporting a vulnerability
 
