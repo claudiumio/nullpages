@@ -13,10 +13,13 @@ describe("static asset headers", () => {
     const rules = readFileSync("public/_headers", "utf8").split("\n");
     expect(rules[0]).toBe("/*");
     const assets = new Headers(
-      rules.slice(1).filter(Boolean).map((line) => {
-        const at = line.indexOf(":");
-        return [line.slice(0, at).trim(), line.slice(at + 1).trim()] as [string, string];
-      }),
+      rules
+        .slice(1)
+        .filter(Boolean)
+        .map((line) => {
+          const at = line.indexOf(":");
+          return [line.slice(0, at).trim(), line.slice(at + 1).trim()] as [string, string];
+        }),
     );
     const page = await (onRequest as unknown as Handler)(
       { request: new Request("https://nullpages.aeglelabs.dev/") },
