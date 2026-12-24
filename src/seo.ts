@@ -24,7 +24,7 @@ const lastRead = (release: Release) =>
 
 export function releaseDescription(release: Release): string {
   const hosts = hostsOf(release);
-  return `${releaseTitle(release)} by API from ${hosts.join(", ")}: prices, context limits and a dated source for each listing.`;
+  return `${releaseTitle(release)} by API${hosts.length > 0 ? ` from ${hosts.join(", ")}` : ""}: prices, context limits and a dated source for each listing.`;
 }
 
 export function homeSchema() {
@@ -75,13 +75,15 @@ export function sitemapXml(): string {
 
 export function llmsTxt(): string {
   const models = releases.map((release) => {
-    const listings = listingsCheapestFirst(activeListings(release)).map((listing) => {
+    const listings = listingsCheapestFirst(release).map((listing) => {
       const { price } = listing;
       const cost = price.input
         ? `input ${price.input}, cached input ${price.cachedInput ?? "not published"}, output ${price.output ?? "not published"} (${price.unit})`
         : [price.headline ?? "not published", price.unit].join(", ");
       return [
         `- ${listing.host} (${listing.type})`,
+        listing.deprecated && "deprecated",
+        listing.deprecated && listing.replacement && `replacement ${listing.replacement}`,
         listing.apiId && `API id \`${listing.apiId}\``,
         cost,
         price.note,

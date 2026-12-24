@@ -121,6 +121,24 @@ export function listingsBrazilianFirst(release: Release): Listing[] {
   return listingsCheapestFirst(release).sort((a, b) => Number(!a.br) - Number(!b.br));
 }
 
+// Shortest label that tells each listing apart: host, then offer type, plan and the host's model id.
+export function jumpLabels(listings: Listing[]): string[] {
+  const levels = listings.map((listing) => {
+    const parts = [listing.host, listing.type, listing.plan, listing.apiId ?? listing.alias];
+    return parts.map((_, end) =>
+      parts
+        .slice(0, end + 1)
+        .filter(Boolean)
+        .join(" · "),
+    );
+  });
+  return levels.map(
+    (own) =>
+      own.find((label, level) => levels.filter((other) => other[level] === label).length === 1) ??
+      own[own.length - 1],
+  );
+}
+
 export function commonValue(values: string[]): string | undefined {
   return new Set(values).size === 1 ? values[0] : undefined;
 }
@@ -144,7 +162,7 @@ function queryTokens(query: string): string[] {
 
 function matchesTokens(haystack: string, query: string): boolean {
   const tokens = queryTokens(query);
-  // Text with nothing searchable in it (symbols, other scripts) matches nothing, not everything.
+  // A query with no Latin letter or digit ("模型", "???") finds nothing; only a blank one is no filter.
   if (tokens.length === 0) return query.trim() === "";
   return tokens.every((token) =>
     token.includes(" ")
@@ -264,7 +282,7 @@ export function releaseContextExact(release: Release): number {
 export function releaseContextLabel(release: Release): string {
   const exact = releaseContextExact(release);
   if (!exact) return "context not published";
-  if (exact >= 1_000_000) return "1M context";
+  if (exact >= 1_000_000) return `${Math.floor(exact / 100_000) / 10}M context`;
   return `${Math.round(exact / 1000)}K context`;
 }
 

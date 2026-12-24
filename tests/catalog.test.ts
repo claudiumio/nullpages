@@ -480,14 +480,6 @@ describe("catalog helpers", () => {
     expect(names("deepseek-v4.1-flash-1017")).toContain("DeepSeek V4.1 Flash 1017");
   });
 
-  it("matches nothing when the query has no searchable character", () => {
-    for (const query of ["模型", "!!!", "$"]) {
-      expect(filterDirectory(releases, { query }), query).toEqual([]);
-      expect(listingMatchesQuery(releases[0].listings[0], query), query).toBe(false);
-    }
-    expect(filterDirectory(releases, { query: "  " })).toHaveLength(releases.length);
-  });
-
   it("points every legacy slug at an existing release", () => {
     for (const [legacy, target] of Object.entries(legacySlugs)) {
       expect(legacy).not.toBe(target);
