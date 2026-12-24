@@ -1,4 +1,11 @@
-import { catalog, listingsCheapestFirst, type Release, releases, releaseTitle } from "./data/catalog";
+import {
+  activeListings,
+  catalog,
+  listingsCheapestFirst,
+  type Release,
+  releases,
+  releaseTitle,
+} from "./data/catalog";
 
 export const SITE = "https://nullpages.aeglelabs.dev";
 
@@ -7,7 +14,7 @@ export const SITE_DESCRIPTION =
 
 const modelUrl = (release: Release) => `${SITE}/models/${release.slug}`;
 
-const hostsOf = (release: Release) => [...new Set(release.listings.map((listing) => listing.host))];
+const hostsOf = (release: Release) => [...new Set(activeListings(release).map((listing) => listing.host))];
 
 const lastRead = (release: Release) =>
   release.listings
@@ -68,7 +75,7 @@ export function sitemapXml(): string {
 
 export function llmsTxt(): string {
   const models = releases.map((release) => {
-    const listings = listingsCheapestFirst(release).map((listing) => {
+    const listings = listingsCheapestFirst(activeListings(release)).map((listing) => {
       const { price } = listing;
       const cost = price.input
         ? `input ${price.input}, cached input ${price.cachedInput ?? "not published"}, output ${price.output ?? "not published"} (${price.unit})`

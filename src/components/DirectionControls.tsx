@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { type MouseEvent, useCallback, useEffect, useState } from "react";
 import { DISPLAY_LABEL, DISPLAY_SHORT, type Direction, viewHref } from "../display";
 
 interface Props {
@@ -44,7 +44,8 @@ export default function DirectionControls({
     const href = viewHref(window.location.pathname, window.location.search, { dir: nextDir });
     const url = new URL(href, window.location.origin);
     url.hash = window.location.hash;
-    if (historyMode === "push") history.pushState({ dir: nextDir }, "", url);
+    if (historyMode === "push" && url.href !== window.location.href)
+      history.pushState({ dir: nextDir }, "", url);
 
     for (const a of document.querySelectorAll<HTMLAnchorElement>("main a[href], a.brand")) {
       const raw = a.getAttribute("href") ?? "";
@@ -68,6 +69,13 @@ export default function DirectionControls({
     return () => window.removeEventListener("popstate", onPop);
   }, [apply]);
 
+  const onSelect = (event: MouseEvent<HTMLAnchorElement>, dir: Direction) => {
+    // Modified clicks belong to the browser: new tab, new window, download.
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    apply(dir, "push");
+  };
+
   return (
     <nav className="controls" aria-label="Appearance">
       <span className="visually-hidden">Appearance</span>
@@ -75,10 +83,7 @@ export default function DirectionControls({
         href={viewHref(state.pathname, state.search, { dir: "d1" })}
         title={DISPLAY_LABEL.d1}
         aria-current={state.dir === "d1" ? "true" : undefined}
-        onClick={(event) => {
-          event.preventDefault();
-          apply("d1", "push");
-        }}
+        onClick={(event) => onSelect(event, "d1")}
       >
         {DISPLAY_SHORT.d1}
       </a>
@@ -86,10 +91,7 @@ export default function DirectionControls({
         href={viewHref(state.pathname, state.search, { dir: "d2" })}
         title={DISPLAY_LABEL.d2}
         aria-current={state.dir === "d2" ? "true" : undefined}
-        onClick={(event) => {
-          event.preventDefault();
-          apply("d2", "push");
-        }}
+        onClick={(event) => onSelect(event, "d2")}
       >
         {DISPLAY_SHORT.d2}
       </a>

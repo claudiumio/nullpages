@@ -1,12 +1,14 @@
 import reactRenderer from "@astrojs/react/server.js";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { afterEach, describe, expect, it, vi } from "vitest";
+import ReleaseBody from "../src/components/ReleaseBody.astro";
 import {
   activeListings,
   filterDirectory,
   getRelease,
   legacySlugs,
   listingsBrazilianFirst,
+  listingsCheapestFirst,
   releases,
   releaseTitle,
 } from "../src/data/catalog";
@@ -414,6 +416,43 @@ describe("model route", () => {
       expect(lead, release.slug).toContain(`class="host-name">${expectedHost}<`);
       const hostCount = new Set(active.map((listing) => listing.host)).size;
       expect(html.split('class="tile-cheapest"').length - 1, release.slug).toBe(hostCount > 1 ? 1 : 0);
+    }
+  });
+
+  it("never gives the cheapest badge to a deprecated listing", async () => {
+    const release = getRelease("qwen4-35b-abliterated");
+    if (!release) throw new Error("missing release");
+    const [first, ...rest] = listingsCheapestFirst(release);
+    const container = await AstroContainer.create();
+    const html = await container.renderToString(ReleaseBody, {
+      request: new Request(`http://localhost/models/${release.slug}?deprecated=1`),
+      props: {
+        release: { ...release, listings: [{ ...first, deprecated: true }, ...rest] },
+        includeDeprecated: true,
+      },
+    });
+    const badged = html.split('<li class="tile"').filter((tile) => tile.includes('class="tile-cheapest"'));
+    expect(badged).toHaveLength(1);
+    expect(badged[0]).not.toContain('data-deprecated="true"');
+  });
+
+  it("dates the sources with every day the listings were read", async () => {
+    for (const release of releases) {
+      const { html } = await renderModel(release.slug);
+      const heading = html.match(/<h3 class="label">Sources · ([^<]*)<\/h3>/)?.[1];
+      const days = [...new Set(activeListings(release).map((listing) => listing.readDate))].sort();
+      expect(heading, release.slug).toBe(
+        days.length === 1 ? `read ${days[0]}` : `read between ${days[0]} and ${days.at(-1)}`,
+      );
+    }
+  });
+
+  it("gives every jump link on a page its own label", async () => {
+    for (const release of releases) {
+      const { html } = await renderModel(release.slug);
+      const nav = html.split('class="jump"')[1]?.split("</nav>")[0] ?? "";
+      const labels = [...nav.matchAll(/<a[^>]*>([^<]*)<\/a>/g)].map((match) => match[1]);
+      expect(new Set(labels).size, `${release.slug}: ${labels.join(", ")}`).toBe(labels.length);
     }
   });
 

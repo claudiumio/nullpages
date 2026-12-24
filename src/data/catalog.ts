@@ -134,8 +134,23 @@ export function normalizeSearch(value: string): string {
     .trim();
 }
 
+// A dotted version stays one phrase ("4.1" → "4 1"); everything else splits into loose words.
 function queryTokens(query: string): string[] {
-  return normalizeSearch(query).split(" ").filter(Boolean);
+  return query
+    .split(/[^\p{L}\p{M}\p{N}.]+/u)
+    .flatMap((term) => (/\d\.\d/.test(term) ? [normalizeSearch(term)] : normalizeSearch(term).split(" ")))
+    .filter(Boolean);
+}
+
+function matchesTokens(haystack: string, query: string): boolean {
+  const tokens = queryTokens(query);
+  // Text with nothing searchable in it (symbols, other scripts) matches nothing, not everything.
+  if (tokens.length === 0) return query.trim() === "";
+  return tokens.every((token) =>
+    token.includes(" ")
+      ? new RegExp(`(?<!\\d)${token}(?![a-z0-9])`).test(haystack)
+      : haystack.includes(token),
+  );
 }
 
 function listingHaystack(listing: Listing): string {
@@ -145,15 +160,10 @@ function listingHaystack(listing: Listing): string {
 }
 
 export function listingMatchesQuery(listing: Listing, query: string): boolean {
-  const tokens = queryTokens(query);
-  if (tokens.length === 0) return true;
-  const haystack = listingHaystack(listing);
-  return tokens.every((token) => haystack.includes(token));
+  return matchesTokens(listingHaystack(listing), query);
 }
 
 export function releaseMatchesQuery(release: Release, query: string): boolean {
-  const tokens = queryTokens(query);
-  if (tokens.length === 0) return true;
   const listings = activeListings(release);
   const haystack = normalizeSearch(
     [
@@ -168,7 +178,7 @@ export function releaseMatchesQuery(release: Release, query: string): boolean {
       ...listings.map(listingHaystack),
     ].join(" "),
   );
-  return tokens.every((token) => haystack.includes(token));
+  return matchesTokens(haystack, query);
 }
 
 function bigrams(value: string): Set<string> {

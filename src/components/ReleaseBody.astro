@@ -33,7 +33,7 @@ const deprecatedCount = allListings.length - active.length;
 const visibleListings = includeDeprecated ? allListings : active;
 const visibleRelease: Release = { ...release, listings: visibleListings };
 const orderedListings = listingsBrazilianFirst(visibleRelease);
-const cheapest = listingsCheapestFirst(visibleRelease)[0];
+const cheapest = listingsCheapestFirst(active.length > 0 ? active : visibleListings)[0];
 const tokenListing = cheapest;
 const orderNote = orderedListings[0]?.br
   ? "Brazilian company first, then cheapest input"
@@ -46,14 +46,21 @@ const hostCount = new Set(active.map((listing) => listing.host)).size;
 const type = commonValue(orderedListings.map((listing) => listing.type));
 const unit = commonValue(orderedListings.map((listing) => listing.price.unit));
 const readDate = commonValue(orderedListings.map((listing) => listing.readDate));
+const readDays = orderedListings.map((listing) => listing.readDate).sort();
+const readSpan = `between ${readDays[0]} and ${readDays.at(-1)}`;
 const formatCount = (value: number) => new Intl.NumberFormat("en-US").format(value);
 
+function jumpLabel(listing: Release["listings"][number]): string {
+  const sameHost = orderedListings.filter((other) => other.host === listing.host);
+  if (sameHost.length === 1) return listing.host;
+  const label = `${listing.host} · ${listing.type}`;
+  const sameType = sameHost.filter((other) => other.type === listing.type);
+  const name = listing.alias ?? listing.apiId;
+  return sameType.length > 1 && name ? `${label} · ${name}` : label;
+}
 const jumps = orderedListings.map((listing, index) => ({
   href: `#listing-${index + 1}`,
-  label:
-    orderedListings.filter((other) => other.host === listing.host).length > 1
-      ? `${listing.host} · ${listing.type}`
-      : listing.host,
+  label: jumpLabel(listing),
 }));
 const spans = bentoSpans(orderedListings.length);
 const newestFirst = filterDirectory(releases, { sort: "newest" });
@@ -258,7 +265,7 @@ const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
         </div>
 
         <div class="spec-card sources-block">
-          <h3 class="label">Sources · read {orderedListings[0].readDate}</h3>
+          <h3 class="label">Sources · read {readDate ?? readSpan}</h3>
           <ul class="source-list weights-source-list">
             {sources.map((source) => (
               <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>
@@ -289,7 +296,7 @@ const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
             </>
           )}
           <p class="fineprint">
-            Prices are literal as the host prints them and as its API serves them on {orderedListings[0].readDate}.
+            Prices are literal as the host prints them and as its API serves them {readDate ? `on ${readDate}` : readSpan}.
             Promo percentages and plan discounts are as printed by the host. “not published” means the host does not publish the value; nothing is estimated.
             Base model size, native context, license and Hugging Face weight repositories come from the dated model registry; “metadata not published” means the registry has no entry for that base or no public repository for it.
             Release titles are base model · abliterated; who abliterated the weights is not a field here. Each host’s commercial name and API id sit beside its listing and in “Also known as”. A base can have different abliterations from different hosts on this page, so each host may serve its own abliteration of that base.
