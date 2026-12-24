@@ -1,0 +1,116 @@
+{
+  "host": {
+    "id": "malibu",
+    "name": "Malibu",
+    "website": "https://malibu.tech",
+    "pricingUrl": "https://malibu.tech/pricing",
+    "termsUrl": "https://malibu.tech/terms",
+    "modelsUrl": "https://malibu.tech/models/"
+  },
+  "listings": [
+    {
+      "host": "Malibu",
+      "alias": "DeepSeek V4 Flash Uncensored",
+      "apiId": "deepseek-v4-flash-abliterated",
+      "baseModel": "DeepSeek V4 Flash",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "Free 1M tokens/day",
+        "unit": "per token",
+        "note": "Free daily quota: 1,000,000 free tokens/day (in + out) on eligible accounts, applies first on standard pool models before prepaid USDC list rates. Docs: GitHub accounts, instant email keys, active wallets, and wallets with any $1+ deposit get 1,000,000 free tokens/day (empty new wallets start in prepaid mode). Model page: '1M/day Mac Pool Free daily tokens with GitHub or wallet sign-in (subject to live slots), then USDC Base x402'. Paid list rates: $0.12 input / $0.48 output / $0.024 cached input per 1M tokens.",
+        "promo": "1M free tokens/day on eligible accounts"
+      },
+      "context": "131K",
+      "maxOutput": "32.8K",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4 Flash abliterated open weights for coding, security analysis, and reasoning.",
+        "attribution": "Malibu model page",
+        "source": "https://malibu.tech/models/deepseek-v4-flash-abliterated/"
+      },
+      "sources": [
+        {
+          "label": "malibu.tech/models/deepseek-v4-flash-abliterated/",
+          "url": "https://malibu.tech/models/deepseek-v4-flash-abliterated/"
+        },
+        {
+          "label": "malibu.tech/pricing",
+          "url": "https://malibu.tech/pricing"
+        },
+        {
+          "label": "malibu.tech/docs",
+          "url": "https://malibu.tech/docs"
+        },
+        {
+          "label": "malibu.tech/terms",
+          "url": "https://malibu.tech/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Malibu",
+      "alias": "MiniMax M3.1 Flash Uncensored",
+      "apiId": "minimax-m3.1-flash-abliterated",
+      "baseModel": "MiniMax M3.1 Flash",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "Free 1M tokens/day",
+        "unit": "per token",
+        "note": "Free daily quota: 1,000,000 free tokens/day (in + out) on eligible accounts, applies first on standard pool models before prepaid USDC list rates. Docs: GitHub accounts, instant email keys, active wallets, and wallets with any $1+ deposit get 1,000,000 free tokens/day (empty new wallets start in prepaid mode). Model page: '1M/day Mac Pool Free daily tokens with GitHub or wallet sign-in (subject to live slots), then USDC Base x402'. Paid list rates: $0.10 input / $0.48 output / $0.02 cached input per 1M tokens. Context and max output are not printed on the model page.",
+        "promo": "1M free tokens/day on eligible accounts"
+      },
+      "context": "not published",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "MiniMax M3.1 Flash abliterated build with refusal vectors removed.",
+        "attribution": "Malibu model page",
+        "source": "https://malibu.tech/models/minimax-m3.1-flash-abliterated/"
+      },
+      "sources": [
+        {
+          "label": "malibu.tech/models/minimax-m3.1-flash-abliterated/",
+          "url": "https://malibu.tech/models/minimax-m3.1-flash-abliterated/"
+        },
+        {
+          "label": "malibu.tech/pricing",
+          "url": "https://malibu.tech/pricing"
+        },
+        {
+          "label": "malibu.tech/docs",
+          "url": "https://malibu.tech/docs"
+        },
+        {
+          "label": "malibu.tech/terms",
+          "url": "https://malibu.tech/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "glm-5.3-flash-uncensored",
+      "url": "https://malibu.tech/models/",
+      "reason": "Page says refusal behaviour removed but does not label the model abliterated; excluded under ADR 0003 strict declaration rule"
+    },
+    {
+      "name": "deepseek-v4.1-flash-1214-uncensored",
+      "url": "https://malibu.tech/models/",
+      "reason": "Listed as Uncensored without an abliterated declaration"
+    }
+  ]
+}

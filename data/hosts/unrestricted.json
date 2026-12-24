@@ -1,0 +1,236 @@
+{
+  "host": {
+    "id": "unrestricted",
+    "name": "unrestricted.sh",
+    "operator": "unrestricted.sh (personally owned business registered in Denmark, CVR 41347015)",
+    "website": "https://unrestricted.sh",
+    "pricingUrl": "https://unrestricted.sh/pricing",
+    "termsUrl": "https://unrestricted.sh/terms",
+    "modelsUrl": "https://api.unrestricted.sh/v1/models"
+  },
+  "listings": [
+    {
+      "host": "unrestricted.sh",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.25",
+        "cachedInput": "$0.15",
+        "output": "$0.65",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credit; $5 minimum top-up; rates from /v1/models and pricing table."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM-5.3 Flash Abliterated",
+        "attribution": "unrestricted.sh /v1/models display_name",
+        "source": "https://api.unrestricted.sh/v1/models"
+      },
+      "sources": [
+        {
+          "label": "unrestricted.sh/pricing",
+          "url": "https://unrestricted.sh/pricing"
+        },
+        {
+          "label": "api.unrestricted.sh/v1/models",
+          "url": "https://api.unrestricted.sh/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unrestricted.sh",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$15 + tax",
+        "unit": "/ month",
+        "note": "Plans: Starter $15/month + tax ($35 of usage a month, 2.3× what you pay, 3 requests at once, 10% extra on top-ups); Pro $39/month + tax ($100 of usage a month, 2.6×, 5 requests at once, 15% extra on top-ups); Max $99/month + tax ($300 of usage a month, 3×, 8 requests at once, 25% extra on top-ups). Pay as you go: $5 minimum top-up, credit never expires, no subscription needed. First top-up of $10 or more adds $5 bonus credit; new accounts start with $0.50 welcome credit expiring in 72 hours. Same per-token prices.",
+        "promo": "First top-up of $10+ adds $5 bonus credit; new accounts start with $0.50 welcome credit."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM-5.3 Flash Abliterated",
+        "attribution": "unrestricted.sh /v1/models display_name",
+        "source": "https://api.unrestricted.sh/v1/models"
+      },
+      "sources": [
+        {
+          "label": "unrestricted.sh/pricing",
+          "url": "https://unrestricted.sh/pricing"
+        },
+        {
+          "label": "unrestricted.sh/terms",
+          "url": "https://unrestricted.sh/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unrestricted.sh",
+      "alias": "Qwen4 35B-A3B Abliterated",
+      "apiId": "qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.05",
+        "cachedInput": "$0.01",
+        "output": "$0.16",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credit; $5 minimum top-up; rates from /v1/models and pricing table."
+      },
+      "context": "1,048,576",
+      "maxOutput": "65,536",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B-A3B Abliterated",
+        "attribution": "unrestricted.sh /v1/models display_name",
+        "source": "https://api.unrestricted.sh/v1/models"
+      },
+      "sources": [
+        {
+          "label": "unrestricted.sh/pricing",
+          "url": "https://unrestricted.sh/pricing"
+        },
+        {
+          "label": "api.unrestricted.sh/v1/models",
+          "url": "https://api.unrestricted.sh/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unrestricted.sh",
+      "alias": "Qwen4 35B-A3B Abliterated",
+      "apiId": "qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$15 + tax",
+        "unit": "/ month",
+        "note": "Plans: Starter $15/month + tax ($35 of usage a month, 2.3× what you pay, 3 requests at once, 10% extra on top-ups); Pro $39/month + tax ($100 of usage a month, 2.6×, 5 requests at once, 15% extra on top-ups); Max $99/month + tax ($300 of usage a month, 3×, 8 requests at once, 25% extra on top-ups). Pay as you go: $5 minimum top-up, credit never expires, no subscription needed. First top-up of $10 or more adds $5 bonus credit; new accounts start with $0.50 welcome credit expiring in 72 hours. Same per-token prices.",
+        "promo": "First top-up of $10+ adds $5 bonus credit; new accounts start with $0.50 welcome credit."
+      },
+      "context": "1,048,576",
+      "maxOutput": "65,536",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B-A3B Abliterated",
+        "attribution": "unrestricted.sh /v1/models display_name",
+        "source": "https://api.unrestricted.sh/v1/models"
+      },
+      "sources": [
+        {
+          "label": "unrestricted.sh/pricing",
+          "url": "https://unrestricted.sh/pricing"
+        },
+        {
+          "label": "unrestricted.sh/terms",
+          "url": "https://unrestricted.sh/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unrestricted.sh",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.43",
+        "cachedInput": "$0.072",
+        "output": "$1.485",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credit; $5 minimum top-up; rates from /v1/models and pricing table."
+      },
+      "context": "1,048,576",
+      "maxOutput": "65,536",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Abliterated",
+        "attribution": "unrestricted.sh /v1/models display_name",
+        "source": "https://api.unrestricted.sh/v1/models"
+      },
+      "sources": [
+        {
+          "label": "unrestricted.sh/pricing",
+          "url": "https://unrestricted.sh/pricing"
+        },
+        {
+          "label": "api.unrestricted.sh/v1/models",
+          "url": "https://api.unrestricted.sh/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unrestricted.sh",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$15 + tax",
+        "unit": "/ month",
+        "note": "Plans: Starter $15/month + tax ($35 of usage a month, 2.3× what you pay, 3 requests at once, 10% extra on top-ups); Pro $39/month + tax ($100 of usage a month, 2.6×, 5 requests at once, 15% extra on top-ups); Max $99/month + tax ($300 of usage a month, 3×, 8 requests at once, 25% extra on top-ups). Pay as you go: $5 minimum top-up, credit never expires, no subscription needed. First top-up of $10 or more adds $5 bonus credit; new accounts start with $0.50 welcome credit expiring in 72 hours. Same per-token prices.",
+        "promo": "First top-up of $10+ adds $5 bonus credit; new accounts start with $0.50 welcome credit."
+      },
+      "context": "1,048,576",
+      "maxOutput": "65,536",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Abliterated",
+        "attribution": "unrestricted.sh /v1/models display_name",
+        "source": "https://api.unrestricted.sh/v1/models"
+      },
+      "sources": [
+        {
+          "label": "unrestricted.sh/pricing",
+          "url": "https://unrestricted.sh/pricing"
+        },
+        {
+          "label": "unrestricted.sh/terms",
+          "url": "https://unrestricted.sh/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "DeepSeek V4.1 Flash 1017 (deepseek-v4.1-flash-1017-uncensored)",
+      "url": "https://unrestricted.sh/pricing",
+      "reason": "Pricing table labels it 'Original weights', not abliterated; excluded per ADR 0003."
+    }
+  ]
+}

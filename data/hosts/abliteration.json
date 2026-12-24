@@ -1,0 +1,315 @@
+{
+  "host": {
+    "id": "abliteration",
+    "name": "Abliteration",
+    "operator": "Abliteration AI, Inc.",
+    "website": "https://abliteration.ai",
+    "pricingUrl": "https://abliteration.ai/pricing",
+    "termsUrl": "https://abliteration.ai/terms",
+    "modelsUrl": "https://docs.abliteration.ai/models"
+  },
+  "listings": [
+    {
+      "host": "Abliteration",
+      "alias": "Abliterated Large Flash v2",
+      "apiId": "abliterated-model-large-flash-v2",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "cachedInput": "$0.10",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "Docs table: 'Abliterated Large Flash v2 (DeepSeek V4.1-Flash-1214)'. Text and image input."
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large Flash v2 (DeepSeek V4.1-Flash-1214)",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Abliteration",
+      "alias": "Abliterated Large Flash",
+      "apiId": "abliterated-model-large-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "cachedInput": "$0.10",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "Docs table: 'Abliterated Large Flash (DeepSeek V4.1-Flash-1017)'. Text and image input."
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large Flash (DeepSeek V4.1-Flash-1017)",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Abliteration",
+      "alias": "Abliterated Large v2",
+      "apiId": "abliterated-model-large-v2",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3.00",
+        "cachedInput": "$0.30",
+        "output": "$5.00",
+        "unit": "per 1M tokens",
+        "note": "Text only. Homepage banner: 'GLM-5.3 is live as Abliterated Large v2.'"
+      },
+      "context": "1,000,000",
+      "maxOutput": "999,990",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large v2 (GLM-5.3)",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Abliteration",
+      "alias": "Abliterated Large Flash v2",
+      "apiId": "abliterated-model-large-flash-v2",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Developer",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Developer $20/month: $20 in API credits each month, 2.5% off API usage, all generally available models, Policy Gateway access, OpenAI- and Anthropic-compatible APIs, community support. Growth $50/month: $50 in API credits each month, 5% off API usage, everything in Developer, higher usage limits, larger image limits. Pro $200/month: included usage that refills every 7 days, higher production capacity, priority support. Max $500/month: 2.5x the included usage of Pro, 2.5x the weekly refill of Pro, priority support. Enterprise custom. When a Pro/Max limit is reached, eligible requests use prepaid balance at standard API rates."
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large Flash v2 (DeepSeek V4.1-Flash-1214)",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Abliteration",
+      "alias": "Abliterated Large Flash",
+      "apiId": "abliterated-model-large-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Developer",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Developer $20/month: $20 in API credits each month, 2.5% off API usage, all generally available models, Policy Gateway access, OpenAI- and Anthropic-compatible APIs, community support. Growth $50/month: $50 in API credits each month, 5% off API usage, everything in Developer, higher usage limits, larger image limits. Pro $200/month: included usage that refills every 7 days, higher production capacity, priority support. Max $500/month: 2.5x the included usage of Pro, 2.5x the weekly refill of Pro, priority support. Enterprise custom. When a Pro/Max limit is reached, eligible requests use prepaid balance at standard API rates."
+      },
+      "context": "1,048,576",
+      "maxOutput": "262,144",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large Flash (DeepSeek V4.1-Flash-1017)",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Abliteration",
+      "alias": "Abliterated Large v2",
+      "apiId": "abliterated-model-large-v2",
+      "baseModel": "GLM 5.3",
+      "type": "subscription",
+      "plan": "Developer",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Developer $20/month: $20 in API credits each month, 2.5% off API usage, all generally available models, Policy Gateway access, OpenAI- and Anthropic-compatible APIs, community support. Growth $50/month: $50 in API credits each month, 5% off API usage, everything in Developer, higher usage limits, larger image limits. Pro $200/month: included usage that refills every 7 days, higher production capacity, priority support. Max $500/month: 2.5x the included usage of Pro, 2.5x the weekly refill of Pro, priority support. Enterprise custom. When a Pro/Max limit is reached, eligible requests use prepaid balance at standard API rates."
+      },
+      "context": "1,000,000",
+      "maxOutput": "999,990",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large v2 (GLM-5.3)",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "alias": "Abliterated Large",
+      "apiId": "abliterated-model-large",
+      "baseModel": "GLM-5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3.00",
+        "cachedInput": "$0.30",
+        "output": "$5.00",
+        "unit": "per 1M tokens",
+        "note": "Deprecated model id in docs (marked with !); pricing page lists it under 'Deprecated'. Text only."
+      },
+      "context": "1,000,000",
+      "maxOutput": "999,990",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated Large",
+        "attribution": "Abliteration docs models table",
+        "source": "https://docs.abliteration.ai/models"
+      },
+      "sources": [
+        {
+          "label": "docs.abliteration.ai/models",
+          "url": "https://docs.abliteration.ai/models"
+        },
+        {
+          "label": "abliteration.ai/pricing",
+          "url": "https://abliteration.ai/pricing"
+        },
+        {
+          "label": "abliteration.ai/terms",
+          "url": "https://abliteration.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "deprecated": true
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliterated Model (abliterated-model)",
+      "url": "https://docs.abliteration.ai/models",
+      "reason": "Host does not name a base model for this id (256K context, $1.00/$0.10/$3.00); per ADR 0011 host that only invents its own name without linking a base stays out"
+    }
+  ]
+}

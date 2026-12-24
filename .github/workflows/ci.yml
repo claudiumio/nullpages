@@ -32,4 +32,4 @@ jobs:
       - run: bun run lint
       - run: bun run test
       - run: bun run build
-      - run: bunx wrangler deploy --dry-run
+      - run: bunx --no-install cf deploy --prebuilt --dry-run

@@ -1,0 +1,358 @@
+{
+  "host": {
+    "id": "magmarouter",
+    "name": "MagmaRouter",
+    "website": "https://magmarouter.com",
+    "pricingUrl": "https://magmarouter.com/pricing",
+    "termsUrl": "https://magmarouter.com/terms",
+    "modelsUrl": "https://api.magmarouter.com/v1/models"
+  },
+  "listings": [
+    {
+      "host": "MagmaRouter",
+      "alias": "DeepSeek V4.1 Flash 1214 Xploded",
+      "apiId": "deepseek-v4.1-flash-1214-xploded",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.60",
+        "cachedInput": "$0.11",
+        "output": "$2.50",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "MagmaRouter /v1/models field for deepseek-v4.1-flash-1214-xploded",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "GLM 5.3 Lite Xploded",
+      "apiId": "glm-5.3-lite-xploded",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.86",
+        "cachedInput": "$0.33",
+        "output": "$2.90",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The full GLM 5.3, abliterated, at under half the price: 262K of context, tool calling and reasoning, with no refusals. Text only: it does not take images.",
+        "attribution": "MagmaRouter /v1/models model description",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "Kimi K3.1 Pro Xploded",
+      "apiId": "kimi-k3.1-pro-xploded",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$7.50",
+        "cachedInput": "$0.80",
+        "output": "$37.50",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "MagmaRouter /v1/models field for kimi-k3.1-pro-xploded",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "Kimi K3.1 Pro Lite Xploded",
+      "apiId": "kimi-k3.1-pro-lite-xploded",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.80",
+        "cachedInput": "$0.28",
+        "output": "$5.60",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro, abliterated, at well under half the price: 980K of context, tool calling and reasoning, with no refusals. Slower than Kimi K3.1 Pro Xploded. Text only: it does not take images.",
+        "attribution": "MagmaRouter /v1/models model description",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "Inkling 2 Mini Xploded",
+      "apiId": "inkling-2-mini-xploded",
+      "baseModel": "Inkling 2 Mini",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.58",
+        "cachedInput": "$0.058",
+        "output": "$1.98",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "MagmaRouter /v1/models field for inkling-2-mini-xploded",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "Amazon Ergo Xploded",
+      "apiId": "amazon-ergo-xploded",
+      "baseModel": "Amazon Ergo 1.0",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.20",
+        "cachedInput": "$0.66",
+        "output": "$6.66",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "MagmaRouter /v1/models field for amazon-ergo-xploded",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "Qwen4 35B A3B Xploded",
+      "apiId": "qwen4-35b-a3b-xploded",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.24",
+        "cachedInput": "$0.10",
+        "output": "$1.98",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "MagmaRouter /v1/models field for qwen4-35b-a3b-xploded",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "Ling 3.2 Flash Xploded",
+      "apiId": "ling-3.2-flash-xploded",
+      "baseModel": "Ling 3.2 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.464",
+        "cachedInput": "$0.0464",
+        "output": "$1.584",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"abliterated\":true",
+        "attribution": "MagmaRouter /v1/models field for ling-3.2-flash-xploded",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "MagmaRouter",
+      "alias": "MiMo V2.6 Flash Xploded",
+      "apiId": "mimo-v2.6-flash-xploded",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "cachedInput": "$0.50",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "USD per token in /v1/models pricing fields (prompt, input_cache_read, completion) converted ×1e6 to per 1M tokens."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Xiaomi MiMo with the refusal direction removed. A million tokens of context, tool calling and vision.",
+        "attribution": "MagmaRouter /v1/models model description",
+        "source": "https://api.magmarouter.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "magmarouterapi /v1/models",
+          "url": "https://api.magmarouter.com/v1/models"
+        },
+        {
+          "label": "pricing page",
+          "url": "https://magmarouter.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Models without abliterated true (glm-5.3-xploded, glm-5.3-flash-xploded, hy4-xploded, deepseek-v4.1-flash-1017-xploded, deepseek-v4.1-flash-lite-1017-xploded, qwen3.8-27b-xploded, qwen3.8-27b-fast-xploded)",
+      "url": "https://api.magmarouter.com/v1/models",
+      "reason": "API field abliterated is false or absent; not declared abliterated (ADR 0003)."
+    }
+  ]
+}

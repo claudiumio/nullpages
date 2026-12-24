@@ -1,0 +1,126 @@
+{
+  "host": {
+    "id": "uncensoredlabs",
+    "name": "UncensoredLabs",
+    "website": "https://uncensoredlabs.dev",
+    "pricingUrl": "https://uncensoredlabs.dev/pricing",
+    "termsUrl": "https://uncensoredlabs.dev/terms",
+    "modelsUrl": "https://uncensoredlabs.dev/models"
+  },
+  "listings": [
+    {
+      "host": "UncensoredLabs",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen4-35b-a3b-abliterated:free",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "Free tier",
+        "unit": "per token",
+        "note": "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output); prepaid credits unlock full 1M context and higher RPM. Pricing page: 'Free at $0 balance or via qwen4-35b-a3b-abliterated:free'. Paid rates (base ID with prepaid credits): $0.030 input / $0.003 cached / $0.120 output per 1M tokens. New accounts get one-time $0.10 usage credit.",
+        "promo": "Limited time: free at $0 balance (email-verified, no daily cap)"
+      },
+      "context": "256K",
+      "maxOutput": "32K",
+      "capabilities": [
+        "chat",
+        "streaming",
+        "tool calling",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated model weights.",
+        "attribution": "UncensoredLabs model page",
+        "source": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
+          "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated"
+        },
+        {
+          "label": "uncensoredlabs.dev/pricing",
+          "url": "https://uncensoredlabs.dev/pricing"
+        },
+        {
+          "label": "uncensoredlabs.dev/models",
+          "url": "https://uncensoredlabs.dev/models"
+        },
+        {
+          "label": "uncensoredlabs.dev/terms",
+          "url": "https://uncensoredlabs.dev/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLabs",
+      "alias": "Mistral 5 Nano Abliterated",
+      "apiId": "mistral-5-nano-abliterated:free",
+      "baseModel": "Mistral 5 Nano Preview",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "Free tier",
+        "unit": "per token",
+        "note": "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output); prepaid credits unlock full 1M context and higher RPM. Pricing page: 'Free at $0 balance or via mistral-5-nano-abliterated:free'. Paid rates (base ID with prepaid credits): $0.060 input / $0.006 cached / $0.240 output per 1M tokens. New accounts get one-time $0.10 usage credit.",
+        "promo": "Limited time: free at $0 balance (email-verified, no daily cap)"
+      },
+      "context": "256K",
+      "maxOutput": "32K",
+      "capabilities": [
+        "chat",
+        "streaming",
+        "tool calling",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated model weights.",
+        "attribution": "UncensoredLabs model page",
+        "source": "https://uncensoredlabs.dev/models/mistral-5-nano-abliterated"
+      },
+      "sources": [
+        {
+          "label": "uncensoredlabs.dev/models/mistral-5-nano-abliterated",
+          "url": "https://uncensoredlabs.dev/models/mistral-5-nano-abliterated"
+        },
+        {
+          "label": "uncensoredlabs.dev/pricing",
+          "url": "https://uncensoredlabs.dev/pricing"
+        },
+        {
+          "label": "uncensoredlabs.dev/terms",
+          "url": "https://uncensoredlabs.dev/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "deepseek-v4.1-flash-1214-abliterated",
+      "url": "https://uncensoredlabs.dev/models",
+      "reason": "Abliterated but paid only; not in the free-tier list"
+    },
+    {
+      "name": "kimi-k3.1-pro-abliterated",
+      "url": "https://uncensoredlabs.dev/models",
+      "reason": "Abliterated but paid only; not in the free-tier list"
+    },
+    {
+      "name": "glm-5.3-abliterated",
+      "url": "https://uncensoredlabs.dev/models",
+      "reason": "Abliterated but paid only; not in the free-tier list"
+    },
+    {
+      "name": "glm-5.3-flash-abliterated",
+      "url": "https://uncensoredlabs.dev/models",
+      "reason": "Abliterated but paid only; not in the free-tier list"
+    }
+  ]
+}

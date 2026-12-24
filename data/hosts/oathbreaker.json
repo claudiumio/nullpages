@@ -1,0 +1,549 @@
+{
+  "host": {
+    "id": "oathbreaker",
+    "name": "Oathbreaker",
+    "operator": "Formacha LLC",
+    "website": "https://oathbreaker.ai",
+    "pricingUrl": "https://oathbreaker.ai/pricing",
+    "termsUrl": "https://oathbreaker.ai/terms",
+    "modelsUrl": "https://oathbreaker.ai/models"
+  },
+  "listings": [
+    {
+      "host": "Oathbreaker",
+      "alias": "GLM-5.3 Abliterated",
+      "apiId": "oathbreaker-glm-5.3",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3.00",
+        "cachedInput": "$0.30",
+        "output": "$4.00",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $2.25 / $0.225 / $3.00."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM-5.3 Abliterated is an uncensored variant of Z.ai’s open-weight GLM-5.3: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/glm-5-3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/glm-5-3-abliterated",
+          "url": "https://oathbreaker.ai/models/glm-5-3-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "GLM-5.3 Abliterated",
+      "apiId": "oathbreaker-glm-5.3",
+      "baseModel": "GLM 5.3",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): GLM-5.3 Abliterated member rate $2.25 / $0.225 / $3.00 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM-5.3 Abliterated is an uncensored variant of Z.ai’s open-weight GLM-5.3: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/glm-5-3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/glm-5-3-abliterated",
+          "url": "https://oathbreaker.ai/models/glm-5-3-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "oathbreaker-glm-5.3-flash",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.40",
+        "cachedInput": "$0.05",
+        "output": "$1.20",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $0.30 / $0.038 / $0.90."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM-5.3 Flash Abliterated is an uncensored variant of Z.ai’s open-weight GLM-5.3 Flash: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible API at lower …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/glm-5-3-flash-abliterated",
+          "url": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "oathbreaker-glm-5.3-flash",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): GLM-5.3 Flash Abliterated member rate $0.30 / $0.038 / $0.90 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM-5.3 Flash Abliterated is an uncensored variant of Z.ai’s open-weight GLM-5.3 Flash: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible API at lower …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/glm-5-3-flash-abliterated",
+          "url": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "oathbreaker-deepseek-v4.1-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.40",
+        "cachedInput": "$0.05",
+        "output": "$1.20",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $0.30 / $0.038 / $0.90."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash Abliterated is an uncensored variant of DeepSeek’s open-weight V4.1 Flash: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/deepseek-v4-1-flash-abliterated",
+          "url": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "oathbreaker-deepseek-v4.1-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): DeepSeek V4.1 Flash Abliterated member rate $0.30 / $0.038 / $0.90 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output.",
+        "promo": "Primary route now serves December 14, 2026 V4.1 Flash 1214 checkpoint; dedicated oathbreaker-deepseek-v4.1-flash-1214 id free for active members on monthly plans through Dec 25, 2026 (limits apply)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash Abliterated is an uncensored variant of DeepSeek’s open-weight V4.1 Flash: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/deepseek-v4-1-flash-abliterated",
+          "url": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "oathbreaker-deepseek-v4.1-flash-fast",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.50",
+        "cachedInput": "$0.05",
+        "output": "$1.50",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $0.375 / $0.038 / $1.125."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash Abliterated is an uncensored variant of DeepSeek’s open-weight V4.1 Flash: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/deepseek-v4-1-flash-abliterated",
+          "url": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "oathbreaker-deepseek-v4.1-flash-fast",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): DeepSeek V4.1 Flash 1017 Abliterated member rate $0.375 / $0.038 / $1.125 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash Abliterated is an uncensored variant of DeepSeek’s open-weight V4.1 Flash: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/deepseek-v4-1-flash-abliterated",
+          "url": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "oathbreaker-deepseek-v4.1-flash-1214",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.40",
+        "cachedInput": "$0.05",
+        "output": "$1.20",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $0.30 / $0.038 / $0.90."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Abliterated is an uncensored variant of DeepSeek’s December 14, 2026 V4.1 Flash 1214 checkpoint: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated",
+          "url": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "oathbreaker-deepseek-v4.1-flash-1214",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): DeepSeek V4.1 Flash 1214 Abliterated member rate $0.30 / $0.038 / $0.90 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output.",
+        "promo": "Free for active members on any monthly plan through December 25, 2026 (up to about $9 of usage a day at member rates; 2 concurrent / 20 RPM per account)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "32,768",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Abliterated is an uncensored variant of DeepSeek’s December 14, 2026 V4.1 Flash 1214 checkpoint: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated",
+          "url": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "oathbreaker-kimi-k3.1-pro",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$4.50",
+        "cachedInput": "$0.45",
+        "output": "$7.00",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $3.375 / $0.338 / $5.25."
+      },
+      "context": "1,048,576",
+      "maxOutput": "24,576",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro Abliterated is an uncensored variant of Moonshot AI’s open-weight Kimi K3.1 Pro: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible API …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/kimi-k3-1-pro-abliterated",
+          "url": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "oathbreaker-kimi-k3.1-pro",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): Kimi K3.1 Pro Abliterated member rate $3.375 / $0.338 / $5.25 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output."
+      },
+      "context": "1,048,576",
+      "maxOutput": "24,576",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro Abliterated is an uncensored variant of Moonshot AI’s open-weight Kimi K3.1 Pro: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible API …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/kimi-k3-1-pro-abliterated",
+          "url": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "Qwen4-35B-A3B Abliterated",
+      "apiId": "oathbreaker-qwen4-35b-a3b",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.16",
+        "cachedInput": "$0.02",
+        "output": "$0.48",
+        "unit": "per 1M tokens",
+        "note": "Standard (pay-as-you-go) rate from Oathbreaker pricing page; prepaid credit starting at $5, no subscription needed. Member rate: $0.12 / $0.015 / $0.36."
+      },
+      "context": "1,048,576",
+      "maxOutput": "24,576",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4-35B-A3B Abliterated is an uncensored variant of Alibaba’s open-weight Qwen4-35B-A3B: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/qwen4-35b-a3b-abliterated",
+          "url": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Oathbreaker",
+      "alias": "Qwen4-35B-A3B Abliterated",
+      "apiId": "oathbreaker-qwen4-35b-a3b",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Builder",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Monthly plans: Builder $20/month ($20 credit each month at member rates, worth $26.67 at standard rates); Operator $100/month ($110 at member rates, worth $146.67); Architect $200/month ($220 at member rates, worth $293.33). Members pay 25% less on every model (standard vs member rates printed on pricing page): Qwen4-35B-A3B Abliterated member rate $0.12 / $0.015 / $0.36 per 1M tokens. One-time top-ups from $5 never expire; plan credit expires monthly; new accounts get a one-time $0.10 free trial credit. Each model's context budget is 1,048,576 tokens shared by estimated input, safety headroom and requested output."
+      },
+      "context": "1,048,576",
+      "maxOutput": "24,576",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4-35B-A3B Abliterated is an uncensored variant of Alibaba’s open-weight Qwen4-35B-A3B: its refusal behavior was reduced by abliteration, an edit to the weights, and it is served here as a prepaid, OpenAI-compatible …",
+        "attribution": "Oathbreaker model page",
+        "source": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
+      },
+      "sources": [
+        {
+          "label": "oathbreaker.ai/pricing",
+          "url": "https://oathbreaker.ai/pricing"
+        },
+        {
+          "label": "oathbreaker.ai/models/qwen4-35b-a3b-abliterated",
+          "url": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Standard DeepSeek V4.1 Flash identifiers served by the same abliterated checkpoints",
+      "url": "https://oathbreaker.ai/pricing",
+      "reason": "Not separate abliterated models: pricing page maps oathbreaker-deepseek-v4.1-flash to 1214 checkpoint and -fast to 1017, plus dedicated -1214 id; all listed above."
+    }
+  ]
+}

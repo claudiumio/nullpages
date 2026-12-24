@@ -1,0 +1,450 @@
+{
+  "host": {
+    "id": "openuncensored",
+    "name": "OpenUncensored",
+    "website": "https://openuncensored.com",
+    "pricingUrl": "https://openuncensored.com/models",
+    "termsUrl": "https://openuncensored.com/terms",
+    "modelsUrl": "https://api.openuncensored.com/v1/models"
+  },
+  "listings": [
+    {
+      "host": "OpenUncensored",
+      "alias": "Abliterated Large Flash",
+      "apiId": "abliterated-large-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"deepseek-ai/DeepSeek-V4.1-Flash-1017\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "Abliterated Large v2",
+      "apiId": "abliterated-large-v2",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3.00",
+        "output": "$5.00",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"zai-org/GLM-5.3\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "DeepSeek R1 Distill Qwen 32B Abliterated",
+      "apiId": "deepseek-r1-distill-qwen-32b-abliterated",
+      "baseModel": "DeepSeek R1 Distill Qwen 32B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.40",
+        "output": "$1.40",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "16,384",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"unknown\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "apiId": "deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.33",
+        "output": "$1.32",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"deepseek-ai/DeepSeek-V4.1-Flash-1214\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "DeepSeek V4.1 Flash 1214 Uncensored Thinking",
+      "apiId": "deepseek-v4.1-flash-1214-uncensored-thinking",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.33",
+        "output": "$1.32",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"deepseek-ai/DeepSeek-V4.1-Flash-1214\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "Llama 3 70B Instruct Abliterated v3.5",
+      "apiId": "meta-llama-3-70b-instruct-abliterated-v3.5",
+      "baseModel": "Llama 3 70B Instruct",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.70",
+        "output": "$0.70",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "8,192",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"unknown\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "MiMo V2.6 Flash Abliterated",
+      "apiId": "mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.50",
+        "output": "$1.50",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"unknown\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "NeuralDaredevil 8B Abliterated",
+      "apiId": "neuraldaredevil-8b-abliterated",
+      "baseModel": "NeuralDaredevil 8B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.44",
+        "output": "$0.44",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "8,192",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"unknown\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "Kimi K3.1 Pro Uncensored",
+      "apiId": "kimi-k3.1-pro-uncensored",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.25",
+        "output": "$4.50",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"moonshotai/Kimi-K3.1-Pro\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "Hy4 Uncensored",
+      "apiId": "hy4-uncensored",
+      "baseModel": "Hy4",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.35",
+        "output": "$3.75",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"tencent/Hy4\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "Ling 3.1 Flash Uncensored",
+      "apiId": "ling-3.1-flash-uncensored",
+      "baseModel": "Ling 3.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.29",
+        "output": "$0.99",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"inclusionAI/Ling-3.1-flash\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "OpenUncensored",
+      "alias": "Ergo Uncensored",
+      "apiId": "ergo-uncensored",
+      "baseModel": "Amazon Ergo 1.0",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.10",
+        "output": "$3.33",
+        "unit": "per 1M tokens",
+        "note": "From /v1/models pricing fields (per-token prompt/completion, converted to per 1M tokens). Cached input not published in the API pricing object."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "\"base_model\": \"Amazon-FMR/Ergo\", \"abliteration_method\": \"abliteration\"",
+        "attribution": "OpenUncensored /v1/models JSON",
+        "source": "https://api.openuncensored.com/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.openuncensored.com/v1/models",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "openuncensored.com/models",
+          "url": "https://openuncensored.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliterated Model",
+      "url": "https://openuncensored.com/models",
+      "reason": "base_model field 'unknown'; host page labels it 'Abliterated Model' with no base model (ADR 0011)."
+    },
+    {
+      "name": "Apex Flash 1 Abliterated (glm-5.3-flash-apex-abliterated)",
+      "url": "https://openuncensored.com/models",
+      "reason": "base_model field 'unknown'; host page labels it 'Apex Flash 1 Abliterated' and does not link it to a canonical GLM base (ADR 0011)."
+    },
+    {
+      "name": "Non-abliteration_method models",
+      "url": "https://api.openuncensored.com/v1/models",
+      "reason": "Models in /v1/models whose abliteration_method is not 'abliteration' are not declared abliterated and stay out."
+    }
+  ]
+}

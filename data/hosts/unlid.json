@@ -1,0 +1,544 @@
+{
+  "host": {
+    "id": "unlid",
+    "name": "Unlid",
+    "website": "https://unlid.ai",
+    "pricingUrl": "https://unlid.ai/models",
+    "termsUrl": "https://unlid.ai/legal",
+    "modelsUrl": "https://unlid.ai/models"
+  },
+  "listings": [
+    {
+      "host": "Unlid",
+      "alias": "GLM-5.3 Flash · Abliterated",
+      "apiId": "glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.13",
+        "cachedInput": "$0.027",
+        "output": "$0.54",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "131k",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Z.ai GLM-5.3 Flash with the refusal direction removed from the weights (abliteration), NVFP4. A different checkpoint from glm-5.3-flash-uncensored. 1M context, vision, tools; reasoning is always on and cannot be switched …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "DeepSeek V4.1 Flash 1214 · Abliterated",
+      "apiId": "deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.020",
+        "output": "$0.41",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "131k",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214, the December 2026 checkpoint, with the refusal direction removed from the weights (abliteration), FP8, strong at coding agents and terminal work. A different checkpoint from deepseek-v4.1-flash-uncensored. …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "DeepSeek V4.1 Flash 1214 · Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-abliterated-fast",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.13",
+        "cachedInput": "$0.027",
+        "output": "$0.48",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "131k",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The faster tier of DeepSeek V4.1 Flash 1214 Abliterated: the December 2026 checkpoint with the refusal direction removed from the weights, FP8, served on faster capacity (about 95 tok/s in our test vs about 35-45 on the standard …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "GLM-5.3 · Abliterated",
+      "apiId": "glm-5.3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.96",
+        "cachedInput": "$0.15",
+        "output": "$2.03",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "131k",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Z.ai's flagship GLM-5.3 with the refusal direction removed from the weights (abliteration), NVFP4, for long agent runs, hard coding and security work. A different checkpoint from glm-5.3-uncensored. …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "MiMo V2.6 Flash · Abliterated",
+      "apiId": "mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.61",
+        "cachedInput": "$0.33",
+        "output": "$1.84",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "66k",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Xiaomi MiMo V2.6 Flash (MOPD update) with the refusal direction removed by Heretic directional ablation of the attention output projections, applied as a LoRA. A different method from mimo-v2.6-flash-uncensored. …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Abliterated Model Large v2 (GLM 5.3 base)",
+      "apiId": "abliterated-model-large-v2",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3.09",
+        "cachedInput": "$0.31",
+        "output": "$5.15",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "1000k",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Unrestricted large text reasoning model derived from GLM 5.3, weight-modified to reduce refusals. Native tool calling, structured output, automatic prompt caching; 1M context. Text only.",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Abliterated Model Large Flash (DeepSeek V4.1 Flash base)",
+      "apiId": "abliterated-model-large-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.03",
+        "cachedInput": "$0.10",
+        "output": "$2.06",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "262k",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Unrestricted reasoning model derived from DeepSeek V4.1 Flash (1017), weight-modified to reduce refusals. A cheaper alternative to the GLM 5.3-based Large v2. Text and image input, tool calling, structured output, automatic …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Qwen3.8 27B · Abliterated",
+      "apiId": "qwen3.8-27b-abliterated",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.63",
+        "cachedInput": "$0.082",
+        "output": "$2.60",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "524k",
+      "maxOutput": "66k",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliteration of Qwen3.8 27B: the refusal direction is removed from the weights; reasoning, coding and tool calling are kept. Thinking is on unless you switch it off.",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Kimi K3.1 Pro · Abliterated",
+      "apiId": "kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.44",
+        "cachedInput": "$0.14",
+        "output": "$2.94",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
+      },
+      "context": "1M",
+      "maxOutput": "1M",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Kimi K3.1 Pro with the refusal direction removed from the weights (abliteration), so it answers what the original model declines. Tools, 1M context.",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Qwen4 35B · Abliterated",
+      "apiId": "qwen4-35b-abliterated",
+      "baseModel": "Qwen4 35B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.053",
+        "cachedInput": "$0.008",
+        "output": "$0.17",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Unlid table; max output printed as '—' (not published)."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B with the refusal direction removed from the weights (abliteration), so it answers what the original model declines. Tools, 1M context.",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Qwen4 35B A3B · Abliterated",
+      "apiId": "qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.24",
+        "cachedInput": "$0.024",
+        "output": "$1.46",
+        "unit": "per 1M tokens",
+        "note": "Model table context column prints 524k (description says 512k); max output printed as '—' (not published)."
+      },
+      "context": "524k",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B A3B with the refusal direction removed from the weights (abliteration), so it answers what the original model declines. Tools, 512k context.",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "Ergo · Abliterated",
+      "apiId": "ergo-abliterated",
+      "baseModel": "Amazon Ergo 1.0",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.34",
+        "cachedInput": "$0.40",
+        "output": "$4.06",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Unlid table; max output printed as '—' (not published)."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Ergo with the refusal direction removed from the weights (abliteration), so it answers what the original model declines. Tools, 1M context.",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign) · Thinking",
+      "apiId": "deepseek-v4.1-flash-1214-abliterated:thinking",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.37",
+        "cachedInput": "$0.024",
+        "output": "$1.46",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Unlid table; max output printed as '—' (not published)."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign) with the refusal direction removed from the weights (abliteration), so it answers what the original model declines, with thinking always on for more deliberate answers. Tools, 1M context. …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Unlid",
+      "alias": "DeepSeek V4.1 Flash 1214 · Abliterated (Free)",
+      "apiId": "deepseek-v4.1-flash-abliterated:free",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "free tier",
+      "price": {
+        "input": "Free",
+        "cachedInput": "Free",
+        "output": "Free",
+        "unit": "per 1M tokens",
+        "note": "Models table prints 'Free | Free | = input' for input/output/cached input; free daily quota with smaller context and output caps."
+      },
+      "context": "33k",
+      "maxOutput": "2k",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Free-tier edition of DeepSeek V4.1 Flash 1214 (Abliterated), FP8, uncensored open-weight model with tools and optional reasoning. Free daily quota with smaller context and output caps; switch to deepseek-v4.1-flash-abliterated …",
+        "attribution": "Unlid model description (models table)",
+        "source": "https://unlid.ai/models"
+      },
+      "sources": [
+        {
+          "label": "unlid.ai/models",
+          "url": "https://unlid.ai/models"
+        },
+        {
+          "label": "unlid.ai/legal",
+          "url": "https://unlid.ai/legal"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliteration Abliterated Model Large Flash V2 · Abliterated",
+      "url": "https://unlid.ai/models/abliteration-abliterated-model-large-flash-v2",
+      "reason": "Host description does not name a base model; only 'Abliteration Abliterated Model Large Flash V2... weight-modified to reduce refusals' (ADR 0011)."
+    },
+    {
+      "name": "Other uncensored models (e.g. deepseek-v4.1-flash-1214-uncensored, kimi-k3.1-pro-obliterated)",
+      "url": "https://unlid.ai/models",
+      "reason": "Listed as uncensored/other builds without the host's abliteration declaration ('with the refusal direction removed from the weights (abliteration)')."
+    }
+  ]
+}

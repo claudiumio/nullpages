@@ -1,0 +1,78 @@
+{
+  "host": {
+    "id": "kitani",
+    "name": "Kitani",
+    "operator": "Kitani, Inc.",
+    "website": "https://kitani.ai",
+    "pricingUrl": "https://kitani.ai/docs/free-tier",
+    "termsUrl": "https://kitani.ai/terms",
+    "modelsUrl": "https://api.kitani.ai/v1/models"
+  },
+  "listings": [
+    {
+      "host": "Kitani",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen/qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "Free tier",
+        "unit": "per token",
+        "note": "Free tier: 200 requests per account per UTC day and 20 per minute; 32,768 input tokens and up to 4,096 output tokens per request; email-verified account, no card required; free traffic uses available capacity after paid traffic. Model's published context is 1,048,576 tokens. Paid rate: $0.20 input / $1.20 output per 1M tokens. Free models listed: qwen/qwen4-35b-a3b, qwen/qwen4-35b-a3b-uncensored, qwen/qwen4-35b-a3b-abliterated, qwen/qwen3.8-27b-uncensored."
+      },
+      "context": "32,768",
+      "maxOutput": "4,096",
+      "capabilities": [
+        "chat",
+        "coding",
+        "tool use",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated (refusal-removed) edit of Qwen4 35B A3B (35B mixture-of-experts, 3B active) by slugger2333, native FP8, served by Kitani subnet miners.",
+        "attribution": "Kitani model catalog (api.kitani.ai/v1/models)",
+        "source": "https://api.kitani.ai/v1/models"
+      },
+      "sources": [
+        {
+          "label": "kitani.ai/docs/free-tier",
+          "url": "https://kitani.ai/docs/free-tier"
+        },
+        {
+          "label": "api.kitani.ai/v1/models",
+          "url": "https://api.kitani.ai/v1/models"
+        },
+        {
+          "label": "kitani.ai/terms",
+          "url": "https://kitani.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "qwen/qwen4-35b-a3b-uncensored",
+      "url": "https://api.kitani.ai/v1/models",
+      "reason": "Free model but described as an uncensored edit; no abliteration declared"
+    },
+    {
+      "name": "qwen/qwen3.8-27b-uncensored",
+      "url": "https://api.kitani.ai/v1/models",
+      "reason": "Free model but described as uncensored; no abliteration declared"
+    },
+    {
+      "name": "mlabonne/NeuralDaredevil-8B-abliterated",
+      "url": "https://api.kitani.ai/v1/models",
+      "reason": "Abliterated and in catalog, but paid only (not in the free model list)"
+    },
+    {
+      "name": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+      "url": "https://api.kitani.ai/v1/models",
+      "reason": "Abliterated and in catalog, but paid only (not in the free model list)"
+    }
+  ]
+}

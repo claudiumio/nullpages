@@ -1,0 +1,522 @@
+{
+  "host": {
+    "id": "unbottled",
+    "name": "unbottled.ai",
+    "website": "https://unbottled.ai",
+    "pricingUrl": "https://unbottled.ai/en-GLOBAL/subscription/overview",
+    "modelsUrl": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+  },
+  "listings": [
+    {
+      "host": "unbottled.ai",
+      "alias": "Abliterated Large Flash v2",
+      "apiId": "abliterated-large-flash-v2",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.70",
+        "output": "$3.40",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2",
+          "url": "https://unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Abliterated Large Flash v2",
+      "apiId": "abliterated-large-flash-v2",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2",
+          "url": "https://unbottled.ai/en-GLOBAL/models/abliterated-large-flash-v2"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
+      "apiId": "qwen4-35b-a3b-dealignai",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.085",
+        "output": "$0.27",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai",
+          "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
+      "apiId": "qwen4-35b-a3b-dealignai",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai",
+          "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Qwen4 Abliterated (RouterHub)",
+      "apiId": "qwen4-abliterated-routerhub",
+      "baseModel": "Qwen4",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.42",
+        "output": "$2.55",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/qwen4-abliterated-routerhub"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/qwen4-abliterated-routerhub",
+          "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-abliterated-routerhub"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Qwen4 Abliterated (RouterHub)",
+      "apiId": "qwen4-abliterated-routerhub",
+      "baseModel": "Qwen4",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/qwen4-abliterated-routerhub"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/qwen4-abliterated-routerhub",
+          "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-abliterated-routerhub"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Qwen 3.8 27B Abliterated (Heabsy)",
+      "apiId": "qwen3.8-27b-abliterated-heabsy",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.70",
+        "output": "$5.09",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/qwen3-8-27b-abliterated-heabsy"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/qwen3-8-27b-abliterated-heabsy",
+          "url": "https://unbottled.ai/en-GLOBAL/models/qwen3-8-27b-abliterated-heabsy"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "Qwen 3.8 27B Abliterated (Heabsy)",
+      "apiId": "qwen3.8-27b-abliterated-heabsy",
+      "baseModel": "Qwen3.8 27B",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/qwen3-8-27b-abliterated-heabsy"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/qwen3-8-27b-abliterated-heabsy",
+          "url": "https://unbottled.ai/en-GLOBAL/models/qwen3-8-27b-abliterated-heabsy"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "DeepSeek V4.1 Flash Abliterated CSF",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated-csf",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.53",
+        "output": "$1.78",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf",
+          "url": "https://unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "DeepSeek V4.1 Flash Abliterated CSF",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated-csf",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf",
+          "url": "https://unbottled.ai/en-GLOBAL/models/deepseek-v4-1-flash-1017-abliterated-csf"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "MiMo V2.6 Flash Abliterated",
+      "apiId": "mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.85",
+        "output": "$2.55",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/mimo-v2-6-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/mimo-v2-6-flash-abliterated",
+          "url": "https://unbottled.ai/en-GLOBAL/models/mimo-v2-6-flash-abliterated"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "MiMo V2.6 Flash Abliterated",
+      "apiId": "mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/mimo-v2-6-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/mimo-v2-6-flash-abliterated",
+          "url": "https://unbottled.ai/en-GLOBAL/models/mimo-v2-6-flash-abliterated"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "GLM 5.3 Abliterated",
+      "apiId": "glm-5.3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.73",
+        "output": "$2.47",
+        "unit": "per 1M tokens",
+        "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/glm-5-3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/glm-5-3-abliterated",
+          "url": "https://unbottled.ai/en-GLOBAL/models/glm-5-3-abliterated"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "unbottled.ai",
+      "alias": "GLM 5.3 Abliterated",
+      "apiId": "glm-5.3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "subscription",
+      "plan": "Starter",
+      "price": {
+        "headline": "$8",
+        "unit": "/ month",
+        "note": "Starter $8/month: 800 credits/month (or $88/year). Plus $20/month: 2,050 credits/month (or $220/year). Pro $100/month: 10,500 credits/month (or $1,100/year). Ultra $200/month: 22,000 credits/month (or $2,200/year). Plans from $8 to $200 a month, up to 22,000 credits. All 163 models. One balance for all 163 models. API model page: 'Needs a paid account: any plan.'",
+        "promo": "Annual: Starter $88/year; Plus $220/year; Pro $1,100/year; Ultra $2,200/year."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The base model’s weights were modified to reduce refusals.",
+        "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+        "source": "https://unbottled.ai/en-GLOBAL/models/glm-5-3-abliterated"
+      },
+      "sources": [
+        {
+          "label": "unbottled.ai/en-GLOBAL/models/glm-5-3-abliterated",
+          "url": "https://unbottled.ai/en-GLOBAL/models/glm-5-3-abliterated"
+        },
+        {
+          "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+          "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliterated Model (Abliteration AI)",
+      "url": "https://unbottled.ai/en-GLOBAL/models/abliterated-model",
+      "reason": "base model not stated on Unbottled listing"
+    },
+    {
+      "name": "Many 'Uncensored' models",
+      "url": "https://unbottled.ai/en-GLOBAL/subscription/overview",
+      "reason": "listed under Uncensored/Open without abliteration declaration; only models explicitly named/tagged Abliterated (and Abliteration.ai provider) are included"
+    }
+  ]
+}

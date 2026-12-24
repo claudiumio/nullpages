@@ -1,0 +1,220 @@
+{
+  "host": {
+    "id": "abliterator",
+    "name": "Abliterator",
+    "operator": "Logits Inc.",
+    "website": "https://abliterator.ai",
+    "pricingUrl": "https://abliterator.ai/pricing",
+    "termsUrl": "https://abliterator.ai/terms",
+    "modelsUrl": "https://abliterator.ai/models",
+    "country": "United States",
+    "modelsEndpoint": "https://abliterator.ai/v1/models"
+  },
+  "listings": [
+    {
+      "host": "Abliterator",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$4",
+        "cachedInput": "$0.40",
+        "output": "$15",
+        "unit": "per 1M tokens",
+        "note": "Pricing page prints '$4 in · $0.40 cached · $15 out'. Effective table shows $4.00 / $0.40 / $15.00 list."
+      },
+      "context": "1M",
+      "maxOutput": "256K",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Open-weight frontier models with the refusal direction removed from their weights. Same context, same image input, same reasoning, far fewer refusals. Every model we serve is abliterated; there are no standard versions to mix …",
+        "attribution": "Abliterator models page",
+        "source": "https://abliterator.ai/models"
+      },
+      "sources": [
+        {
+          "label": "abliterator.ai/models",
+          "url": "https://abliterator.ai/models"
+        },
+        {
+          "label": "abliterator.ai/pricing",
+          "url": "https://abliterator.ai/pricing"
+        },
+        {
+          "label": "abliterator.ai/docs",
+          "url": "https://abliterator.ai/docs"
+        },
+        {
+          "label": "abliterator.ai/v1/models",
+          "url": "https://abliterator.ai/v1/models"
+        },
+        {
+          "label": "abliterator.ai/terms",
+          "url": "https://abliterator.ai/terms"
+        },
+        {
+          "label": "huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated",
+          "url": "https://huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credit · no subscription needed · credit never expires · optional monthly plans (Developer $20/month, Pro $50/month, Scale $200/month, Scale+ $500/month) cut the per-token price",
+      "caveat": "Same release as the Logits listing: Abliterator's terms are an agreement with Logits Inc. and its model page points to the same logitshq/Kimi-K3.1-Pro-Abliterated model card. Two hosts, one release. Monthly plans and the Scale/Scale+ 20% Kimi deal are as printed on the pricing page and are not applied to the list price shown.",
+      "modalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
+      "host": "Abliterator",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.12",
+        "cachedInput": "$0.019",
+        "output": "$0.45",
+        "unit": "per 1M tokens",
+        "note": "Models page: 'based on DeepSeek V4.1 Flash 1214 (2026-12-14 snapshot)'. Pricing page prints '$0.12 in · $0.019 cached · $0.45 out'."
+      },
+      "context": "1M",
+      "maxOutput": "384K",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Open-weight frontier models with the refusal direction removed from their weights. Same context, same image input, same reasoning, far fewer refusals. Every model we serve is abliterated; there are no standard versions to mix …",
+        "attribution": "Abliterator models page",
+        "source": "https://abliterator.ai/models"
+      },
+      "sources": [
+        {
+          "label": "abliterator.ai/models",
+          "url": "https://abliterator.ai/models"
+        },
+        {
+          "label": "abliterator.ai/pricing",
+          "url": "https://abliterator.ai/pricing"
+        },
+        {
+          "label": "abliterator.ai/docs",
+          "url": "https://abliterator.ai/docs"
+        },
+        {
+          "label": "abliterator.ai/v1/models",
+          "url": "https://abliterator.ai/v1/models"
+        },
+        {
+          "label": "abliterator.ai/terms",
+          "url": "https://abliterator.ai/terms"
+        },
+        {
+          "label": "huggingface.co/logitshq/DeepSeek-V4.1-Flash-Abliterated",
+          "url": "https://huggingface.co/logitshq/DeepSeek-V4.1-Flash-Abliterated"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credit · no subscription needed · credit never expires · optional monthly plans (Developer $20/month, Pro $50/month, Scale $200/month, Scale+ $500/month) cut the per-token price",
+      "caveat": "Same release as the Logits listing: Abliterator's terms are an agreement with Logits Inc. and its model page points to the same logitshq/DeepSeek-V4.1-Flash-Abliterated model card. Two hosts, one release. Monthly plans are as printed on the pricing page and are not applied to the list price shown.",
+      "modalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
+      "host": "Abliterator",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "subscription",
+      "plan": "Developer",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Developer $20/month: $30 credit a month (1.5x until Dec 31), 2.5% off usage, 120 requests a minute, 8 requests at once. Pro $50/month: $90 credit a month (1.8x until Dec 31), 5% off usage, 300 requests a minute, 16 requests at once. Scale $200/month: $400 credit a month (2x until Dec 31), 10% off usage, 600 requests a minute, 32 requests at once. Scale+ $500/month: $1,000 credit a month (2x until Dec 31), 15% off usage, 1,200 requests a minute, 48 requests at once. Plan credit expires when the month you paid for ends; usage beyond it comes from prepaid credit. Prepaid credit never expires.",
+        "promo": "Christmas deal: up to 2x plan credit until Dec 31; 20% off Kimi on Scale and Scale+ (monthly credit expires at end of billing period)."
+      },
+      "context": "1M",
+      "maxOutput": "256K",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Open-weight frontier models with the refusal direction removed from their weights. Same context, same image input, same reasoning, far fewer refusals. Every model we serve is abliterated; there are no standard versions to mix …",
+        "attribution": "Abliterator models page",
+        "source": "https://abliterator.ai/models"
+      },
+      "sources": [
+        {
+          "label": "abliterator.ai/models",
+          "url": "https://abliterator.ai/models"
+        },
+        {
+          "label": "abliterator.ai/pricing",
+          "url": "https://abliterator.ai/pricing"
+        },
+        {
+          "label": "abliterator.ai/terms",
+          "url": "https://abliterator.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Abliterator",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Developer",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "Developer $20/month: $30 credit a month (1.5x until Dec 31), 2.5% off usage, 120 requests a minute, 8 requests at once. Pro $50/month: $90 credit a month (1.8x until Dec 31), 5% off usage, 300 requests a minute, 16 requests at once. Scale $200/month: $400 credit a month (2x until Dec 31), 10% off usage, 600 requests a minute, 32 requests at once. Scale+ $500/month: $1,000 credit a month (2x until Dec 31), 15% off usage, 1,200 requests a minute, 48 requests at once. Plan credit expires when the month you paid for ends; usage beyond it comes from prepaid credit. Prepaid credit never expires.",
+        "promo": "Christmas deal: up to 2x plan credit until Dec 31; 20% off Kimi on Scale and Scale+ (monthly credit expires at end of billing period)."
+      },
+      "context": "1M",
+      "maxOutput": "384K",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Open-weight frontier models with the refusal direction removed from their weights. Same context, same image input, same reasoning, far fewer refusals. Every model we serve is abliterated; there are no standard versions to mix …",
+        "attribution": "Abliterator models page",
+        "source": "https://abliterator.ai/models"
+      },
+      "sources": [
+        {
+          "label": "abliterator.ai/models",
+          "url": "https://abliterator.ai/models"
+        },
+        {
+          "label": "abliterator.ai/pricing",
+          "url": "https://abliterator.ai/pricing"
+        },
+        {
+          "label": "abliterator.ai/terms",
+          "url": "https://abliterator.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": []
+}

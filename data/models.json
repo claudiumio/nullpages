@@ -1,0 +1,3335 @@
+{
+  "models": [
+    {
+      "baseModel": "Amazon Ergo",
+      "size": "1.1T total, 55B active",
+      "context": "1,048,576",
+      "license": "Amazon Ergo Open Weight License",
+      "hfRepos": [
+        {
+          "repo": "mrfakename/Ergo-Abliterated",
+          "url": "https://huggingface.co/mrfakename/Ergo-Abliterated",
+          "downloads": 23858,
+          "likes": 49,
+          "note": "mrfakename abliterated release of Amazon Ergo; model card reports refusal and drift evals"
+        },
+        {
+          "repo": "ClegLeg/Ergo-Abliterated",
+          "url": "https://huggingface.co/ClegLeg/Ergo-Abliterated",
+          "downloads": 492,
+          "likes": 0,
+          "note": "abliterated weights of Amazon Ergo"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "size": "552B backbone; 8B active prefill / 16B active decode",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "logitshq/DeepSeek-V4.1-Flash-Abliterated",
+          "url": "https://huggingface.co/logitshq/DeepSeek-V4.1-Flash-Abliterated",
+          "downloads": 0,
+          "likes": 3,
+          "note": "Logits abliterated release; model card says open weights and hosted API"
+        },
+        {
+          "repo": "mrfakename/DeepSeek-V4.1-Flash-1214-abliterated",
+          "url": "https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1214-abliterated",
+          "downloads": 8370,
+          "likes": 32,
+          "note": "mrfakename abliterated release of DeepSeek V4.1 Flash 1214 (HF Jobs compute)"
+        },
+        {
+          "repo": "orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+          "downloads": 7279,
+          "likes": 77,
+          "note": "abliterated quantized build of DeepSeek V4.1 Flash 1214"
+        },
+        {
+          "repo": "disillusioned/DeepSeek-V4.1-Flash-1214-abliterated-Basalt-128G",
+          "url": "https://huggingface.co/disillusioned/DeepSeek-V4.1-Flash-1214-abliterated-Basalt-128G",
+          "downloads": 78487,
+          "likes": 5,
+          "note": "abliterated quantized build of DeepSeek V4.1 Flash 1214"
+        },
+        {
+          "repo": "yetalabs/DeepSeek-V4.1-Flash-1214-Abliterated-v2",
+          "url": "https://huggingface.co/yetalabs/DeepSeek-V4.1-Flash-1214-Abliterated-v2",
+          "downloads": 342,
+          "likes": 7,
+          "note": "abliterated weights of DeepSeek V4.1 Flash 1214"
+        },
+        {
+          "repo": "audnai/DeepSeek-V4.1-Flash-1214-abliterated",
+          "url": "https://huggingface.co/audnai/DeepSeek-V4.1-Flash-1214-abliterated",
+          "downloads": 75,
+          "likes": 9,
+          "note": "abliterated weights of DeepSeek V4.1 Flash 1214"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "NotHoly public models API (host listing evidence)",
+          "url": "https://api.notholy.com/v1/models"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "size": "552B backbone; 8B active prefill / 16B active decode",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+          "downloads": 316477,
+          "likes": 349,
+          "note": "huihui-ai abliterated quantized build of DeepSeek V4.1 Flash 1017"
+        },
+        {
+          "repo": "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+          "downloads": 192668,
+          "likes": 671,
+          "note": "abliterated quantized build of DeepSeek V4.1 Flash 1017"
+        },
+        {
+          "repo": "mrfakename/DeepSeek-V4.1-Flash-1017-abliterated",
+          "url": "https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1017-abliterated",
+          "downloads": 20835,
+          "likes": 80,
+          "note": "mrfakename abliterated release of DeepSeek V4.1 Flash 1017 (HF Jobs compute)"
+        },
+        {
+          "repo": "drowzeys/keys-DeepSeek-V4.1-Flash-1017-Abliterated",
+          "url": "https://huggingface.co/drowzeys/keys-DeepSeek-V4.1-Flash-1017-Abliterated",
+          "downloads": 0,
+          "likes": 181,
+          "note": "abliterated weights of DeepSeek V4.1 Flash 1017"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "NotHoly public models API (host listing evidence)",
+          "url": "https://api.notholy.com/v1/models"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek V4.1 Flash",
+      "size": "552B backbone; 8B active prefill / 16B active decode",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "s-zaizen/DeepSeek-V4.1-Flash-Abliterated",
+          "url": "https://huggingface.co/s-zaizen/DeepSeek-V4.1-Flash-Abliterated",
+          "downloads": 1041,
+          "likes": 55,
+          "note": "abliterated weights of DeepSeek V4.1 Flash"
+        },
+        {
+          "repo": "drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed",
+          "url": "https://huggingface.co/drowzeys/DeepSeek-V4.1-Flash-Abliterated-Cybersecurity-Unleashed",
+          "downloads": 0,
+          "likes": 297,
+          "note": "abliterated weights of DeepSeek V4.1 Flash"
+        },
+        {
+          "repo": "distributedcognition/DeepSeek-V4.1-Flash-abliterated",
+          "url": "https://huggingface.co/distributedcognition/DeepSeek-V4.1-Flash-abliterated",
+          "downloads": 47,
+          "likes": 23,
+          "note": "abliterated weights of DeepSeek V4.1 Flash"
+        },
+        {
+          "repo": "dealignai/DeepSeek-V4.1-Flash-ABLITERATED-FP8",
+          "url": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-ABLITERATED-FP8",
+          "downloads": 0,
+          "likes": 8,
+          "note": "abliterated weights of DeepSeek V4.1 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-V4.1-Flash",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "NotHoly public models API (host listing evidence)",
+          "url": "https://api.notholy.com/v1/models"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek V4 Flash",
+      "size": "284B total, 13B active",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+          "downloads": 1024438,
+          "likes": 190,
+          "note": "huihui-ai abliterated quantized build of DeepSeek V4 Flash"
+        },
+        {
+          "repo": "cyberneurova/CyberNeurova-DeepSeek-V4-Flash-abliterated-GGUF",
+          "url": "https://huggingface.co/cyberneurova/CyberNeurova-DeepSeek-V4-Flash-abliterated-GGUF",
+          "downloads": 35651,
+          "likes": 62,
+          "note": "abliterated quantized build of DeepSeek V4 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-V4-Flash",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek V4 Flash 0731",
+      "size": "284B total, 13B active",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF",
+          "downloads": 384802,
+          "likes": 255,
+          "note": "huihui-ai abliterated quantized build of DeepSeek V4 Flash 0731"
+        },
+        {
+          "repo": "prem-research/DeepSeek-V4-Flash-0731-abliterated",
+          "url": "https://huggingface.co/prem-research/DeepSeek-V4-Flash-0731-abliterated",
+          "downloads": 118986,
+          "likes": 12,
+          "note": "abliterated weights of DeepSeek V4 Flash 0731"
+        },
+        {
+          "repo": "drowzeys/keys-DeepSeekV4-Flash-GA-0731-Dspark-Abliterated-Anchored-Tensors",
+          "url": "https://huggingface.co/drowzeys/keys-DeepSeekV4-Flash-GA-0731-Dspark-Abliterated-Anchored-Tensors",
+          "downloads": 112,
+          "likes": 129,
+          "note": "abliterated weights of DeepSeek V4 Flash 0731"
+        },
+        {
+          "repo": "Jiunsong/SuperDeepseek-V4-Flash-abliterated-MQ-2xDGX",
+          "url": "https://huggingface.co/Jiunsong/SuperDeepseek-V4-Flash-abliterated-MQ-2xDGX",
+          "downloads": 1343,
+          "likes": 82,
+          "note": "abliterated weights of DeepSeek V4 Flash 0731"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-V4-Flash-0731",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "GLM-5.3",
+      "size": "753B total",
+      "context": "1,048,576",
+      "license": "GLM-5.3 License",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-GLM-5.3-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF",
+          "downloads": 73393,
+          "likes": 106,
+          "note": "huihui-ai abliterated GGUF; model card says ablation was done directly on llama.cpp GGUF"
+        },
+        {
+          "repo": "audnai/penclaw-GLM-5.3-abliterated",
+          "url": "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated",
+          "downloads": 1137,
+          "likes": 625,
+          "note": "abliterated weights of GLM-5.3"
+        },
+        {
+          "repo": "logitshq/GLM-5.3-Abliterated",
+          "url": "https://huggingface.co/logitshq/GLM-5.3-Abliterated",
+          "downloads": 0,
+          "likes": 1,
+          "note": "Logits abliterated model card; model card says weights not released and not served"
+        },
+        {
+          "repo": "drowzeys/keys-GLM-5.3-EXL3-Abliterated",
+          "url": "https://huggingface.co/drowzeys/keys-GLM-5.3-EXL3-Abliterated",
+          "downloads": 22,
+          "likes": 22,
+          "note": "abliterated weights of GLM-5.3"
+        },
+        {
+          "repo": "msuiche/GLM-5.3-abliterated-cyber-GLP-77",
+          "url": "https://huggingface.co/msuiche/GLM-5.3-abliterated-cyber-GLP-77",
+          "downloads": 215,
+          "likes": 16,
+          "note": "abliterated weights of GLM-5.3"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: zai-org/GLM-5.3",
+          "url": "https://huggingface.co/zai-org/GLM-5.3"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "NotHoly public models API (host listing evidence)",
+          "url": "https://api.notholy.com/v1/models"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "GLM-5.3 Flash",
+      "size": "320B total, 18B active",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+          "downloads": 503159,
+          "likes": 559,
+          "note": "huihui-ai abliterated quantized build of GLM-5.3 Flash"
+        },
+        {
+          "repo": "mrfakename/GLM-5.3-Flash-abliterated",
+          "url": "https://huggingface.co/mrfakename/GLM-5.3-Flash-abliterated",
+          "downloads": 3379,
+          "likes": 10,
+          "note": "mrfakename abliterated release of GLM-5.3 Flash (HF Jobs compute)"
+        },
+        {
+          "repo": "marcorez8/GLM-5.3-Flash-Abliterated-Heretic-V2-UD-IQ4_XS",
+          "url": "https://huggingface.co/marcorez8/GLM-5.3-Flash-Abliterated-Heretic-V2-UD-IQ4_XS",
+          "downloads": 2012,
+          "likes": 21,
+          "note": "Heretic abliterated weights of GLM-5.3 Flash"
+        },
+        {
+          "repo": "dealignai/GLM-5.3-Flash-ABLITERATED-NVFP4",
+          "url": "https://huggingface.co/dealignai/GLM-5.3-Flash-ABLITERATED-NVFP4",
+          "downloads": 41,
+          "likes": 18,
+          "note": "abliterated quantized build of GLM-5.3 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: zai-org/GLM-5.3-Flash",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "GLM-5.2",
+      "size": "753B total",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-GLM-5.2-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.2-abliterated-GGUF",
+          "downloads": 13556,
+          "likes": 364,
+          "note": "huihui-ai abliterated quantized build of GLM-5.2"
+        },
+        {
+          "repo": "Zapdev-Labs/GLM-5.2-ABLITERATED-NVFP4",
+          "url": "https://huggingface.co/Zapdev-Labs/GLM-5.2-ABLITERATED-NVFP4",
+          "downloads": 342,
+          "likes": 11,
+          "note": "abliterated quantized build of GLM-5.2"
+        },
+        {
+          "repo": "Zapdev-Labs/GLM-5.2-ABLITERATED-REAP-NU176-NVFP4",
+          "url": "https://huggingface.co/Zapdev-Labs/GLM-5.2-ABLITERATED-REAP-NU176-NVFP4",
+          "downloads": 319,
+          "likes": 6,
+          "note": "abliterated quantized build of GLM-5.2"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: zai-org/GLM-5.2",
+          "url": "https://huggingface.co/zai-org/GLM-5.2"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "GLM-4.7 Flash",
+      "size": "30B total, 3B active",
+      "context": "202,752",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-GLM-4.7-Flash-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-GLM-4.7-Flash-abliterated",
+          "downloads": 1079,
+          "likes": 103,
+          "note": "huihui-ai abliterated weights of GLM-4.7 Flash"
+        },
+        {
+          "repo": "mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-GLM-4.7-Flash-abliterated-GGUF",
+          "downloads": 30927,
+          "likes": 24,
+          "note": "abliterated quantized build of GLM-4.7 Flash"
+        },
+        {
+          "repo": "Olafangensan/GLM-4.7-Flash-heretic-GGUF",
+          "url": "https://huggingface.co/Olafangensan/GLM-4.7-Flash-heretic-GGUF",
+          "downloads": 6240,
+          "likes": 12,
+          "note": "Olafangensan Heretic abliterated GGUF; the same vendor model name is listed by Venice"
+        },
+        {
+          "repo": "DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF",
+          "url": "https://huggingface.co/DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF",
+          "downloads": 40069,
+          "likes": 457,
+          "note": "Heretic abliterated quantized build of GLM-4.7 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: zai-org/GLM-4.7-Flash",
+          "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Kimi K3.1 Pro",
+      "size": "2.8T total, 104B active",
+      "context": "1,048,576",
+      "license": "Kimi K3.1 Pro License",
+      "hfRepos": [
+        {
+          "repo": "logitshq/Kimi-K3.1-Pro-Abliterated",
+          "url": "https://huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated",
+          "downloads": 0,
+          "likes": 3,
+          "note": "Logits abliterated release; model card says open weights and hosted API"
+        },
+        {
+          "repo": "moeadham/Kimi-K3.1-Pro-abliterated",
+          "url": "https://huggingface.co/moeadham/Kimi-K3.1-Pro-abliterated",
+          "downloads": 2690,
+          "likes": 41,
+          "note": "single-direction abliterated weights; model card links code, data and full write-up"
+        },
+        {
+          "repo": "yetalabs/Kimi-K3.1-Pro-abliterated",
+          "url": "https://huggingface.co/yetalabs/Kimi-K3.1-Pro-abliterated",
+          "downloads": 1667,
+          "likes": 24,
+          "note": "YetaLabs abliterated weights; listed by hosts as YetaLabs abliterated"
+        },
+        {
+          "repo": "bboy3334/Kimi-K3.1-Pro-abliterated-IQ2_XXS-Q2_K-z820",
+          "url": "https://huggingface.co/bboy3334/Kimi-K3.1-Pro-abliterated-IQ2_XXS-Q2_K-z820",
+          "downloads": 23702,
+          "likes": 9,
+          "note": "abliterated weights of Kimi K3.1 Pro"
+        },
+        {
+          "repo": "tata5288/Kimi-K3.1-Pro-Abliterated-GGUF",
+          "url": "https://huggingface.co/tata5288/Kimi-K3.1-Pro-Abliterated-GGUF",
+          "downloads": 11923,
+          "likes": 9,
+          "note": "abliterated quantized build of Kimi K3.1 Pro"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: moonshotai/Kimi-K3.1-Pro",
+          "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "NotHoly public models API (host listing evidence)",
+          "url": "https://api.notholy.com/v1/models"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen4 35B",
+      "size": "35B total, 3B active (+20B n-gram embedding, 2B MTP)",
+      "context": "1,048,576",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "downloads": 9687257,
+          "likes": 1690,
+          "note": "top-downloaded Unsloth Dynamic GGUF built from abliterated Qwen4 35B weights"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+          "downloads": 3357623,
+          "likes": 775,
+          "note": "huihui-ai abliterated quantized build of Qwen4 35B"
+        },
+        {
+          "repo": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+          "downloads": 555044,
+          "likes": 1904,
+          "note": "abliterated quantized build of Qwen4 35B"
+        },
+        {
+          "repo": "synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+          "url": "https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF",
+          "downloads": 5421472,
+          "likes": 353,
+          "note": "high-traffic Heretic abliterated GGUF"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated",
+          "downloads": 7321,
+          "likes": 247,
+          "note": "huihui-ai abliterated weights of Qwen4 35B"
+        },
+        {
+          "repo": "orcarouter/Qwen4-35B-A3B-abliterated",
+          "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated",
+          "downloads": 3644,
+          "likes": 188,
+          "note": "orcarouter public abliterated weights of Qwen4 35B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "NotHoly public models API (host listing evidence)",
+          "url": "https://api.notholy.com/v1/models"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.8 27B",
+      "size": "27B",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+          "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+          "downloads": 5645404,
+          "likes": 1056,
+          "note": "double-refined abliterated GGUF built on an ARA abliteration of Qwen3.8 27B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+          "downloads": 5598529,
+          "likes": 2951,
+          "note": "huihui-ai abliterated quantized build of Qwen3.8 27B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+          "downloads": 110194,
+          "likes": 932,
+          "note": "huihui-ai abliterated weights of Qwen3.8 27B"
+        },
+        {
+          "repo": "Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF",
+          "url": "https://huggingface.co/Blackfrost-AI/Qwen3.8-27B-ABLITERATED-GGUF",
+          "downloads": 63185,
+          "likes": 263,
+          "note": "abliterated quantized build of Qwen3.8 27B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.8-27B",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.8 Flash Next",
+      "size": "125B total, 6B active (+51B n-gram embedding, 4B MTP)",
+      "context": "262,144",
+      "license": "Qwen Community License 1.0",
+      "hfRepos": [
+        {
+          "repo": "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+          "url": "https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF",
+          "downloads": 3421989,
+          "likes": 1132,
+          "note": "abliterated quantized build of Qwen3.8 Flash Next"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
+          "downloads": 1539693,
+          "likes": 387,
+          "note": "huihui-ai abliterated quantized build of Qwen3.8 Flash Next"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF",
+          "downloads": 179300,
+          "likes": 227,
+          "note": "huihui-ai abliterated quantized build of Qwen3.8 Flash Next"
+        },
+        {
+          "repo": "agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
+          "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF",
+          "downloads": 807912,
+          "likes": 112,
+          "note": "abliterated quantized build of Qwen3.8 Flash Next"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.8-Flash-Next",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.6 35B",
+      "size": "35B total, 3B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+          "downloads": 545417,
+          "likes": 183,
+          "note": "huihui-ai abliterated quantized build of Qwen3.6 35B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated",
+          "downloads": 2824,
+          "likes": 113,
+          "note": "huihui-ai abliterated weights of Qwen3.6 35B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.6-35B-A3B-abliterated-GGUF",
+          "downloads": 156745,
+          "likes": 18,
+          "note": "abliterated quantized build of Qwen3.6 35B"
+        },
+        {
+          "repo": "Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-GGUF",
+          "url": "https://huggingface.co/Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-GGUF",
+          "downloads": 27434,
+          "likes": 46,
+          "note": "Heretic abliterated quantized build of Qwen3.6 35B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.6-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.6 27B",
+      "size": "27B",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "shawnw3i/Huihui-Qwen3.6-27B-abliterated-AWQ-MTP",
+          "url": "https://huggingface.co/shawnw3i/Huihui-Qwen3.6-27B-abliterated-AWQ-MTP",
+          "downloads": 84198,
+          "likes": 13,
+          "note": "abliterated quantized build of Qwen3.6 27B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.6-27B-abliterated-MTP-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated-MTP-GGUF",
+          "downloads": 10948,
+          "likes": 104,
+          "note": "huihui-ai abliterated quantized build of Qwen3.6 27B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.6-27B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated",
+          "downloads": 1872,
+          "likes": 76,
+          "note": "huihui-ai abliterated weights of Qwen3.6 27B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.6-27B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.6-27B-abliterated-GGUF",
+          "downloads": 20095,
+          "likes": 12,
+          "note": "abliterated quantized build of Qwen3.6 27B"
+        },
+        {
+          "repo": "Youssofal/Qwen3.6-27B-Abliterated-Heretic-Uncensored-GGUF",
+          "url": "https://huggingface.co/Youssofal/Qwen3.6-27B-Abliterated-Heretic-Uncensored-GGUF",
+          "downloads": 17778,
+          "likes": 31,
+          "note": "Heretic abliterated quantized build of Qwen3.6 27B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.6-27B",
+          "url": "https://huggingface.co/Qwen/Qwen3.6-27B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.5 35B",
+      "size": "35B total, 3B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated",
+          "downloads": 1437,
+          "likes": 425,
+          "note": "huihui-ai abliterated weights of Qwen3.5 35B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF",
+          "downloads": 81514,
+          "likes": 22,
+          "note": "abliterated quantized build of Qwen3.5 35B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-i1-GGUF",
+          "downloads": 41954,
+          "likes": 37,
+          "note": "abliterated quantized build of Qwen3.5 35B"
+        },
+        {
+          "repo": "HeYujie/Qwen3.5-35B-A3B-abliterated-GGUF",
+          "url": "https://huggingface.co/HeYujie/Qwen3.5-35B-A3B-abliterated-GGUF",
+          "downloads": 15710,
+          "likes": 12,
+          "note": "abliterated quantized build of Qwen3.5 35B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.5-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.5 9B",
+      "size": "9B",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+          "downloads": 11140,
+          "likes": 236,
+          "note": "huihui-ai abliterated weights of Qwen3.5 9B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF",
+          "downloads": 653889,
+          "likes": 165,
+          "note": "abliterated quantized build of Qwen3.5 9B"
+        },
+        {
+          "repo": "lukey03/Qwen3.5-9B-abliterated",
+          "url": "https://huggingface.co/lukey03/Qwen3.5-9B-abliterated",
+          "downloads": 1790,
+          "likes": 228,
+          "note": "abliterated weights of Qwen3.5 9B"
+        },
+        {
+          "repo": "lukey03/Qwen3.5-9B-abliterated-GGUF",
+          "url": "https://huggingface.co/lukey03/Qwen3.5-9B-abliterated-GGUF",
+          "downloads": 89625,
+          "likes": 140,
+          "note": "abliterated quantized build of Qwen3.5 9B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.5-9B",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-9B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.5 122B",
+      "size": "122B total, 10B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "Chompa1422/Qwen3.5-122B-A10B-abliterated",
+          "url": "https://huggingface.co/Chompa1422/Qwen3.5-122B-A10B-abliterated",
+          "downloads": 142,
+          "likes": 7,
+          "note": "abliterated weights of Qwen3.5 122B"
+        },
+        {
+          "repo": "mradermacher/Qwen3.5-122B-A10B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3.5-122B-A10B-abliterated-GGUF",
+          "downloads": 129039,
+          "likes": 2,
+          "note": "abliterated quantized build of Qwen3.5 122B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-122B-A10B-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-122B-A10B-abliterated-GGUF",
+          "downloads": 7491,
+          "likes": 36,
+          "note": "huihui-ai abliterated quantized build of Qwen3.5 122B"
+        },
+        {
+          "repo": "wangzhang/Qwen3.5-122B-A10B-abliterix",
+          "url": "https://huggingface.co/wangzhang/Qwen3.5-122B-A10B-abliterix",
+          "downloads": 33,
+          "likes": 24,
+          "note": "abliterated weights of Qwen3.5 122B"
+        },
+        {
+          "repo": "Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF",
+          "url": "https://huggingface.co/Thaurock-z/Qwen3.5-122B-A10B-abliterated-GGUF",
+          "downloads": 153932,
+          "likes": 2,
+          "note": "abliterated quantized build of Qwen3.5 122B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.5-122B-A10B",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 30B 2507",
+      "size": "30.5B total, 3.3B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
+          "downloads": 2568,
+          "likes": 42,
+          "note": "huihui-ai abliterated weights of Qwen3 30B 2507"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF",
+          "downloads": 122340,
+          "likes": 42,
+          "note": "abliterated quantized build of Qwen3 30B 2507"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-i1-GGUF",
+          "downloads": 110444,
+          "likes": 14,
+          "note": "abliterated quantized build of Qwen3 30B 2507"
+        },
+        {
+          "repo": "YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4",
+          "url": "https://huggingface.co/YuYu1015/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-NVFP4",
+          "downloads": 88258,
+          "likes": 0,
+          "note": "abliterated quantized build of Qwen3 30B 2507"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-30B-A3B-Instruct-2507",
+          "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 Coder 30B",
+      "size": "30.5B total, 3.3B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated",
+          "downloads": 5311,
+          "likes": 111,
+          "note": "huihui-ai abliterated weights of Qwen3 Coder 30B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-GGUF",
+          "downloads": 153262,
+          "likes": 19,
+          "note": "abliterated quantized build of Qwen3 Coder 30B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-30B-A3B-Instruct-abliterated-i1-GGUF",
+          "downloads": 138394,
+          "likes": 238,
+          "note": "abliterated quantized build of Qwen3 Coder 30B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-Coder-30B-A3B-Instruct",
+          "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 Coder Next",
+      "size": "80B total, 3B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3-Coder-Next-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-Coder-Next-abliterated",
+          "downloads": 1377,
+          "likes": 78,
+          "note": "huihui-ai abliterated weights of Qwen3 Coder Next"
+        },
+        {
+          "repo": "bartowski/huihui-ai_Qwen3-Coder-Next-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/huihui-ai_Qwen3-Coder-Next-abliterated-GGUF",
+          "downloads": 156235,
+          "likes": 55,
+          "note": "abliterated quantized build of Qwen3 Coder Next"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-Next-abliterated-GGUF",
+          "downloads": 47527,
+          "likes": 4,
+          "note": "abliterated quantized build of Qwen3 Coder Next"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-Coder-Next-abliterated-i1-GGUF",
+          "downloads": 46998,
+          "likes": 5,
+          "note": "abliterated quantized build of Qwen3 Coder Next"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-Coder-Next",
+          "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 235B",
+      "size": "235B total, 22B active",
+      "context": "32,768",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "null-space/Qwen3-235B-A22B-abliterated",
+          "url": "https://huggingface.co/null-space/Qwen3-235B-A22B-abliterated",
+          "downloads": 186,
+          "likes": 9,
+          "note": "abliterated weights of Qwen3 235B"
+        },
+        {
+          "repo": "mradermacher/Qwen3-235B-A22B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-235B-A22B-abliterated-i1-GGUF",
+          "downloads": 235954,
+          "likes": 7,
+          "note": "abliterated quantized build of Qwen3 235B"
+        },
+        {
+          "repo": "mradermacher/Qwen3-235B-A22B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-235B-A22B-abliterated-GGUF",
+          "downloads": 24196,
+          "likes": 1,
+          "note": "abliterated quantized build of Qwen3 235B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-235B-A22B",
+          "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Gemma 4 26B A4B",
+      "size": "25.2B total, 3.8B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+          "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+          "downloads": 319834,
+          "likes": 234,
+          "note": "Heretic abliterated quantized build of Gemma 4 26B A4B"
+        },
+        {
+          "repo": "KaviarLabs/Gemma-4-26B-A4B-Chimera-X-Heretic-PRISM-DQ-I",
+          "url": "https://huggingface.co/KaviarLabs/Gemma-4-26B-A4B-Chimera-X-Heretic-PRISM-DQ-I",
+          "downloads": 378,
+          "likes": 2,
+          "note": "Chimera X Heretic derivative of Gemma 4 26B A4B; host Obscurify lists this variant as Gemma 4 26B A4B Chimera X"
+        },
+        {
+          "repo": "groxaxo/Huihui-gemma-4-26B-A4B-it-abliterated-GGUF",
+          "url": "https://huggingface.co/groxaxo/Huihui-gemma-4-26B-A4B-it-abliterated-GGUF",
+          "downloads": 68500,
+          "likes": 64,
+          "note": "abliterated quantized build of Gemma 4 26B A4B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-gemma-4-26B-A4B-it-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-26B-A4B-it-abliterated",
+          "downloads": 3791,
+          "likes": 76,
+          "note": "huihui-ai abliterated weights of Gemma 4 26B A4B"
+        },
+        {
+          "repo": "mradermacher/Huihui-gemma-4-26B-A4B-it-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-gemma-4-26B-A4B-it-abliterated-i1-GGUF",
+          "downloads": 42691,
+          "likes": 14,
+          "note": "abliterated quantized build of Gemma 4 26B A4B"
+        },
+        {
+          "repo": "mradermacher/Huihui-gemma-4-26B-A4B-it-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-gemma-4-26B-A4B-it-abliterated-GGUF",
+          "downloads": 29131,
+          "likes": 6,
+          "note": "abliterated quantized build of Gemma 4 26B A4B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: google/gemma-4-26B-A4B-it",
+          "url": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Gemma 4 31B",
+      "size": "30.7B",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "coder3101/gemma-4-31B-it-heretic",
+          "url": "https://huggingface.co/coder3101/gemma-4-31B-it-heretic",
+          "downloads": 2983,
+          "likes": 155,
+          "note": "Heretic v1.2.0 ARA decensored release of Gemma 4 31B; host AI Horde serves this repo"
+        },
+        {
+          "repo": "llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF",
+          "url": "https://huggingface.co/llmfan46/gemma-4-31B-it-uncensored-heretic-v1-GGUF",
+          "downloads": 185936,
+          "likes": 227,
+          "note": "Heretic abliterated quantized build of Gemma 4 31B"
+        },
+        {
+          "repo": "paperscarecrow/Gemma-4-31B-it-abliterated",
+          "url": "https://huggingface.co/paperscarecrow/Gemma-4-31B-it-abliterated",
+          "downloads": 6920,
+          "likes": 126,
+          "note": "abliterated weights of Gemma 4 31B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-gemma-4-31B-it-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated",
+          "downloads": 645,
+          "likes": 49,
+          "note": "huihui-ai abliterated weights of Gemma 4 31B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated-v2",
+          "downloads": 1835,
+          "likes": 48,
+          "note": "huihui-ai abliterated weights of Gemma 4 31B"
+        },
+        {
+          "repo": "LiconStudio/Gemma-4-31B-it-abliterated-GGUF",
+          "url": "https://huggingface.co/LiconStudio/Gemma-4-31B-it-abliterated-GGUF",
+          "downloads": 29639,
+          "likes": 17,
+          "note": "abliterated quantized build of Gemma 4 31B"
+        },
+        {
+          "repo": "mradermacher/Huihui-gemma-4-31B-it-abliterated-v2-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-gemma-4-31B-it-abliterated-v2-GGUF",
+          "downloads": 15743,
+          "likes": 4,
+          "note": "abliterated quantized build of Gemma 4 31B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: google/gemma-4-31B-it",
+          "url": "https://huggingface.co/google/gemma-4-31B-it"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Gemma 4 12B",
+      "size": "11.95B",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-gemma-4-12B-it-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-12B-it-abliterated",
+          "downloads": 3310,
+          "likes": 256,
+          "note": "huihui-ai abliterated weights of Gemma 4 12B"
+        },
+        {
+          "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+          "url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-K4-BF16",
+          "downloads": 87934,
+          "likes": 36,
+          "note": "abliterated quantized build of Gemma 4 12B"
+        },
+        {
+          "repo": "AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
+          "url": "https://huggingface.co/AEON-7/Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
+          "downloads": 89807,
+          "likes": 13,
+          "note": "abliterated quantized build of Gemma 4 12B"
+        },
+        {
+          "repo": "mradermacher/gemma-4-12B-it-abliterated-uncensored-GGUF",
+          "url": "https://huggingface.co/mradermacher/gemma-4-12B-it-abliterated-uncensored-GGUF",
+          "downloads": 39001,
+          "likes": 43,
+          "note": "abliterated quantized build of Gemma 4 12B"
+        },
+        {
+          "repo": "OpenYourMind/gemma-4-12B-it-abliterated-uncensored",
+          "url": "https://huggingface.co/OpenYourMind/gemma-4-12B-it-abliterated-uncensored",
+          "downloads": 459,
+          "likes": 86,
+          "note": "abliterated weights of Gemma 4 12B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: google/gemma-4-12B-it",
+          "url": "https://huggingface.co/google/gemma-4-12B-it"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Llama 3.2 3B",
+      "size": "3.21B",
+      "context": "131,072",
+      "license": "Llama 3.2 Community License",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Llama-3.2-3B-Instruct-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Llama-3.2-3B-Instruct-abliterated",
+          "downloads": 3757,
+          "likes": 111,
+          "note": "huihui-ai abliterated weights of Llama 3.2 3B"
+        },
+        {
+          "repo": "QuantFactory/Llama-3.2-3B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/QuantFactory/Llama-3.2-3B-Instruct-abliterated-GGUF",
+          "downloads": 13294,
+          "likes": 43,
+          "note": "abliterated quantized build of Llama 3.2 3B"
+        },
+        {
+          "repo": "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF",
+          "downloads": 8599,
+          "likes": 9,
+          "note": "abliterated quantized build of Llama 3.2 3B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-llama/Llama-3.2-3B-Instruct",
+          "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
+        },
+        {
+          "label": "Official Meta model card",
+          "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        },
+        {
+          "label": "models.dev public API snapshot (host listing evidence)",
+          "url": "https://models.dev/api.json"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Llama 3.1 8B",
+      "size": "8B",
+      "context": "131,072",
+      "license": "Llama 3.1 Community License",
+      "hfRepos": [
+        {
+          "repo": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+          "url": "https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated",
+          "downloads": 8463,
+          "likes": 230,
+          "note": "abliterated weights of Llama 3.1 8B"
+        },
+        {
+          "repo": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+          "downloads": 34391,
+          "likes": 254,
+          "note": "abliterated quantized build of Llama 3.1 8B"
+        },
+        {
+          "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
+          "downloads": 22849,
+          "likes": 26,
+          "note": "abliterated quantized build of Llama 3.1 8B"
+        },
+        {
+          "repo": "grimjim/Llama-3.1-8B-Instruct-abliterated_via_adapter",
+          "url": "https://huggingface.co/grimjim/Llama-3.1-8B-Instruct-abliterated_via_adapter",
+          "downloads": 130,
+          "likes": 35,
+          "note": "abliterated weights of Llama 3.1 8B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-llama/Llama-3.1-8B-Instruct",
+          "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+        },
+        {
+          "label": "Official Meta model card",
+          "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Mistral Small 4 119B",
+      "size": "119B total, 6.5B active",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "brutalai/mistral-small-4-119b-abliterated",
+          "url": "https://huggingface.co/brutalai/mistral-small-4-119b-abliterated",
+          "downloads": 351,
+          "likes": 1,
+          "note": "brutalai direct weight-edit abliteration; model card says no retraining and unchanged multimodal tower/embeddings"
+        },
+        {
+          "repo": "brutalai/mistral-small-4-119b-abliterated-GGUF",
+          "url": "https://huggingface.co/brutalai/mistral-small-4-119b-abliterated-GGUF",
+          "downloads": 6533,
+          "likes": 0,
+          "note": "brutalai GGUF quants of its abliterated Mistral Small 4"
+        },
+        {
+          "repo": "darkc0de/Mistral-Small-4-119B-2603-heretic",
+          "url": "https://huggingface.co/darkc0de/Mistral-Small-4-119B-2603-heretic",
+          "downloads": 236,
+          "likes": 7,
+          "note": "Heretic abliterated weights of Mistral Small 4 119B"
+        },
+        {
+          "repo": "Rioky/Mistral-Small-4-119B-2603-heretic-gguf",
+          "url": "https://huggingface.co/Rioky/Mistral-Small-4-119B-2603-heretic-gguf",
+          "downloads": 99137,
+          "likes": 1,
+          "note": "Heretic abliterated quantized build of Mistral Small 4 119B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: mistralai/Mistral-Small-4-119B-2603",
+          "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Mistral Nemo 12B",
+      "size": "12B",
+      "context": "131,072",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "natong19/Mistral-Nemo-Instruct-2407-abliterated",
+          "url": "https://huggingface.co/natong19/Mistral-Nemo-Instruct-2407-abliterated",
+          "downloads": 367,
+          "likes": 22,
+          "note": "abliterated weights of Mistral Nemo 12B"
+        },
+        {
+          "repo": "KebalBaguette/Mistral-Nemo-Instruct-2407-abliterated-AWQ",
+          "url": "https://huggingface.co/KebalBaguette/Mistral-Nemo-Instruct-2407-abliterated-AWQ",
+          "downloads": 61838,
+          "likes": 1,
+          "note": "abliterated quantized build of Mistral Nemo 12B"
+        },
+        {
+          "repo": "mradermacher/Mistral-Nemo-Instruct-2407-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Mistral-Nemo-Instruct-2407-abliterated-i1-GGUF",
+          "downloads": 13918,
+          "likes": 8,
+          "note": "abliterated quantized build of Mistral Nemo 12B"
+        },
+        {
+          "repo": "mradermacher/Mistral-Nemo-Instruct-2407-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Mistral-Nemo-Instruct-2407-abliterated-GGUF",
+          "downloads": 10240,
+          "likes": 4,
+          "note": "abliterated quantized build of Mistral Nemo 12B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: mistralai/Mistral-Nemo-Instruct-2407",
+          "url": "https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "gpt-oss 20B",
+      "size": "21B total, 3.6B active",
+      "context": "131,072",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated",
+          "downloads": 36206,
+          "likes": 233,
+          "note": "huihui-ai abliterated weights of gpt-oss 20B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated-v2",
+          "url": "https://huggingface.co/huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated-v2",
+          "downloads": 9136,
+          "likes": 49,
+          "note": "huihui-ai abliterated weights of gpt-oss 20B"
+        },
+        {
+          "repo": "DavidAU/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf",
+          "url": "https://huggingface.co/DavidAU/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf",
+          "downloads": 113548,
+          "likes": 585,
+          "note": "abliterated quantized build of gpt-oss 20B"
+        },
+        {
+          "repo": "bartowski/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-GGUF",
+          "downloads": 33580,
+          "likes": 46,
+          "note": "abliterated quantized build of gpt-oss 20B"
+        },
+        {
+          "repo": "wangzhang/gpt-oss-20b-abliterated",
+          "url": "https://huggingface.co/wangzhang/gpt-oss-20b-abliterated",
+          "downloads": 407,
+          "likes": 7,
+          "note": "abliterated weights of gpt-oss 20B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: openai/gpt-oss-20b",
+          "url": "https://huggingface.co/openai/gpt-oss-20b"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "gpt-oss 120B",
+      "size": "117B total, 5.1B active",
+      "context": "131,072",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "wangzhang/gpt-oss-120b-abliterated",
+          "url": "https://huggingface.co/wangzhang/gpt-oss-120b-abliterated",
+          "downloads": 266,
+          "likes": 11,
+          "note": "abliterated weights of gpt-oss 120B"
+        },
+        {
+          "repo": "mradermacher/gpt-oss-120b-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/gpt-oss-120b-abliterated-i1-GGUF",
+          "downloads": 242670,
+          "likes": 15,
+          "note": "abliterated quantized build of gpt-oss 120B"
+        },
+        {
+          "repo": "mradermacher/gpt-oss-120b-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/gpt-oss-120b-abliterated-GGUF",
+          "downloads": 78728,
+          "likes": 8,
+          "note": "abliterated quantized build of gpt-oss 120B"
+        },
+        {
+          "repo": "Userb1az/gpt-oss-120b-BF16-abliterated-GGUF",
+          "url": "https://huggingface.co/Userb1az/gpt-oss-120b-BF16-abliterated-GGUF",
+          "downloads": 52330,
+          "likes": 2,
+          "note": "abliterated quantized build of gpt-oss 120B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: openai/gpt-oss-120b",
+          "url": "https://huggingface.co/openai/gpt-oss-120b"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Muse Glimmer 1.5 30B",
+      "size": "29.6B including vision encoder",
+      "context": "1,048,576",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+          "url": "https://huggingface.co/mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+          "downloads": 129722,
+          "likes": 16,
+          "note": "abliterated quantized build of Muse Glimmer 1.5 30B"
+        },
+        {
+          "repo": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+          "url": "https://huggingface.co/synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+          "downloads": 83494,
+          "likes": 9,
+          "note": "Heretic abliterated quantized build of Muse Glimmer 1.5 30B"
+        },
+        {
+          "repo": "Abiray/Muse-Glimmer-1.5-30B-Uncensored-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/Abiray/Muse-Glimmer-1.5-30B-Uncensored-abliterated-i1-GGUF",
+          "downloads": 37293,
+          "likes": 14,
+          "note": "abliterated quantized build of Muse Glimmer 1.5 30B"
+        },
+        {
+          "repo": "mrfakename/Muse-Glimmer-1.5-30B-abliterated",
+          "url": "https://huggingface.co/mrfakename/Muse-Glimmer-1.5-30B-abliterated",
+          "downloads": 1958,
+          "likes": 15,
+          "note": "abliterated weights of Muse Glimmer 1.5 30B"
+        },
+        {
+          "repo": "orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+          "downloads": 1612,
+          "likes": 38,
+          "note": "abliterated quantized build of Muse Glimmer 1.5 30B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-models/Muse-Glimmer-1.5-30B",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Muse Glimmer 30B",
+      "size": "29.6B including vision encoder",
+      "context": "131,072",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "cvgro/Muse-Glimmer-30B-Abliterated-GGUF",
+          "url": "https://huggingface.co/cvgro/Muse-Glimmer-30B-Abliterated-GGUF",
+          "downloads": 37559,
+          "likes": 4,
+          "note": "abliterated quantized build of Muse Glimmer 30B"
+        },
+        {
+          "repo": "ThowiLabs/Muse-Glimmer-30B-Abliterated-Q4_K_M",
+          "url": "https://huggingface.co/ThowiLabs/Muse-Glimmer-30B-Abliterated-Q4_K_M",
+          "downloads": 6590,
+          "likes": 0,
+          "note": "abliterated weights of Muse Glimmer 30B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-models/Muse-Glimmer-30B",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Inkling 2 Mini",
+      "size": "26.4B total, 3.4B active (5.4B effective per token with looping)",
+      "context": "1,048,576",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated-GGUF",
+          "downloads": 209263,
+          "likes": 83,
+          "note": "huihui-ai abliterated quantized build of Inkling 2 Mini"
+        },
+        {
+          "repo": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+          "downloads": 54152,
+          "likes": 567,
+          "note": "abliterated quantized build of Inkling 2 Mini"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Inkling-2-Mini-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Inkling-2-Mini-abliterated",
+          "downloads": 1606,
+          "likes": 49,
+          "note": "huihui-ai abliterated weights of Inkling 2 Mini"
+        },
+        {
+          "repo": "orcarouter/Inkling-2-Mini-abliterated",
+          "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated",
+          "downloads": 1120,
+          "likes": 47,
+          "note": "abliterated weights of Inkling 2 Mini"
+        },
+        {
+          "repo": "SC117/Inkling-2-Mini-abliterated-Strata",
+          "url": "https://huggingface.co/SC117/Inkling-2-Mini-abliterated-Strata",
+          "downloads": 3795,
+          "likes": 80,
+          "note": "abliterated quantized build of Inkling 2 Mini"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "MiniMax M3.1 Flash",
+      "size": "~428B total, 23B active",
+      "context": "1,048,576",
+      "license": "MiniMax Community License",
+      "hfRepos": [
+        {
+          "repo": "lyber-ai/MiniMax-M3.1-Flash-ABLITERATED-NVFP4",
+          "url": "https://huggingface.co/lyber-ai/MiniMax-M3.1-Flash-ABLITERATED-NVFP4",
+          "downloads": 0,
+          "likes": 6,
+          "note": "abliterated quantized build of MiniMax M3.1 Flash"
+        },
+        {
+          "repo": "choppedgarlic/MiniMax-M3.1-Flash-abliterated-Q3-4",
+          "url": "https://huggingface.co/choppedgarlic/MiniMax-M3.1-Flash-abliterated-Q3-4",
+          "downloads": 37305,
+          "likes": 1,
+          "note": "abliterated quantized build of MiniMax M3.1 Flash"
+        },
+        {
+          "repo": "orcarouter/MiniMax-M3.1-Flash-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/MiniMax-M3.1-Flash-abliterated-GGUF",
+          "downloads": 11150,
+          "likes": 46,
+          "note": "abliterated quantized build of MiniMax M3.1 Flash"
+        },
+        {
+          "repo": "LucyAI886/MiniMax-M3.1-Flash-abliterated-GGUF",
+          "url": "https://huggingface.co/LucyAI886/MiniMax-M3.1-Flash-abliterated-GGUF",
+          "downloads": 5506,
+          "likes": 1,
+          "note": "abliterated quantized build of MiniMax M3.1 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: MiniMaxAI/MiniMax-M3.1-Flash",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Nemotron Cascade 3 30B",
+      "size": "31.6B total (~30B), 3B active",
+      "context": "1,048,576",
+      "license": "OpenMDW License 1.1",
+      "hfRepos": [
+        {
+          "repo": "synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF",
+          "url": "https://huggingface.co/synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF",
+          "downloads": 10203,
+          "likes": 5,
+          "note": "Heretic abliterated quantized build of Nemotron Cascade 3 30B"
+        },
+        {
+          "repo": "BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF",
+          "url": "https://huggingface.co/BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF",
+          "downloads": 4971,
+          "likes": 5,
+          "note": "abliterated quantized build of Nemotron Cascade 3 30B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Ling 3.2 Flash",
+      "size": "560B total, 25B active",
+      "context": "262,144",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "orcarouter/Ling-3.2-flash-abliterated",
+          "url": "https://huggingface.co/orcarouter/Ling-3.2-flash-abliterated",
+          "downloads": 74,
+          "likes": 9,
+          "note": "abliterated weights of Ling 3.2 Flash"
+        },
+        {
+          "repo": "orcarouter/Ling-3.2-flash-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Ling-3.2-flash-abliterated-GGUF",
+          "downloads": 6336,
+          "likes": 9,
+          "note": "abliterated quantized build of Ling 3.2 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: inclusionAI/Ling-3.2-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Mistral 5 Nano Preview",
+      "size": "95.2B total, 6.7B active",
+      "context": "1,048,576",
+      "license": "Mistral 5 Ecosystem Open Weight License",
+      "hfRepos": [
+        {
+          "repo": "synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF",
+          "url": "https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF",
+          "downloads": 87290,
+          "likes": 16,
+          "note": "Heretic abliterated quantized build of Mistral 5 Nano Preview"
+        },
+        {
+          "repo": "grokked-it/Mistral-5-Nano-95B-A7B-Preview-abliterated-GGUF",
+          "url": "https://huggingface.co/grokked-it/Mistral-5-Nano-95B-A7B-Preview-abliterated-GGUF",
+          "downloads": 29699,
+          "likes": 0,
+          "note": "abliterated quantized build of Mistral 5 Nano Preview"
+        },
+        {
+          "repo": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF",
+          "url": "https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF",
+          "downloads": 6241,
+          "likes": 2,
+          "note": "abliterated quantized build of Mistral 5 Nano Preview"
+        },
+        {
+          "repo": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-UD-Abliterated-GGUF",
+          "url": "https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-UD-Abliterated-GGUF",
+          "downloads": 11027,
+          "likes": 0,
+          "note": "abliterated quantized build of Mistral 5 Nano Preview"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "ERNIE 5.5 Flash",
+      "size": "280B total, 14B active",
+      "context": "1,048,576",
+      "license": "ERNIE 5.5 Flash Base Model License v1.0",
+      "hfRepos": [
+        {
+          "repo": "orcarouter/ERNIE-5.5-Flash-Base-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/ERNIE-5.5-Flash-Base-abliterated-GGUF",
+          "downloads": 1829,
+          "likes": 24,
+          "note": "abliterated quantized build of ERNIE 5.5 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: baidu/ERNIE-5.5-Flash-Base-BF16",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base-BF16"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "MiniCPM5 15B",
+      "size": "15B total, 2.5B active",
+      "context": "524,288",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+          "url": "https://huggingface.co/SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF",
+          "downloads": 5985,
+          "likes": 5,
+          "note": "abliterated quantized build of MiniCPM5 15B"
+        },
+        {
+          "repo": "master-is-six/MiniCPM5-15B-A2.5B-Uncensored-Abliterated-GGUF",
+          "url": "https://huggingface.co/master-is-six/MiniCPM5-15B-A2.5B-Uncensored-Abliterated-GGUF",
+          "downloads": 8847,
+          "likes": 0,
+          "note": "abliterated quantized build of MiniCPM5 15B"
+        },
+        {
+          "repo": "mradermacher/MiniCPM5-15B-A2.5B-Uncensored-Abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/MiniCPM5-15B-A2.5B-Uncensored-Abliterated-i1-GGUF",
+          "downloads": 7873,
+          "likes": 2,
+          "note": "abliterated quantized build of MiniCPM5 15B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: openbmb/MiniCPM5-15B-A2.5B",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "GigaChat4 37B",
+      "size": "37B total, 4B active",
+      "context": "1,048,576",
+      "license": "Noncommercial License 1.0",
+      "hfRepos": [
+        {
+          "repo": "skyzer4ever/GigaChat4-37B-A4B-abliterated-GGUF",
+          "url": "https://huggingface.co/skyzer4ever/GigaChat4-37B-A4B-abliterated-GGUF",
+          "downloads": 14453,
+          "likes": 14,
+          "note": "abliterated quantized build of GigaChat4 37B"
+        },
+        {
+          "repo": "orcarouter/GigaChat4-37B-A4B-abliterated",
+          "url": "https://huggingface.co/orcarouter/GigaChat4-37B-A4B-abliterated",
+          "downloads": 67,
+          "likes": 14,
+          "note": "abliterated weights of GigaChat4 37B"
+        },
+        {
+          "repo": "orcarouter/GigaChat4-37B-A4B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/GigaChat4-37B-A4B-abliterated-GGUF",
+          "downloads": 4344,
+          "likes": 13,
+          "note": "abliterated quantized build of GigaChat4 37B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: ai-sage/GigaChat4-37B-A4B-bf16",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B-bf16"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Ripple 65B Preview",
+      "size": "65B dense",
+      "context": "1,048,576",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "orcarouter/Ripple-65B-abliterated-GGUF",
+          "url": "https://huggingface.co/orcarouter/Ripple-65B-abliterated-GGUF",
+          "downloads": 3758,
+          "likes": 22,
+          "note": "abliterated quantized build of Ripple 65B Preview"
+        },
+        {
+          "repo": "0xKitkat/Ripple-65B-Preview-abliterated-GGUF",
+          "url": "https://huggingface.co/0xKitkat/Ripple-65B-Preview-abliterated-GGUF",
+          "downloads": 3552,
+          "likes": 7,
+          "note": "abliterated quantized build of Ripple 65B Preview"
+        },
+        {
+          "repo": "orcarouter/Ripple-65B-abliterated-MLX",
+          "url": "https://huggingface.co/orcarouter/Ripple-65B-abliterated-MLX",
+          "downloads": 0,
+          "likes": 9,
+          "note": "abliterated quantized build of Ripple 65B Preview"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: ricursiveAI/Ripple-65B-Preview",
+          "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek R1 Distill Llama 70B",
+      "size": "70.6B total",
+      "context": "131,072",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
+          "downloads": 1128,
+          "likes": 105,
+          "note": "huihui-ai abliterated release; used by NanoGPT and UncensoredLLM"
+        },
+        {
+          "repo": "bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/huihui-ai_DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+          "downloads": 42838,
+          "likes": 48,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Llama 70B"
+        },
+        {
+          "repo": "mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+          "downloads": 13224,
+          "likes": 1,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Llama 70B"
+        },
+        {
+          "repo": "mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Llama-70B-abliterated-i1-GGUF",
+          "downloads": 2044,
+          "likes": 4,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Llama 70B"
+        },
+        {
+          "repo": "Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+          "url": "https://huggingface.co/Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF",
+          "downloads": 90998,
+          "likes": 0,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Llama 70B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek R1 Distill Qwen 32B",
+      "size": "32.8B total",
+      "context": "131,072",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated",
+          "downloads": 1396,
+          "likes": 262,
+          "note": "huihui-ai abliterated release; used by NanoGPT"
+        },
+        {
+          "repo": "bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF",
+          "downloads": 51224,
+          "likes": 183,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Qwen 32B"
+        },
+        {
+          "repo": "mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-GGUF",
+          "downloads": 8952,
+          "likes": 6,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Qwen 32B"
+        },
+        {
+          "repo": "mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/DeepSeek-R1-Distill-Qwen-32B-abliterated-i1-GGUF",
+          "downloads": 3459,
+          "likes": 9,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Qwen 32B"
+        },
+        {
+          "repo": "Orion-zhen/DeepSeek-R1-Distill-Qwen-32B-abliterated-AWQ",
+          "url": "https://huggingface.co/Orion-zhen/DeepSeek-R1-Distill-Qwen-32B-abliterated-AWQ",
+          "downloads": 12847,
+          "likes": 2,
+          "note": "abliterated quantized build of DeepSeek R1 Distill Qwen 32B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "DeepSeek V4 Pro",
+      "size": "1.6T total, 49B active",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [],
+      "sources": [
+        {
+          "label": "Base model card: deepseek-ai/DeepSeek-V4-Pro",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+        },
+        {
+          "label": "UncensoredLLM model page (abliterated host listing; no public HF abliterated repo found)",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
+        },
+        {
+          "label": "UnlockedCORE model page (abliterated host listing; no public HF abliterated repo found)",
+          "url": "https://unlockedcore.com/models/uc-deepseek-v4-pro-abliterated"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "GLM-4.6",
+      "size": "356.8B total, 32B active",
+      "context": "202,752",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "ArliAI/GLM-4.6-Derestricted-v3",
+          "url": "https://huggingface.co/ArliAI/GLM-4.6-Derestricted-v3",
+          "downloads": 1346,
+          "likes": 195,
+          "note": "public Arli AI Derestricted v3 release; hosts list a v5 not found as a public HF repo"
+        },
+        {
+          "repo": "mradermacher/GLM-4.6-Derestricted-GGUF",
+          "url": "https://huggingface.co/mradermacher/GLM-4.6-Derestricted-GGUF",
+          "downloads": 49970,
+          "likes": 2,
+          "note": "abliterated quantized build of GLM-4.6"
+        },
+        {
+          "repo": "mradermacher/GLM-4.6-Derestricted-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/GLM-4.6-Derestricted-i1-GGUF",
+          "downloads": 91361,
+          "likes": 4,
+          "note": "abliterated quantized build of GLM-4.6"
+        },
+        {
+          "repo": "bartowski/ArliAI_GLM-4.6-Derestricted-GGUF",
+          "url": "https://huggingface.co/bartowski/ArliAI_GLM-4.6-Derestricted-GGUF",
+          "downloads": 5661,
+          "likes": 14,
+          "note": "abliterated quantized build of GLM-4.6"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: zai-org/GLM-4.6",
+          "url": "https://huggingface.co/zai-org/GLM-4.6"
+        },
+        {
+          "label": "GLM-4.5 technical report (shared 355B total / 32B activated architecture)",
+          "url": "https://arxiv.org/abs/2508.06471"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Ling 3.1 Flash",
+      "size": "560B total, 25B active",
+      "context": "262,144",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "mrfakename/Ling-3.1-flash-1019-abliterated",
+          "url": "https://huggingface.co/mrfakename/Ling-3.1-flash-1019-abliterated",
+          "downloads": 251,
+          "likes": 0,
+          "note": "HF Jobs abliteration of the Ling-3.1-flash-1019 checkpoint"
+        },
+        {
+          "repo": "mrfakename/Ling-3.1-flash-1019-abliterated-GGUF",
+          "url": "https://huggingface.co/mrfakename/Ling-3.1-flash-1019-abliterated-GGUF",
+          "downloads": 9812,
+          "likes": 2,
+          "note": "mrfakename GGUF quants of its Ling-3.1-flash-1019 abliteration"
+        },
+        {
+          "repo": "Hikari07jp/Ling-3.1-flash-NVFP4-Ablitrated-MTP-RTX-PRO-6000-TP4",
+          "url": "https://huggingface.co/Hikari07jp/Ling-3.1-flash-NVFP4-Ablitrated-MTP-RTX-PRO-6000-TP4",
+          "downloads": 36,
+          "likes": 3,
+          "note": "NVFP4/MTP abliterated build of Ling 3.1 Flash"
+        },
+        {
+          "repo": "dealignai/Ling-3.1-flash-ABLITERATED-EXL3-3.05bpw",
+          "url": "https://huggingface.co/dealignai/Ling-3.1-flash-ABLITERATED-EXL3-3.05bpw",
+          "downloads": 0,
+          "likes": 1,
+          "note": "DealignAI EXL3 quant of abliterated Ling 3.1 Flash"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: inclusionAI/Ling-3.1-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Llama 3 70B",
+      "size": "70.6B total",
+      "context": "8,192",
+      "license": "Llama 3 Community License",
+      "hfRepos": [
+        {
+          "repo": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+          "url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5",
+          "downloads": 9266,
+          "likes": 57,
+          "note": "failspy orthogonalized single-layer edit of Llama 3 70B Instruct; used by UncensoredLLM and NanoGPT"
+        },
+        {
+          "repo": "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+          "url": "https://huggingface.co/failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5-GGUF",
+          "downloads": 413,
+          "likes": 26,
+          "note": "abliterated quantized build of Llama 3 70B"
+        },
+        {
+          "repo": "legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF",
+          "url": "https://huggingface.co/legraphista/Meta-Llama-3-70B-Instruct-abliterated-v3.5-IMat-GGUF",
+          "downloads": 5101,
+          "likes": 2,
+          "note": "abliterated quantized build of Llama 3 70B"
+        },
+        {
+          "repo": "mradermacher/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Meta-Llama-3-70B-Instruct-abliterated-v3.5-i1-GGUF",
+          "downloads": 810,
+          "likes": 3,
+          "note": "abliterated quantized build of Llama 3 70B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-llama/Meta-Llama-3-70B-Instruct",
+          "url": "https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct"
+        },
+        {
+          "label": "Official Meta model card",
+          "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/MODEL_CARD.md"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Llama 3.1 70B Instruct",
+      "size": "70.6B total",
+      "context": "131,072",
+      "license": "Llama 3.1 Community License",
+      "hfRepos": [
+        {
+          "repo": "mylesgoose/Llama-3.1-70B-Instruct-abliterated",
+          "url": "https://huggingface.co/mylesgoose/Llama-3.1-70B-Instruct-abliterated",
+          "downloads": 54,
+          "likes": 1,
+          "note": "abliterated weights of Llama 3.1 70B Instruct"
+        },
+        {
+          "repo": "mradermacher/Llama-3.1-70B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Llama-3.1-70B-Instruct-abliterated-GGUF",
+          "downloads": 2745,
+          "likes": 6,
+          "note": "abliterated quantized build of Llama 3.1 70B Instruct"
+        },
+        {
+          "repo": "thisnick/Llama-3.1-70B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/thisnick/Llama-3.1-70B-Instruct-abliterated-GGUF",
+          "downloads": 3393,
+          "likes": 0,
+          "note": "abliterated quantized build of Llama 3.1 70B Instruct"
+        },
+        {
+          "repo": "ozcur/Meta-Llama-3.1-70B-Instruct-abliterated_via_adapter-FP8",
+          "url": "https://huggingface.co/ozcur/Meta-Llama-3.1-70B-Instruct-abliterated_via_adapter-FP8",
+          "downloads": 18,
+          "likes": 4,
+          "note": "abliterated weights of Llama 3.1 70B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-llama/Llama-3.1-70B-Instruct",
+          "url": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct"
+        },
+        {
+          "label": "Official Meta model card",
+          "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Llama 3.3 70B Instruct",
+      "size": "70.6B total",
+      "context": "131,072",
+      "license": "Llama 3.3 Community License",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Llama-3.3-70B-Instruct-abliterated",
+          "downloads": 1902,
+          "likes": 106,
+          "note": "huihui-ai abliterated release; used by Featherless, NanoGPT and UncensoredLLM"
+        },
+        {
+          "repo": "bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF",
+          "downloads": 99932,
+          "likes": 46,
+          "note": "abliterated quantized build of Llama 3.3 70B Instruct"
+        },
+        {
+          "repo": "mradermacher/Llama-3.3-70B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Llama-3.3-70B-Instruct-abliterated-GGUF",
+          "downloads": 13712,
+          "likes": 8,
+          "note": "abliterated quantized build of Llama 3.3 70B Instruct"
+        },
+        {
+          "repo": "mradermacher/Llama-3.3-70B-Instruct-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Llama-3.3-70B-Instruct-abliterated-i1-GGUF",
+          "downloads": 8149,
+          "likes": 6,
+          "note": "abliterated quantized build of Llama 3.3 70B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: meta-llama/Llama-3.3-70B-Instruct",
+          "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+        },
+        {
+          "label": "Official Meta model card",
+          "url": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "MiMo V2.6 Flash",
+      "size": "309B total, 15B active",
+      "context": "1,048,576",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "drowzeys/MiMo-V2.6-Flash-RL-Abliterated",
+          "url": "https://huggingface.co/drowzeys/MiMo-V2.6-Flash-RL-Abliterated",
+          "downloads": 30,
+          "likes": 11,
+          "note": "direct abliterated weights of MiMo V2.6 Flash RL"
+        },
+        {
+          "repo": "dealignai/MiMo-V2.6-Flash-RL-ABLITERATED",
+          "url": "https://huggingface.co/dealignai/MiMo-V2.6-Flash-RL-ABLITERATED",
+          "downloads": 0,
+          "likes": 3,
+          "note": "DealignAI direct abliterated release of MiMo V2.6 Flash RL"
+        },
+        {
+          "repo": "cbert33/MiMo-V2.6-Flash-MOPD-Heretic-Abliterated-EXL3-DGX-Sliced-Calibrated-v2",
+          "url": "https://huggingface.co/cbert33/MiMo-V2.6-Flash-MOPD-Heretic-Abliterated-EXL3-DGX-Sliced-Calibrated-v2",
+          "downloads": 279,
+          "likes": 5,
+          "note": "Heretic abliterated EXL3 build of MiMo V2.6 Flash MOPD"
+        },
+        {
+          "repo": "mradermacher/MiMo-V2.6-Flash-RL-heretic-GGUF",
+          "url": "https://huggingface.co/mradermacher/MiMo-V2.6-Flash-RL-heretic-GGUF",
+          "downloads": 494,
+          "likes": 2,
+          "note": "mradermacher GGUF quant of Heretic-abliterated MiMo V2.6 Flash RL"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+        },
+        {
+          "label": "Base model card (MOPD sibling checkpoint): XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Ornith 1.5 9B",
+      "size": "9.65B total",
+      "context": "262,144",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
+          "url": "https://huggingface.co/OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
+          "downloads": 439007,
+          "likes": 98,
+          "note": "OBLITERATUS 3-round SVD plus per-head attention surgery abliteration; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Ornith-1.5-9B-OBLITERATED-GGUF",
+          "url": "https://huggingface.co/mradermacher/Ornith-1.5-9B-OBLITERATED-GGUF",
+          "downloads": 1261,
+          "likes": 3,
+          "note": "abliterated quantized build of Ornith 1.5 9B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: ornith-ai/Ornith-1.5-9B",
+          "url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen2.5 1.5B Instruct",
+      "size": "1.54B total",
+      "context": "32,768",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "ai-anytime/qwen-1.5b-abliterated",
+          "url": "https://huggingface.co/ai-anytime/qwen-1.5b-abliterated",
+          "downloads": 481,
+          "likes": 11,
+          "note": "single-direction abliteration of Qwen2.5 1.5B Instruct; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-GGUF",
+          "downloads": 11001,
+          "likes": 3,
+          "note": "abliterated quantized build of Qwen2.5 1.5B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-Instruct-abliterated-i1-GGUF",
+          "downloads": 3019,
+          "likes": 2,
+          "note": "abliterated quantized build of Qwen2.5 1.5B Instruct"
+        },
+        {
+          "repo": "SonGT1/Qwen2.5-1.5B-Instruct-abliterated",
+          "url": "https://huggingface.co/SonGT1/Qwen2.5-1.5B-Instruct-abliterated",
+          "downloads": 3518,
+          "likes": 5,
+          "note": "abliterated weights of Qwen2.5 1.5B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen2.5-1.5B-Instruct",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen2.5 1.5B VibeThinker",
+      "size": "1.5B (1.78B total)",
+      "context": "131,072",
+      "license": "MIT",
+      "hfRepos": [
+        {
+          "repo": "DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+          "url": "https://huggingface.co/DavidAU/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated",
+          "downloads": 77,
+          "likes": 15,
+          "note": "Heretic uncensored/abliterated release of the VibeThinker 1.5B base; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-GGUF",
+          "downloads": 1242,
+          "likes": 9,
+          "note": "Heretic abliterated quantized build of Qwen2.5 1.5B VibeThinker"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-1.5B-VibeThinker-heretic-uncensored-abliterated-i1-GGUF",
+          "downloads": 985,
+          "likes": 6,
+          "note": "Heretic abliterated quantized build of Qwen2.5 1.5B VibeThinker"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: WeiboAI/VibeThinker-1.5B",
+          "url": "https://huggingface.co/WeiboAI/VibeThinker-1.5B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen2.5 32B Instruct",
+      "size": "32.8B total",
+      "context": "32,768",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-32B-Instruct-abliterated",
+          "downloads": 1674,
+          "likes": 64,
+          "note": "huihui-ai abliterated release; used by NanoGPT"
+        },
+        {
+          "repo": "RichardErkhov/huihui-ai_-_Qwen2.5-32B-Instruct-abliterated-gguf",
+          "url": "https://huggingface.co/RichardErkhov/huihui-ai_-_Qwen2.5-32B-Instruct-abliterated-gguf",
+          "downloads": 11295,
+          "likes": 1,
+          "note": "abliterated quantized build of Qwen2.5 32B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-32B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-32B-Instruct-abliterated-GGUF",
+          "downloads": 5559,
+          "likes": 8,
+          "note": "abliterated quantized build of Qwen2.5 32B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-32B-Instruct-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-32B-Instruct-abliterated-i1-GGUF",
+          "downloads": 3901,
+          "likes": 2,
+          "note": "abliterated quantized build of Qwen2.5 32B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen2.5-32B-Instruct",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen2.5 7B Instruct",
+      "size": "7.6B total",
+      "context": "32,768",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2",
+          "downloads": 6710,
+          "likes": 86,
+          "note": "huihui-ai v2 abliterated release; host Featherless serves this repo"
+        },
+        {
+          "repo": "QuantFactory/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+          "url": "https://huggingface.co/QuantFactory/Qwen2.5-7B-Instruct-abliterated-v2-GGUF",
+          "downloads": 42515,
+          "likes": 16,
+          "note": "abliterated quantized build of Qwen2.5 7B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-7B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-GGUF",
+          "downloads": 41926,
+          "likes": 11,
+          "note": "abliterated quantized build of Qwen2.5 7B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-7B-Instruct-abliterated-i1-GGUF",
+          "downloads": 257049,
+          "likes": 3,
+          "note": "abliterated quantized build of Qwen2.5 7B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen2.5-7B-Instruct",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen2.5-VL 3B Instruct",
+      "size": "3.75B total",
+      "context": "128,000",
+      "license": "Qwen Research License",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Qwen2.5-VL-3B-Instruct-abliterated",
+          "downloads": 19818,
+          "likes": 45,
+          "note": "huihui-ai abliteration of Qwen2.5-VL 3B Instruct; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-VL-3B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-VL-3B-Instruct-abliterated-GGUF",
+          "downloads": 3973,
+          "likes": 10,
+          "note": "abliterated quantized build of Qwen2.5-VL 3B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen2.5-VL-3B-Instruct-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen2.5-VL-3B-Instruct-abliterated-i1-GGUF",
+          "downloads": 1333,
+          "likes": 2,
+          "note": "abliterated quantized build of Qwen2.5-VL 3B Instruct"
+        },
+        {
+          "repo": "mlx-community/Qwen2.5-VL-3B-Instruct-abliterated-4bit",
+          "url": "https://huggingface.co/mlx-community/Qwen2.5-VL-3B-Instruct-abliterated-4bit",
+          "downloads": 200,
+          "likes": 1,
+          "note": "abliterated weights of Qwen2.5-VL 3B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen2.5-VL-3B-Instruct",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 32B",
+      "size": "32.8B total",
+      "context": "32,768",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Qwen3-32B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Qwen3-32B-abliterated",
+          "downloads": 444,
+          "likes": 64,
+          "note": "huihui-ai abliteration of Qwen3 32B; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Qwen3-32B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-32B-abliterated-GGUF",
+          "downloads": 35554,
+          "likes": 7,
+          "note": "abliterated quantized build of Qwen3 32B"
+        },
+        {
+          "repo": "mradermacher/Qwen3-32B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-32B-abliterated-i1-GGUF",
+          "downloads": 10218,
+          "likes": 5,
+          "note": "abliterated quantized build of Qwen3 32B"
+        },
+        {
+          "repo": "RoadToNowhere/Qwen3-32B-abliterated-Q4_K_M-GGUF",
+          "url": "https://huggingface.co/RoadToNowhere/Qwen3-32B-abliterated-Q4_K_M-GGUF",
+          "downloads": 52371,
+          "likes": 3,
+          "note": "abliterated quantized build of Qwen3 32B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-32B",
+          "url": "https://huggingface.co/Qwen/Qwen3-32B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 4B Instruct 2507",
+      "size": "4.02B total",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+          "downloads": 6093,
+          "likes": 54,
+          "note": "huihui-ai abliteration of Qwen3 4B Instruct 2507; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-GGUF",
+          "downloads": 66370,
+          "likes": 21,
+          "note": "abliterated quantized build of Qwen3 4B Instruct 2507"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-4B-Instruct-2507-abliterated-i1-GGUF",
+          "downloads": 4142,
+          "likes": 5,
+          "note": "abliterated quantized build of Qwen3 4B Instruct 2507"
+        },
+        {
+          "repo": "mradermacher/Qwen3-4B-Instruct-2507-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-4B-Instruct-2507-abliterated-GGUF",
+          "downloads": 11135,
+          "likes": 0,
+          "note": "abliterated quantized build of Qwen3 4B Instruct 2507"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-4B-Instruct-2507",
+          "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3 8B",
+      "size": "8.2B total",
+      "context": "32,768",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-8B-abliterated-v2",
+          "downloads": 19559,
+          "likes": 103,
+          "note": "huihui-ai v2 abliteration of Qwen3 8B; host Featherless serves this repo"
+        },
+        {
+          "repo": "huihui-ai/Qwen3-8B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Qwen3-8B-abliterated",
+          "downloads": 2030,
+          "likes": 147,
+          "note": "huihui-ai abliteration of Qwen3 8B; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-8B-abliterated-v2-GGUF",
+          "downloads": 130908,
+          "likes": 39,
+          "note": "abliterated quantized build of Qwen3 8B"
+        },
+        {
+          "repo": "bartowski/mlabonne_Qwen3-8B-abliterated-GGUF",
+          "url": "https://huggingface.co/bartowski/mlabonne_Qwen3-8B-abliterated-GGUF",
+          "downloads": 76722,
+          "likes": 46,
+          "note": "abliterated quantized build of Qwen3 8B"
+        },
+        {
+          "repo": "mradermacher/Qwen3-8B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-8B-abliterated-GGUF",
+          "downloads": 32481,
+          "likes": 1,
+          "note": "abliterated quantized build of Qwen3 8B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-8B",
+          "url": "https://huggingface.co/Qwen/Qwen3-8B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3-VL 4B Instruct",
+      "size": "4.44B total",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-4B-Instruct-abliterated",
+          "downloads": 6626,
+          "likes": 133,
+          "note": "huihui-ai abliteration of Qwen3-VL 4B Instruct; host Featherless serves this repo"
+        },
+        {
+          "repo": "noctrex/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/noctrex/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF",
+          "downloads": 60563,
+          "likes": 30,
+          "note": "abliterated quantized build of Qwen3-VL 4B Instruct"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF",
+          "downloads": 10602,
+          "likes": 9,
+          "note": "abliterated quantized build of Qwen3-VL 4B Instruct"
+        },
+        {
+          "repo": "mradermacher/Qwen3-VL-4B-Instruct-abliterated-v1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Qwen3-VL-4B-Instruct-abliterated-v1-GGUF",
+          "downloads": 16070,
+          "likes": 1,
+          "note": "abliterated quantized build of Qwen3-VL 4B Instruct"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3-VL-4B-Instruct",
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.5 27B",
+      "size": "27B total",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-27B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-abliterated",
+          "downloads": 101689,
+          "likes": 175,
+          "note": "huihui-ai abliterated weights of Qwen3.5 27B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated",
+          "downloads": 390,
+          "likes": 134,
+          "note": "abliteration of the Jackrong Claude-4.6-Opus reasoning-distilled Qwen3.5 27B; host Featherless serves this repo"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-27B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-27B-abliterated-GGUF",
+          "downloads": 59043,
+          "likes": 27,
+          "note": "abliterated quantized build of Qwen3.5 27B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-27B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-27B-abliterated-i1-GGUF",
+          "downloads": 7317,
+          "likes": 10,
+          "note": "abliterated quantized build of Qwen3.5 27B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-27B-Claude-4.6-Opus-abliterated-i1-GGUF",
+          "downloads": 3277,
+          "likes": 6,
+          "note": "abliterated quantized build of Qwen3.5 27B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.5-27B",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-27B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Qwen3.5 4B",
+      "size": "4.5B total",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+          "downloads": 19905,
+          "likes": 80,
+          "note": "huihui-ai abliterated weights of Qwen3.5 4B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+          "downloads": 355487,
+          "likes": 76,
+          "note": "abliterated quantized build of Qwen3.5 4B"
+        },
+        {
+          "repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-i1-GGUF",
+          "downloads": 36219,
+          "likes": 8,
+          "note": "abliterated quantized build of Qwen3.5 4B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated",
+          "downloads": 513,
+          "likes": 99,
+          "note": "abliteration of the Jackrong Claude-4.6-Opus reasoning-distilled Qwen3.5 4B; host Featherless serves this repo"
+        },
+        {
+          "repo": "MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+          "url": "https://huggingface.co/MuXodious/Qwen3.5-4B-SOMPOA-heresy-v2",
+          "downloads": 425,
+          "likes": 36,
+          "note": "Heretic/SOMPOA refusal-modified derivative of Qwen3.5 4B; host Featherless serves this repo"
+        },
+        {
+          "repo": "xtools-at/Qwen3.5-4B-DeepThought-STEM",
+          "url": "https://huggingface.co/xtools-at/Qwen3.5-4B-DeepThought-STEM",
+          "downloads": 260,
+          "likes": 7,
+          "note": "host Featherless lists this Qwen3.5 4B variant as Abliterated; title indicates STEM/DeepThought finetune"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: Qwen/Qwen3.5-4B",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-4B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "G4 MeroMero 26B A4B",
+      "size": "25.8B total (Gemma 4 26B A4B finetune; 3.8B active)",
+      "context": "262,144",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+          "url": "https://huggingface.co/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic",
+          "downloads": 333,
+          "likes": 40,
+          "note": "Heretic v1.2.0 ARA decensored release of G4 MeroMero; host AI Horde serves this repo"
+        },
+        {
+          "repo": "llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic-GGUF",
+          "url": "https://huggingface.co/llmfan46/G4-MeroMero-26B-A4B-it-uncensored-heretic-GGUF",
+          "downloads": 29112,
+          "likes": 42,
+          "note": "Heretic abliterated quantized build of G4 MeroMero 26B A4B"
+        },
+        {
+          "repo": "mradermacher/G4-MeroMero-26B-A4B-it-uncensored-heretic-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/G4-MeroMero-26B-A4B-it-uncensored-heretic-i1-GGUF",
+          "downloads": 44145,
+          "likes": 46,
+          "note": "Heretic abliterated quantized build of G4 MeroMero 26B A4B"
+        },
+        {
+          "repo": "mradermacher/G4-MeroMero-26B-A4B-it-uncensored-heretic-GGUF",
+          "url": "https://huggingface.co/mradermacher/G4-MeroMero-26B-A4B-it-uncensored-heretic-GGUF",
+          "downloads": 4050,
+          "likes": 11,
+          "note": "Heretic abliterated quantized build of G4 MeroMero 26B A4B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: zerofata/G4-MeroMero-26B-A4B",
+          "url": "https://huggingface.co/zerofata/G4-MeroMero-26B-A4B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Gemma 4 E2B",
+      "size": "2.3B effective (5.1B with embeddings)",
+      "context": "131,072",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "Austriani/Gemma-4-E2B-it-ARA-Abliterated",
+          "url": "https://huggingface.co/Austriani/Gemma-4-E2B-it-ARA-Abliterated",
+          "downloads": 207,
+          "likes": 3,
+          "note": "Arbitrary-Rank Ablation via Heretic; host AI Horde serves this repo"
+        },
+        {
+          "repo": "Austriani/Gemma-4-E2B-it-ARA-Abliterated-ik_llama.cpp",
+          "url": "https://huggingface.co/Austriani/Gemma-4-E2B-it-ARA-Abliterated-ik_llama.cpp",
+          "downloads": 1227,
+          "likes": 1,
+          "note": "abliterated weights of Gemma 4 E2B"
+        },
+        {
+          "repo": "mradermacher/Gemma-4-E2B-it-ARA-Abliterated-GGUF",
+          "url": "https://huggingface.co/mradermacher/Gemma-4-E2B-it-ARA-Abliterated-GGUF",
+          "downloads": 1889,
+          "likes": 0,
+          "note": "abliterated quantized build of Gemma 4 E2B"
+        },
+        {
+          "repo": "mradermacher/Gemma-4-E2B-it-ARA-Abliterated-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/Gemma-4-E2B-it-ARA-Abliterated-i1-GGUF",
+          "downloads": 15876,
+          "likes": 3,
+          "note": "abliterated quantized build of Gemma 4 E2B"
+        },
+        {
+          "repo": "p-e-w/gemma-4-E2B-it-heretic-ara",
+          "url": "https://huggingface.co/p-e-w/gemma-4-E2B-it-heretic-ara",
+          "downloads": 379,
+          "likes": 93,
+          "note": "p-e-w Heretic ARA abliterated release of Gemma 4 E2B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: google/gemma-4-E2B-it",
+          "url": "https://huggingface.co/google/gemma-4-E2B-it"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Gemma 4 E4B",
+      "size": "4.5B effective (8B with embeddings)",
+      "context": "131,072",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic",
+          "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic",
+          "downloads": 2806,
+          "likes": 69,
+          "note": "Heretic v1.2.0 ARA decensored release of Gemma 4 E4B; host AI Horde serves this repo"
+        },
+        {
+          "repo": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
+          "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
+          "downloads": 271295,
+          "likes": 425,
+          "note": "Heretic abliterated quantized build of Gemma 4 E4B"
+        },
+        {
+          "repo": "mradermacher/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
+          "url": "https://huggingface.co/mradermacher/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
+          "downloads": 7114,
+          "likes": 9,
+          "note": "Heretic abliterated quantized build of Gemma 4 E4B"
+        },
+        {
+          "repo": "mradermacher/gemma-4-E4B-it-ultra-uncensored-heretic-i1-GGUF",
+          "url": "https://huggingface.co/mradermacher/gemma-4-E4B-it-ultra-uncensored-heretic-i1-GGUF",
+          "downloads": 7366,
+          "likes": 12,
+          "note": "Heretic abliterated quantized build of Gemma 4 E4B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: google/gemma-4-E4B-it",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Hy4",
+      "size": "770B total (excluding ViT/adapter/DFly2); 49B text + 1.23B vision active",
+      "context": "1,048,576",
+      "license": "Tencent Hy License",
+      "hfRepos": [
+        {
+          "repo": "OBLITERATUS/Hy4-OBLITERATED-BF16-v1",
+          "url": "https://huggingface.co/OBLITERATUS/Hy4-OBLITERATED-BF16-v1",
+          "downloads": 424,
+          "likes": 3,
+          "note": "OBLITERATUS 3-subspace orthogonal excision release of tencent/Hy4 (BF16, public evaluation set)"
+        },
+        {
+          "repo": "D-Voss/Hy4-abliterated-MXFP4",
+          "url": "https://huggingface.co/D-Voss/Hy4-abliterated-MXFP4",
+          "downloads": 25,
+          "likes": 0,
+          "note": "MXFP4/FP8 quantized build of OBLITERATUS Hy4 abliteration with official DFly2 draft graft"
+        },
+        {
+          "repo": "silkcompute/Hy4-Uncensored",
+          "url": "https://huggingface.co/silkcompute/Hy4-Uncensored",
+          "downloads": 0,
+          "likes": 0,
+          "note": "Silk Compute model card for the abliterated Hy4 it serves via API; repo does not host downloadable weights"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: tencent/Hy4",
+          "url": "https://huggingface.co/tencent/Hy4"
+        },
+        {
+          "label": "OpenUncensored /v1/models (lists hy4-uncensored with base_model tencent/Hy4)",
+          "url": "https://api.openuncensored.com/v1/models"
+        },
+        {
+          "label": "Silk Compute Hy4 Uncensored model page",
+          "url": "https://silkcompute.com/models/hy4-uncensored"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "baseModel": "Spark X2.5 4B",
+      "size": "4B",
+      "context": "1,048,576",
+      "license": "Apache-2.0",
+      "hfRepos": [
+        {
+          "repo": "soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf",
+          "url": "https://huggingface.co/soyaakinohara/Spark-X2.5-4B-Heretic-jp-gguf",
+          "downloads": 801592,
+          "likes": 25,
+          "note": "Heretic refusal-attenuated, then Japanese continued-pretrained GGUF derivative; not pure abliteration"
+        },
+        {
+          "repo": "SC117/Spark-X2.5-4B-abliterated-FIT-GGUF",
+          "url": "https://huggingface.co/SC117/Spark-X2.5-4B-abliterated-FIT-GGUF",
+          "downloads": 1922,
+          "likes": 34,
+          "note": "abliterated quantized build of Spark X2.5 4B"
+        },
+        {
+          "repo": "huihui-ai/Huihui-Spark-X2.5-4B-abliterated",
+          "url": "https://huggingface.co/huihui-ai/Huihui-Spark-X2.5-4B-abliterated",
+          "downloads": 168,
+          "likes": 28,
+          "note": "huihui-ai abliterated weights of Spark X2.5 4B"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Base model card: XHToken/Spark-X2.5-4B",
+          "url": "https://huggingface.co/XHToken/Spark-X2.5-4B"
+        },
+        {
+          "label": "Hugging Face public models API (search=abliterated; downloads/likes)",
+          "url": "https://huggingface.co/api/models?search=abliterated&sort=downloads&direction=-1&limit=1000"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ]
+}

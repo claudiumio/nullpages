@@ -9,6 +9,7 @@ import Close from "@phosphor-icons/core/bold/x-bold.svg";
 import type { DirectoryFilters, DirectorySort, DirectoryTab, Direction, OfferType } from "../data/catalog";
 import { labForModel } from "../data/labs";
 import {
+  activeListings,
   commonValue,
   DIRECTORY_TABS,
   directoryNote,
@@ -69,7 +70,7 @@ const matched = filterDirectory(releases, {
 });
 
 const allHosts = [
-  ...new Set(releases.flatMap((release) => release.listings.map((l) => l.host))),
+  ...new Set(releases.flatMap((release) => activeListings(release).map((l) => l.host))),
 ].sort((a, b) => a.localeCompare(b, "en"));
 
 function countWith(overrides: DirectoryFilters): number {
@@ -114,7 +115,7 @@ if (!thumbLetters.includes("#")) {
 }
 
 const hostCount = allHosts.length;
-const totalListings = releases.reduce((sum, release) => sum + release.listings.length, 0);
+const totalListings = releases.reduce((sum, release) => sum + activeListings(release).length, 0);
 const isFiltered = Boolean(query || activeOffer || activeHost || activeLetter || activeReleased || activeTab !== "all" || activeSort !== "newest");
 
 function hrefWith(overrides: Record<string, string>, clear: string[] = []): string {
@@ -428,7 +429,7 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
             const parts = releaseTitleParts(release);
             const providers = releaseHostCount(release);
             const caps = displayCaps(release);
-            const types = [...new Set(release.listings.map((l) => l.type))];
+            const types = [...new Set(activeListings(release).map((l) => l.type))];
             const initial = release.baseModel.trim()[0]?.toUpperCase() ?? "#";
             const lab = labForModel(release.baseModel);
             return (

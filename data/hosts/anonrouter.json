@@ -1,0 +1,501 @@
+{
+  "host": {
+    "id": "anonrouter",
+    "name": "AnonRouter",
+    "operator": "Sunday Labs LLC",
+    "website": "https://anonrouter.ai",
+    "pricingUrl": "https://anonrouter.ai/pricing",
+    "termsUrl": "https://anonrouter.ai/terms",
+    "modelsUrl": "https://anonrouter.ai/collections/uncensored"
+  },
+  "listings": [
+    {
+      "host": "AnonRouter",
+      "alias": "DeepSeek V4.1 Flash Uncensored",
+      "apiId": "deepseek/deepseek-v4.1-flash-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.114",
+        "cachedInput": "$0.0091",
+        "output": "$0.44",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credits. Model page shows base route price ('In / out price $0.114 / $0.44 per 1M; Cached price $0.0091 per 1M'); 6 routes listed including Venice $0.19/$0.76."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash Uncensored is DeepSeek V4.1 Flash with refusal behavior removed through abliteration. Several providers serve it, including abliteration.ai, which lists its build as Abliterated Large …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored",
+          "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored"
+        },
+        {
+          "label": "anonrouter.ai/collections/uncensored",
+          "url": "https://anonrouter.ai/collections/uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "DeepSeek V4.1 Flash Uncensored",
+      "apiId": "deepseek/deepseek-v4.1-flash-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "AnonRouter plans: Free $0/month (free models in Chat and the API; free models need a verified email or a credited purchase); Chat $8/month; Plus $20/month with $20 of usage every month (2.5x the usage of Chat); Max $100/month with $100 of usage every month (5x the usage of Plus). Allowances don't roll over; prepaid credits kept separate. Chat and Plus are marked 15% off and 22% off, Max 27% off. Model page base route price for this model: $0.114 / $0.44 per 1M, cached $0.0091 per 1M; 'Plan savings up to 7%'.",
+        "promo": "Chat 15% off; Plus 22% off; Max 27% off."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash Uncensored is DeepSeek V4.1 Flash with refusal behavior removed through abliteration. Several providers serve it, including abliteration.ai, which lists its build as Abliterated Large …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/pricing",
+          "url": "https://anonrouter.ai/pricing"
+        },
+        {
+          "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored",
+          "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "apiId": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.14",
+        "cachedInput": "$0.022",
+        "output": "$0.52",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credits. Model page cheapest/base route price; providers table lists multiple routes."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1214, with the refusal behavior of the standard model removed.",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored",
+          "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
+        },
+        {
+          "label": "anonrouter.ai/collections/uncensored",
+          "url": "https://anonrouter.ai/collections/uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "apiId": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "AnonRouter plans: Free $0/month (free models in Chat and the API; free models need a verified email or a credited purchase); Chat $8/month; Plus $20/month with $20 of usage every month (2.5x the usage of Chat); Max $100/month with $100 of usage every month (5x the usage of Plus). Allowances don't roll over; prepaid credits kept separate. Chat and Plus are marked 15% off and 22% off, Max 27% off. Model page base route price for this model: $0.14 / $0.52 per 1M, cached $0.022 per 1M; 'Plan savings up to 7%'.",
+        "promo": "Chat 15% off; Plus 22% off; Max 27% off."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1214 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1214, with the refusal behavior of the standard model removed.",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/pricing",
+          "url": "https://anonrouter.ai/pricing"
+        },
+        {
+          "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored",
+          "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "GLM 5.3 Uncensored",
+      "apiId": "z-ai/glm-5.3-uncensored",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.105",
+        "cachedInput": "$0.166",
+        "output": "$2.25",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credits. Model page base route price; max output 131K seen in provider table; text input only."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Uncensored is an uncensored variant of Z.ai's GLM-5.3, with refusal behavior removed through abliteration and further fine-tuning.",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/z-ai/glm-5.3-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/models/z-ai/glm-5.3-uncensored",
+          "url": "https://anonrouter.ai/models/z-ai/glm-5.3-uncensored"
+        },
+        {
+          "label": "anonrouter.ai/collections/uncensored",
+          "url": "https://anonrouter.ai/collections/uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "GLM 5.3 Uncensored",
+      "apiId": "z-ai/glm-5.3-uncensored",
+      "baseModel": "GLM 5.3",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "AnonRouter plans: Free $0/month (free models in Chat and the API; free models need a verified email or a credited purchase); Chat $8/month; Plus $20/month with $20 of usage every month (2.5x the usage of Chat); Max $100/month with $100 of usage every month (5x the usage of Plus). Allowances don't roll over; prepaid credits kept separate. Chat and Plus are marked 15% off and 22% off, Max 27% off. Model page base route price for this model: $1.105 / $2.25 per 1M, cached $0.166 per 1M; 'Plan savings up to 7%'.",
+        "promo": "Chat 15% off; Plus 22% off; Max 27% off."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Uncensored is an uncensored variant of Z.ai's GLM-5.3, with refusal behavior removed through abliteration and further fine-tuning.",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/z-ai/glm-5.3-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/pricing",
+          "url": "https://anonrouter.ai/pricing"
+        },
+        {
+          "label": "anonrouter.ai/models/z-ai/glm-5.3-uncensored",
+          "url": "https://anonrouter.ai/models/z-ai/glm-5.3-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "Qwen4 35B A3B Uncensored",
+      "apiId": "qwen/qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.056",
+        "cachedInput": "$0.0084",
+        "output": "$0.18",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credits. Model page cheapest route price; description states up to 131,072 output tokens."
+      },
+      "context": "1M",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B A3B Uncensored is an abliterated variant of Alibaba Qwen4 35B A3B for coding and tool-driven agents. It accepts text and images, supports tool calling and streaming, and offers low, high and max reasoning effort with a …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/qwen/qwen4-35b-a3b-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/models/qwen/qwen4-35b-a3b-uncensored",
+          "url": "https://anonrouter.ai/models/qwen/qwen4-35b-a3b-uncensored"
+        },
+        {
+          "label": "anonrouter.ai/collections/uncensored",
+          "url": "https://anonrouter.ai/collections/uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "Qwen4 35B A3B Uncensored",
+      "apiId": "qwen/qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "AnonRouter plans: Free $0/month (free models in Chat and the API; free models need a verified email or a credited purchase); Chat $8/month; Plus $20/month with $20 of usage every month (2.5x the usage of Chat); Max $100/month with $100 of usage every month (5x the usage of Plus). Allowances don't roll over; prepaid credits kept separate. Chat and Plus are marked 15% off and 22% off, Max 27% off. Model page base route price for this model: $0.056 / $0.18 per 1M, cached $0.0084 per 1M; 'Plan savings up to 7%'.",
+        "promo": "Chat 15% off; Plus 22% off; Max 27% off."
+      },
+      "context": "1M",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B A3B Uncensored is an abliterated variant of Alibaba Qwen4 35B A3B for coding and tool-driven agents. It accepts text and images, supports tool calling and streaming, and offers low, high and max reasoning effort with a …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/qwen/qwen4-35b-a3b-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/pricing",
+          "url": "https://anonrouter.ai/pricing"
+        },
+        {
+          "label": "anonrouter.ai/models/qwen/qwen4-35b-a3b-uncensored",
+          "url": "https://anonrouter.ai/models/qwen/qwen4-35b-a3b-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "GLM 5.3 Flash Uncensored",
+      "apiId": "z-ai/glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.095",
+        "cachedInput": "$0.019",
+        "output": "$0.32",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credits. Model page cheapest route price."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Flash Uncensored is an abliterated, uncensored variant of GLM-5.3 Flash, a reasoning model designed for coding, sustained agentic work, and production workloads, with a 1M-token context window. …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/z-ai/glm-5.3-flash-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/models/z-ai/glm-5.3-flash-uncensored",
+          "url": "https://anonrouter.ai/models/z-ai/glm-5.3-flash-uncensored"
+        },
+        {
+          "label": "anonrouter.ai/collections/uncensored",
+          "url": "https://anonrouter.ai/collections/uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "GLM 5.3 Flash Uncensored",
+      "apiId": "z-ai/glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "AnonRouter plans: Free $0/month (free models in Chat and the API; free models need a verified email or a credited purchase); Chat $8/month; Plus $20/month with $20 of usage every month (2.5x the usage of Chat); Max $100/month with $100 of usage every month (5x the usage of Plus). Allowances don't roll over; prepaid credits kept separate. Chat and Plus are marked 15% off and 22% off, Max 27% off. Model page base route price for this model: $0.095 / $0.32 per 1M, cached $0.019 per 1M; 'Plan savings up to 7%'.",
+        "promo": "Chat 15% off; Plus 22% off; Max 27% off."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "GLM 5.3 Flash Uncensored is an abliterated, uncensored variant of GLM-5.3 Flash, a reasoning model designed for coding, sustained agentic work, and production workloads, with a 1M-token context window. …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/z-ai/glm-5.3-flash-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/pricing",
+          "url": "https://anonrouter.ai/pricing"
+        },
+        {
+          "label": "anonrouter.ai/models/z-ai/glm-5.3-flash-uncensored",
+          "url": "https://anonrouter.ai/models/z-ai/glm-5.3-flash-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "DeepSeek V4.1 Flash 1017 Uncensored",
+      "apiId": "deepseek/deepseek-v4.1-flash-1017-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.114",
+        "cachedInput": "$0.0091",
+        "output": "$0.44",
+        "unit": "per 1M tokens",
+        "note": "PAYG prepaid credits. Model page cheapest route price."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1017 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1017, a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored",
+          "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored"
+        },
+        {
+          "label": "anonrouter.ai/collections/uncensored",
+          "url": "https://anonrouter.ai/collections/uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AnonRouter",
+      "alias": "DeepSeek V4.1 Flash 1017 Uncensored",
+      "apiId": "deepseek/deepseek-v4.1-flash-1017-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$20",
+        "unit": "/ month",
+        "note": "AnonRouter plans: Free $0/month (free models in Chat and the API; free models need a verified email or a credited purchase); Chat $8/month; Plus $20/month with $20 of usage every month (2.5x the usage of Chat); Max $100/month with $100 of usage every month (5x the usage of Plus). Allowances don't roll over; prepaid credits kept separate. Chat and Plus are marked 15% off and 22% off, Max 27% off. Model page base route price for this model: $0.114 / $0.44 per 1M, cached $0.0091 per 1M; 'Plan savings up to 7%'.",
+        "promo": "Chat 15% off; Plus 22% off; Max 27% off."
+      },
+      "context": "1M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_outputs",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "DeepSeek V4.1 Flash 1017 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1017, a multimodal Mixture-of-Experts model with 552B backbone parameters (8B active on input, 16B on output) and a 1M-token context …",
+        "attribution": "AnonRouter model page",
+        "source": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored"
+      },
+      "sources": [
+        {
+          "label": "anonrouter.ai/pricing",
+          "url": "https://anonrouter.ai/pricing"
+        },
+        {
+          "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored",
+          "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliteration AI's Abliterated Model",
+      "url": "https://anonrouter.ai/models/abliteration-ai/abliterated-model",
+      "reason": "Model page says 'Abliteration AI's general-purpose abliterated model' but names no base model (ADR 0011)."
+    },
+    {
+      "name": "Other uncensored cards in the collection (Kimi K3.1 Pro Uncensored, Hy4 Uncensored, Qwen 3.6 Plus Uncensored, Obliteratus, etc.)",
+      "url": "https://anonrouter.ai/collections/uncensored",
+      "reason": "Collection cards do not declare abliteration ('Uncensored' only); excluded per ADR 0003."
+    }
+  ]
+}

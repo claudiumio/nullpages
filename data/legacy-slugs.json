@@ -1,0 +1,21 @@
+{
+  "notholy-vector-flash-1214": "deepseek-v4-1-flash-1214-abliterated",
+  "notholy-wraith": "kimi-k3-1-pro-abliterated",
+  "notholy-shade": "qwen4-35b-abliterated",
+  "kimi-k3-1-pro-abliterated-notholy": "kimi-k3-1-pro-abliterated",
+  "kimi-k3-1-pro-abliterated-logits": "kimi-k3-1-pro-abliterated",
+  "notholy-specter": "glm-5-3-abliterated",
+  "notholy-pulse": "glm-5-3-flash-abliterated",
+  "glm-5-3-abliterated-notholy": "glm-5-3-abliterated",
+  "glm-5-3-flash-abliterated-notholy": "glm-5-3-flash-abliterated",
+  "amazon-ergo-1-0-abliterated": "amazon-ergo-abliterated",
+  "llama-3-70b-instruct-abliterated": "llama-3-70b-abliterated",
+  "llama-3-1-8b-instruct-abliterated": "llama-3-1-8b-abliterated",
+  "llama-3-3-70b-abliterated": "llama-3-3-70b-instruct-abliterated",
+  "qwen-1-5b-abliterated": "qwen2-5-1-5b-instruct-abliterated",
+  "qwen2-5-32b-abliterated": "qwen2-5-32b-instruct-abliterated",
+  "qwen3-6-35b-a3b-abliterated": "qwen3-6-35b-abliterated",
+  "qwen4-35b-a3b-abliterated": "qwen4-35b-abliterated",
+  "glm-5-3-cyber-abliterated": "glm-5-3-abliterated",
+  "glm-5-3-flash-apex-abliterated": "glm-5-3-flash-abliterated"
+}

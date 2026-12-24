@@ -1,0 +1,155 @@
+{
+  "host": {
+    "id": "abliteratedllm",
+    "name": "AbliteratedLLM",
+    "operator": "Abliterated LLM LLC",
+    "website": "https://abliteratedllm.dev",
+    "pricingUrl": "https://abliteratedllm.dev/pricing",
+    "termsUrl": "https://abliteratedllm.dev/terms",
+    "modelsUrl": "https://abliteratedllm.dev/models"
+  },
+  "listings": [
+    {
+      "host": "AbliteratedLLM",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.0977",
+        "cachedInput": "$0.0098",
+        "output": "$0.3421",
+        "unit": "per 1M tokens",
+        "note": "$0.50 free credit is a one-time trial: claimed in a separate step after sign-up with a proof-of-work check; one grant per IPv4 /24 or IPv6 /48 every 30 days, from a daily pool; not available from datacenter, VPN or Tor addresses. Trial accounts: 10 requests/minute per key, 20 per minute per account, 1 concurrent request, up to 4,096 output tokens per request, 2 accounts per /24 or /48 per hour. Paid top-ups start at $5 in crypto; resale of API access requires a written reseller agreement.",
+        "promo": "$0.50 one-time trial credit"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Refusal behavior is removed from the weights, not papered over with a prompt.",
+        "attribution": "AbliteratedLLM pricing page",
+        "source": "https://abliteratedllm.dev/pricing"
+      },
+      "sources": [
+        {
+          "label": "abliteratedllm.dev/pricing",
+          "url": "https://abliteratedllm.dev/pricing"
+        },
+        {
+          "label": "abliteratedllm.dev/models.json",
+          "url": "https://abliteratedllm.dev/models.json"
+        },
+        {
+          "label": "abliteratedllm.dev/models/glm-5.3-flash-abliterated",
+          "url": "https://abliteratedllm.dev/models/glm-5.3-flash-abliterated"
+        },
+        {
+          "label": "abliteratedllm.dev/docs/rate-limits",
+          "url": "https://abliteratedllm.dev/docs/rate-limits"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AbliteratedLLM",
+      "alias": "GLM-5.3 Cyber Abliterated",
+      "apiId": "glm-5.3-cyber-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.90",
+        "cachedInput": "$0.135",
+        "output": "$1.80",
+        "unit": "per 1M tokens",
+        "note": "Model page: 'Security-focused build of the full 753B GLM-5.3'; Base model zai-org/GLM-5.3; weights dealignai/GLM-5.3-CYBERSECURITY-FP8; text only. $0.50 free credit is a one-time trial: claimed in a separate step after sign-up with a proof-of-work check; one grant per IPv4 /24 or IPv6 /48 every 30 days, from a daily pool; not available from datacenter, VPN or Tor addresses. Trial accounts: 10 requests/minute per key, 20 per minute per account, 1 concurrent request, up to 4,096 output tokens per request, 2 accounts per /24 or /48 per hour. Paid top-ups start at $5 in crypto; resale of API access requires a written reseller agreement.",
+        "promo": "$0.50 one-time trial credit"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Refusal behavior is removed from the weights, not papered over with a prompt.",
+        "attribution": "AbliteratedLLM pricing page",
+        "source": "https://abliteratedllm.dev/pricing"
+      },
+      "sources": [
+        {
+          "label": "abliteratedllm.dev/pricing",
+          "url": "https://abliteratedllm.dev/pricing"
+        },
+        {
+          "label": "abliteratedllm.dev/models/glm-5.3-cyber-abliterated",
+          "url": "https://abliteratedllm.dev/models/glm-5.3-cyber-abliterated"
+        },
+        {
+          "label": "abliteratedllm.dev/docs/rate-limits",
+          "url": "https://abliteratedllm.dev/docs/rate-limits"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "AbliteratedLLM",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.35",
+        "cachedInput": "$0.135",
+        "output": "$2.70",
+        "unit": "per 1M tokens",
+        "note": "Model page: Base model moonshotai/Kimi-K3.1-Pro; MXFP4. $0.50 free credit is a one-time trial: claimed in a separate step after sign-up with a proof-of-work check; one grant per IPv4 /24 or IPv6 /48 every 30 days, from a daily pool; not available from datacenter, VPN or Tor addresses. Trial accounts: 10 requests/minute per key, 20 per minute per account, 1 concurrent request, up to 4,096 output tokens per request, 2 accounts per /24 or /48 per hour. Paid top-ups start at $5 in crypto; resale of API access requires a written reseller agreement.",
+        "promo": "$0.50 one-time trial credit"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "structured_output"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Refusal behavior is removed from the weights, not papered over with a prompt.",
+        "attribution": "AbliteratedLLM pricing page",
+        "source": "https://abliteratedllm.dev/pricing"
+      },
+      "sources": [
+        {
+          "label": "abliteratedllm.dev/pricing",
+          "url": "https://abliteratedllm.dev/pricing"
+        },
+        {
+          "label": "abliteratedllm.dev/models/kimi-k3.1-pro-abliterated",
+          "url": "https://abliteratedllm.dev/models/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "abliteratedllm.dev/docs/rate-limits",
+          "url": "https://abliteratedllm.dev/docs/rate-limits"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "DeepSeek V4.1 Flash 1017 / 1017 Ultrafast / Original and 11 other stock models",
+      "url": "https://abliteratedllm.dev/pricing",
+      "reason": "Host labels them 'Stock models ... not abliterated' (14 stock models); out of scope"
+    }
+  ]
+}

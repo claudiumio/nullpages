@@ -1,0 +1,341 @@
+{
+  "host": {
+    "id": "notholy",
+    "name": "NotHoly",
+    "operator": "Mcad Digital Solucoes Ltda",
+    "website": "https://notholy.com",
+    "pricingUrl": "https://notholy.com/en/pricing",
+    "termsUrl": "https://notholy.com/en/terms",
+    "modelsUrl": "https://notholy.com/en/models",
+    "br": {
+      "entity": "Mcad Digital Solucoes Ltda",
+      "cnpj": "59.611.478/0001-09",
+      "place": "Palhoça, Santa Catarina, Brazil",
+      "termsUrl": "https://notholy.com/en/terms"
+    },
+    "country": "Brazil",
+    "modelsEndpoint": "https://api.notholy.com/v1/models"
+  },
+  "listings": [
+    {
+      "host": "NotHoly",
+      "alias": "NotHoly Specter",
+      "apiId": "notholy-specter",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.49",
+        "cachedInput": "$0.225",
+        "output": "$2.95",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+      "modalities": [
+        "text"
+      ]
+    },
+    {
+      "host": "NotHoly",
+      "alias": "NotHoly Pulse Flash",
+      "apiId": "notholy-pulse",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.145",
+        "cachedInput": "$0.04",
+        "output": "$0.56",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+      "modalities": [
+        "text",
+        "image input"
+      ]
+    },
+    {
+      "host": "NotHoly",
+      "alias": "NotHoly Vector Flash 1214",
+      "apiId": "notholy-vector",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.14",
+        "cachedInput": "$0.024",
+        "output": "$0.52",
+        "unit": "per 1M tokens",
+        "note": "Promo 3% off applied; rate crossed out on pricing page: $0.145 input / $0.029 cached input. Output printed $0.52 (no crossed-out output value on the models table). API pricing field shows input 0.140000, cached_input 0.024000, output 0.520000.",
+        "promo": "3% off"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+      "modalities": [
+        "text",
+        "image input"
+      ]
+    },
+    {
+      "host": "NotHoly",
+      "alias": "NotHoly Wraith",
+      "apiId": "notholy-wraith",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.62",
+        "cachedInput": "$0.162",
+        "output": "$3.24",
+        "unit": "per 1M tokens",
+        "note": "Promo 10% off until Jan 1 applied; list rate on pricing page: $1.80 input / $0.18 cached input / $3.60 output.",
+        "promo": "10% off · until Jan 1"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+      "modalities": [
+        "text",
+        "image input"
+      ]
+    },
+    {
+      "host": "NotHoly",
+      "alias": "NotHoly Shade",
+      "apiId": "notholy-shade",
+      "baseModel": "Qwen4 35B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.08",
+        "cachedInput": "$0.012",
+        "output": "$0.25",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
+      "modalities": [
+        "text",
+        "image input"
+      ]
+    },
+    {
+      "alias": "NotHoly Vector Flash 1214",
+      "apiId": "notholy-vector-1214",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.14",
+        "cachedInput": "$0.024",
+        "output": "$0.52",
+        "unit": "per 1M tokens",
+        "note": "Seventh id: served at GET /v1/models/notholy-vector-1214 (200) but not present in GET /v1/models list. Detail says status deprecated, replacement notholy-vector; notholy-wisp lists it as its replacement.",
+        "promo": "3% off"
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "deprecated": true,
+      "replacement": "notholy-vector"
+    },
+    {
+      "alias": "NotHoly Wisp Flash",
+      "apiId": "notholy-wisp",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.14",
+        "cachedInput": "$0.024",
+        "output": "$0.52",
+        "unit": "per 1M tokens",
+        "note": "Deprecated id in GET /v1/models; replacement field: notholy-vector-1214. Not shown on the public models page."
+      },
+      "context": "1,048,576",
+      "maxOutput": "131,072",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "An abliterated model is an open-weight language model whose refusals were reduced by editing its weights, with no prompt tricks.",
+        "attribution": "NotHoly models page",
+        "source": "https://notholy.com/en/models"
+      },
+      "sources": [
+        {
+          "label": "notholy.com/en/models",
+          "url": "https://notholy.com/en/models"
+        },
+        {
+          "label": "notholy.com/en/pricing",
+          "url": "https://notholy.com/en/pricing"
+        },
+        {
+          "label": "api.notholy.com/v1/models",
+          "url": "https://api.notholy.com/v1/models"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "deprecated": true,
+      "replacement": "notholy-vector-1214"
+    }
+  ],
+  "candidatesNotIncluded": []
+}

@@ -1,0 +1,2318 @@
+{
+  "host": {
+    "id": "uncensoredllm",
+    "name": "UncensoredLLM",
+    "website": "https://uncensoredllm.ai",
+    "pricingUrl": "https://uncensoredllm.ai/pricing",
+    "modelsUrl": "https://uncensoredllm.ai/models"
+  },
+  "listings": [
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.3638",
+        "cachedInput": "$0.1455",
+        "output": "$0.3638",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "apiId": "deepseek-v4.1-flash-1214-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.194",
+        "cachedInput": "$0.0291",
+        "output": "$0.6208",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/qwen4-35b-a3b-abliterated",
+          "url": "https://uncensoredllm.ai/models/qwen4-35b-a3b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Qwen4 35B A3B Abliterated",
+      "apiId": "qwen4-35b-a3b-abliterated",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/qwen4-35b-a3b-abliterated",
+          "url": "https://uncensoredllm.ai/models/qwen4-35b-a3b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B Cognitive Unshackled",
+      "apiId": "gemma-4-31b-cognitive-unshackled",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.224",
+        "output": "$1.224",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-cognitive-unshackled",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-cognitive-unshackled"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B Cognitive Unshackled",
+      "apiId": "gemma-4-31b-cognitive-unshackled",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-cognitive-unshackled",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-cognitive-unshackled"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B Gembrain Heretic",
+      "apiId": "gemma-4-31b-gembrain-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.224",
+        "output": "$1.224",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B Gembrain Heretic",
+      "apiId": "gemma-4-31b-gembrain-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 31B Gembrain Heretic",
+      "apiId": "gemma-4-31b-gembrain-heretic-uncensored",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.224",
+        "output": "$1.224",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 31B Gembrain Heretic",
+      "apiId": "gemma-4-31b-gembrain-heretic-uncensored",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 31B SDFT Heretic RP",
+      "apiId": "gemma-4-31b-sdft-heretic-rp-uncensored",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.224",
+        "output": "$1.224",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 31B SDFT Heretic RP",
+      "apiId": "gemma-4-31b-sdft-heretic-rp-uncensored",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B SDFT Heretic RP",
+      "apiId": "gemma-4-31b-sdft-heretic-rp",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.224",
+        "output": "$1.224",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B SDFT Heretic RP",
+      "apiId": "gemma-4-31b-sdft-heretic-rp",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-sdft-heretic-rp"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 26B-A4B ChimeraX Heretic",
+      "apiId": "gemma-4-26b-a4b-chimerax-heretic",
+      "baseModel": "Gemma 4 26B A4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.484",
+        "output": "$1.52",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic",
+          "url": "https://uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 26B-A4B ChimeraX Heretic",
+      "apiId": "gemma-4-26b-a4b-chimerax-heretic",
+      "baseModel": "Gemma 4 26B A4B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic",
+          "url": "https://uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 26B-A4B ChimeraX Heretic",
+      "apiId": "gemma-4-26b-a4b-chimerax-heretic-uncensored",
+      "baseModel": "Gemma 4 26B A4B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.484",
+        "output": "$1.52",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 26B-A4B ChimeraX Heretic",
+      "apiId": "gemma-4-26b-a4b-chimerax-heretic-uncensored",
+      "baseModel": "Gemma 4 26B A4B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM 4.7 Flash Heretic",
+      "apiId": "glm-4.7-flash-heretic",
+      "baseModel": "GLM 4.7 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.28",
+        "output": "$1.6",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "200,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-4.7-flash-heretic",
+          "url": "https://uncensoredllm.ai/models/glm-4.7-flash-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM 4.7 Flash Heretic",
+      "apiId": "glm-4.7-flash-heretic",
+      "baseModel": "GLM 4.7 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "200,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-4.7-flash-heretic",
+          "url": "https://uncensoredllm.ai/models/glm-4.7-flash-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Qwen 2.5 32B Abliterated",
+      "apiId": "qwen2.5-32b-abliterated",
+      "baseModel": "Qwen2.5 32B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.75",
+        "output": "$1.75",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/qwen2.5-32b-abliterated",
+          "url": "https://uncensoredllm.ai/models/qwen2.5-32b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Qwen 2.5 32B Abliterated",
+      "apiId": "qwen2.5-32b-abliterated",
+      "baseModel": "Qwen2.5 32B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/qwen2.5-32b-abliterated",
+          "url": "https://uncensoredllm.ai/models/qwen2.5-32b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B GemBrain Heretic",
+      "apiId": "gemma-4-31b-it-gembrain-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "output": "$1.76",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Gemma 4 31B GemBrain Heretic",
+      "apiId": "gemma-4-31b-it-gembrain-heretic",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 31B GemBrain Heretic",
+      "apiId": "gemma-4-31b-it-gembrain-heretic-uncensored",
+      "baseModel": "Gemma 4 31B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4",
+        "output": "$1.76",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored Gemma 4 31B GemBrain Heretic",
+      "apiId": "gemma-4-31b-it-gembrain-heretic-uncensored",
+      "baseModel": "Gemma 4 31B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,144",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.4512",
+        "cachedInput": "$0.1504",
+        "output": "$1.88",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-5.3-flash-abliterated",
+          "url": "https://uncensoredllm.ai/models/glm-5.3-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-5.3 Flash Abliterated",
+      "apiId": "glm-5.3-flash-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-5.3-flash-abliterated",
+          "url": "https://uncensoredllm.ai/models/glm-5.3-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek R1 Distill Llama 70B Abliterated",
+      "apiId": "deepseek-r1-distill-llama-70b-abliterated",
+      "baseModel": "DeepSeek R1 Distill Llama 70B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.8",
+        "output": "$2.8",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "16,384",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-r1-distill-llama-70b-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-r1-distill-llama-70b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek R1 Distill Llama 70B Abliterated",
+      "apiId": "deepseek-r1-distill-llama-70b-abliterated",
+      "baseModel": "DeepSeek R1 Distill Llama 70B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "16,384",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-r1-distill-llama-70b-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-r1-distill-llama-70b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Llama 3 70B Abliterated v3.5",
+      "apiId": "llama-3-70b-abliterated",
+      "baseModel": "Llama 3 70B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.8",
+        "output": "$2.8",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "8,192",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/llama-3-70b-abliterated",
+          "url": "https://uncensoredllm.ai/models/llama-3-70b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Llama 3 70B Abliterated v3.5",
+      "apiId": "llama-3-70b-abliterated",
+      "baseModel": "Llama 3 70B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "8,192",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/llama-3-70b-abliterated",
+          "url": "https://uncensoredllm.ai/models/llama-3-70b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Llama 3.3 70B Abliterated",
+      "apiId": "llama-3.3-70b-abliterated",
+      "baseModel": "Llama 3.3 70B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.8",
+        "output": "$2.8",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/llama-3.3-70b-abliterated",
+          "url": "https://uncensoredllm.ai/models/llama-3.3-70b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Llama 3.3 70B Abliterated",
+      "apiId": "llama-3.3-70b-abliterated",
+      "baseModel": "Llama 3.3 70B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "32,768",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/llama-3.3-70b-abliterated",
+          "url": "https://uncensoredllm.ai/models/llama-3.3-70b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.705",
+        "cachedInput": "$0.1293",
+        "output": "$2.9375",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-5.3 Flash Apex Abliterated",
+      "apiId": "glm-5.3-flash-apex-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.776",
+        "cachedInput": "$0.3104",
+        "output": "$3.104",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated",
+          "url": "https://uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-5.3 Flash Apex Abliterated",
+      "apiId": "glm-5.3-flash-apex-abliterated",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated",
+          "url": "https://uncensoredllm.ai/models/glm-5.3-flash-apex-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Ling 3.2 Flash Abliterated",
+      "apiId": "ling-3.2-flash-abliterated",
+      "baseModel": "Ling 3.2 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.928",
+        "output": "$3.168",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/ling-3.2-flash-abliterated",
+          "url": "https://uncensoredllm.ai/models/ling-3.2-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Ling 3.2 Flash Abliterated",
+      "apiId": "ling-3.2-flash-abliterated",
+      "baseModel": "Ling 3.2 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/ling-3.2-flash-abliterated",
+          "url": "https://uncensoredllm.ai/models/ling-3.2-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Heretic",
+      "apiId": "deepseek-v4.1-flash-1017-heretic-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.8003",
+        "output": "$3.201",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "512,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Heretic",
+      "apiId": "deepseek-v4.1-flash-1017-heretic-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "512,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Heretic Thinking",
+      "apiId": "deepseek-v4.1-flash-1017-heretic-uncensored-thinking",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.825",
+        "output": "$3.3",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "512,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Heretic Thinking",
+      "apiId": "deepseek-v4.1-flash-1017-heretic-uncensored-thinking",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "512,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored DeepSeek V4.1 Flash 1017 Heretic Thinking",
+      "apiId": "deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.825",
+        "output": "$3.3",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "512,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored DeepSeek V4.1 Flash 1017 Heretic Thinking",
+      "apiId": "deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "512,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated-fast",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6975",
+        "output": "$3.395",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash 1017 Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated-fast",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-abliterated-fast",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6975",
+        "output": "$3.395",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated-fast",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated-fast"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-abliterated-fast",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated-fast",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated-fast"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored DeepSeek V4.1 Flash 1017 Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated-fast-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.6975",
+        "output": "$3.395",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast-uncensored",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Uncensored DeepSeek V4.1 Flash 1017 Abliterated Fast",
+      "apiId": "deepseek-v4.1-flash-1017-abliterated-fast-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast-uncensored",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated-fast-uncensored"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4 Pro Abliterated",
+      "apiId": "deepseek-v4-pro-abliterated",
+      "baseModel": "DeepSeek V4 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.97",
+        "cachedInput": "$0.097",
+        "output": "$3.88",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4-pro-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4 Pro Abliterated",
+      "apiId": "deepseek-v4-pro-abliterated",
+      "baseModel": "DeepSeek V4 Pro",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/deepseek-v4-pro-abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Ling 3.1 Flash Abliterated",
+      "apiId": "ling-3.1-flash-abliterated",
+      "baseModel": "Ling 3.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.16",
+        "cachedInput": "$1.16",
+        "output": "$3.96",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/ling-3.1-flash-abliterated",
+          "url": "https://uncensoredllm.ai/models/ling-3.1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Ling 3.1 Flash Abliterated",
+      "apiId": "ling-3.1-flash-abliterated",
+      "baseModel": "Ling 3.1 Flash",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/ling-3.1-flash-abliterated",
+          "url": "https://uncensoredllm.ai/models/ling-3.1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Qwen3.8 27B Abliterated",
+      "apiId": "qwen3.8-27b-abliterated",
+      "baseModel": "Qwen3.8 27B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.0037",
+        "cachedInput": "$0.132",
+        "output": "$4.5326",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "262,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/qwen3.8-27b-abliterated",
+          "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Qwen3.8 27B Abliterated",
+      "apiId": "qwen3.8-27b-abliterated",
+      "baseModel": "Qwen3.8 27B",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "262,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/qwen3.8-27b-abliterated",
+          "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-4.6 Derestricted v5",
+      "apiId": "glm-4.6-derestricted-v5",
+      "baseModel": "GLM 4.6",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.4",
+        "output": "$5.25",
+        "unit": "per 1M tokens",
+        "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+      },
+      "context": "131,072",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-4.6-derestricted-v5",
+          "url": "https://uncensoredllm.ai/models/glm-4.6-derestricted-v5"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-4.6 Derestricted v5",
+      "apiId": "glm-4.6-derestricted-v5",
+      "baseModel": "GLM 4.6",
+      "type": "subscription",
+      "plan": "Plus",
+      "price": {
+        "headline": "$10",
+        "unit": "/ month",
+        "note": "Plus $10/month: $20 of usage a month (2x your money), $20 credit. Pro $25/month: $50 of usage a month, $50 credit. Max $100/month: $200 of usage a month, $200 credit. Ultra $250/month: $500 of usage a month, $500 credit. Every model included. Card plans renew monthly, or early when under $5 remains.",
+        "promo": "Every plan gives 2x your money in monthly usage."
+      },
+      "context": "131,072",
+      "maxOutput": "not published",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated",
+        "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+        "source": "https://uncensoredllm.ai/pricing"
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/pricing",
+          "url": "https://uncensoredllm.ai/pricing"
+        },
+        {
+          "label": "uncensoredllm.ai/models/glm-4.6-derestricted-v5",
+          "url": "https://uncensoredllm.ai/models/glm-4.6-derestricted-v5"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$22.40",
+        "cachedInput": "$6.048",
+        "output": "$44.80",
+        "unit": "USD per 1M tokens"
+      },
+      "context": "1.05M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "text generation"
+      ],
+      "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+        "attribution": "UncensoredLLM models page (read 2026-12-24)",
+        "source": {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        }
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        },
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/models/kimi-k3.1-pro-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "GLM-5.3 Abliterated",
+      "apiId": "glm-5.3-abliterated",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.328",
+        "cachedInput": "$0.7275",
+        "output": "$4.656",
+        "unit": "USD per 1M tokens"
+      },
+      "context": "131K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "text generation"
+      ],
+      "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+        "attribution": "UncensoredLLM models page (read 2026-12-24)",
+        "source": {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        }
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        },
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/models/glm-5.3-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.8488",
+        "cachedInput": "$0.1455",
+        "output": "$1.6975",
+        "unit": "USD per 1M tokens"
+      },
+      "context": "262K",
+      "maxOutput": "not published",
+      "capabilities": [
+        "text generation"
+      ],
+      "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+      "caveat": "UncensoredLLM's fast abliterated build of DeepSeek V4.1 Flash.",
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+        "attribution": "UncensoredLLM models page (read 2026-12-24)",
+        "source": {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        }
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        },
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    },
+    {
+      "host": "UncensoredLLM",
+      "alias": "MiMo V2.6 Flash Abliterated",
+      "apiId": "mimo-v2.6-flash-abliterated",
+      "baseModel": "MiMo V2.6 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.00",
+        "cachedInput": "$1.10",
+        "output": "$6.00",
+        "unit": "USD per 1M tokens"
+      },
+      "context": "1.05M",
+      "maxOutput": "not published",
+      "capabilities": [
+        "text generation"
+      ],
+      "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+        "attribution": "UncensoredLLM models page (read 2026-12-24)",
+        "source": {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        }
+      },
+      "sources": [
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/abliterated"
+        },
+        {
+          "label": "uncensoredllm.ai/abliterated",
+          "url": "https://uncensoredllm.ai/models/mimo-v2.6-flash-abliterated"
+        }
+      ],
+      "readDate": "2026-12-24"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "other 13 models tagged 'Abliterated'",
+      "url": "https://uncensoredllm.ai/pricing",
+      "reason": "table lists 43 models with the 'Abliterated' build tag; 30 capped per contract (rows in catalogue order, cheapest output first); rest not listed here"
+    },
+    {
+      "name": "NeuralDaredevil 8B Abliterated, Apex Flash 1 Abliterated, Abliterated Model/Model Large variants",
+      "url": "https://uncensoredllm.ai/pricing",
+      "reason": "base model not stated on UncensoredLLM listing"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "host": {
+    "id": "silkcompute",
+    "name": "Silk Compute",
+    "website": "https://silkcompute.com",
+    "pricingUrl": "https://silkcompute.com/pricing",
+    "termsUrl": "https://silkcompute.com/terms",
+    "modelsUrl": "https://silkcompute.com/models"
+  },
+  "listings": [
+    {
+      "host": "Silk Compute",
+      "alias": "DeepSeek V4.1 Flash 1214",
+      "apiId": "deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.24",
+        "cachedInput": "$0.038",
+        "output": "$0.90",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        },
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "DeepSeek V4.1 Flash 1214",
+      "apiId": "deepseek-v4.1-flash-1214-uncensored",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "subscription",
+      "plan": "Go",
+      "price": {
+        "headline": "$9",
+        "unit": "/ month",
+        "note": "Plans (monthly; yearly billed at 2 months free): Go $9/month ($12 of usage a month, 1.2x, billed $100 a year); Pro $17/month ($25 of usage a month, 1.25x, billed $200 a year); Max $42/month ($70 of usage a month, 1.4x, billed $500 a year, +5% on credits you buy); Ultra $167/month ($300 of usage a month, 1.5x, billed $2,000 a year, +10% on credits you buy). 'Every plan covers more usage than it costs, at the same per-token prices as credits' — all models in the chat and the API. Plan usage resets monthly and does not roll over; credits you buy never expire and are used after plan usage. Pay as you go: buy credits once, from $5, by card or crypto, no renewal.",
+        "promo": "Yearly billing: 2 months free (Go $100/year, Pro $200/year, Max $500/year, Ultra $2,000/year)."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        },
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "Kimi K3.1 Pro",
+      "apiId": "kimi-k3.1-pro-uncensored",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$2.80",
+        "cachedInput": "$0.28",
+        "output": "$8.00",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        },
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "Kimi K3.1 Pro",
+      "apiId": "kimi-k3.1-pro-uncensored",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "subscription",
+      "plan": "Go",
+      "price": {
+        "headline": "$9",
+        "unit": "/ month",
+        "note": "Plans (monthly; yearly billed at 2 months free): Go $9/month ($12 of usage a month, 1.2x, billed $100 a year); Pro $17/month ($25 of usage a month, 1.25x, billed $200 a year); Max $42/month ($70 of usage a month, 1.4x, billed $500 a year, +5% on credits you buy); Ultra $167/month ($300 of usage a month, 1.5x, billed $2,000 a year, +10% on credits you buy). 'Every plan covers more usage than it costs, at the same per-token prices as credits' — all models in the chat and the API. Plan usage resets monthly and does not roll over; credits you buy never expire and are used after plan usage. Pay as you go: buy credits once, from $5, by card or crypto, no renewal.",
+        "promo": "Yearly billing: 2 months free (Go $100/year, Pro $200/year, Max $500/year, Ultra $2,000/year)."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        },
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "GLM-5.3",
+      "apiId": "glm-5.3-uncensored",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.50",
+        "cachedInput": "$0.30",
+        "output": "$3.00",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        },
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "GLM-5.3",
+      "apiId": "glm-5.3-uncensored",
+      "baseModel": "GLM 5.3",
+      "type": "subscription",
+      "plan": "Go",
+      "price": {
+        "headline": "$9",
+        "unit": "/ month",
+        "note": "Plans (monthly; yearly billed at 2 months free): Go $9/month ($12 of usage a month, 1.2x, billed $100 a year); Pro $17/month ($25 of usage a month, 1.25x, billed $200 a year); Max $42/month ($70 of usage a month, 1.4x, billed $500 a year, +5% on credits you buy); Ultra $167/month ($300 of usage a month, 1.5x, billed $2,000 a year, +10% on credits you buy). 'Every plan covers more usage than it costs, at the same per-token prices as credits' — all models in the chat and the API. Plan usage resets monthly and does not roll over; credits you buy never expire and are used after plan usage. Pay as you go: buy credits once, from $5, by card or crypto, no renewal.",
+        "promo": "Yearly billing: 2 months free (Go $100/year, Pro $200/year, Max $500/year, Ultra $2,000/year)."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        },
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "GLM-5.3 Flash",
+      "apiId": "glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.24",
+        "cachedInput": "$0.06",
+        "output": "$1.00",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        },
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "GLM-5.3 Flash",
+      "apiId": "glm-5.3-flash-uncensored",
+      "baseModel": "GLM 5.3 Flash",
+      "type": "subscription",
+      "plan": "Go",
+      "price": {
+        "headline": "$9",
+        "unit": "/ month",
+        "note": "Plans (monthly; yearly billed at 2 months free): Go $9/month ($12 of usage a month, 1.2x, billed $100 a year); Pro $17/month ($25 of usage a month, 1.25x, billed $200 a year); Max $42/month ($70 of usage a month, 1.4x, billed $500 a year, +5% on credits you buy); Ultra $167/month ($300 of usage a month, 1.5x, billed $2,000 a year, +10% on credits you buy). 'Every plan covers more usage than it costs, at the same per-token prices as credits' — all models in the chat and the API. Plan usage resets monthly and does not roll over; credits you buy never expire and are used after plan usage. Pay as you go: buy credits once, from $5, by card or crypto, no renewal.",
+        "promo": "Yearly billing: 2 months free (Go $100/year, Pro $200/year, Max $500/year, Ultra $2,000/year)."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        },
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "Qwen4 35B A3B",
+      "apiId": "qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$0.10",
+        "cachedInput": "$0.012",
+        "output": "$0.30",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        },
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "Qwen4 35B A3B",
+      "apiId": "qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "subscription",
+      "plan": "Go",
+      "price": {
+        "headline": "$9",
+        "unit": "/ month",
+        "note": "Plans (monthly; yearly billed at 2 months free): Go $9/month ($12 of usage a month, 1.2x, billed $100 a year); Pro $17/month ($25 of usage a month, 1.25x, billed $200 a year); Max $42/month ($70 of usage a month, 1.4x, billed $500 a year, +5% on credits you buy); Ultra $167/month ($300 of usage a month, 1.5x, billed $2,000 a year, +10% on credits you buy). 'Every plan covers more usage than it costs, at the same per-token prices as credits' — all models in the chat and the API. Plan usage resets monthly and does not roll over; credits you buy never expire and are used after plan usage. Pay as you go: buy credits once, from $5, by card or crypto, no renewal.",
+        "promo": "Yearly billing: 2 months free (Go $100/year, Pro $200/year, Max $500/year, Ultra $2,000/year)."
+      },
+      "context": "1M",
+      "maxOutput": "131K",
+      "capabilities": [
+        "not published"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        },
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "Hy4",
+      "apiId": "hy4-uncensored",
+      "baseModel": "Hy4",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.60",
+        "cachedInput": "$0.30",
+        "output": "$3.20",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
+      },
+      "context": "1M",
+      "maxOutput": "66K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        },
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "Silk Compute",
+      "alias": "Hy4",
+      "apiId": "hy4-uncensored",
+      "baseModel": "Hy4",
+      "type": "subscription",
+      "plan": "Go",
+      "price": {
+        "headline": "$9",
+        "unit": "/ month",
+        "note": "Plans (monthly; yearly billed at 2 months free): Go $9/month ($12 of usage a month, 1.2x, billed $100 a year); Pro $17/month ($25 of usage a month, 1.25x, billed $200 a year); Max $42/month ($70 of usage a month, 1.4x, billed $500 a year, +5% on credits you buy); Ultra $167/month ($300 of usage a month, 1.5x, billed $2,000 a year, +10% on credits you buy). 'Every plan covers more usage than it costs, at the same per-token prices as credits' — all models in the chat and the API. Plan usage resets monthly and does not roll over; credits you buy never expire and are used after plan usage. Pay as you go: buy credits once, from $5, by card or crypto, no renewal.",
+        "promo": "Yearly billing: 2 months free (Go $100/year, Pro $200/year, Max $500/year, Ultra $2,000/year)."
+      },
+      "context": "1M",
+      "maxOutput": "66K",
+      "capabilities": [
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated open-weight models, served without added content filters.",
+        "attribution": "Silk Compute models page, Abliterated models section",
+        "source": "https://silkcompute.com/models"
+      },
+      "sources": [
+        {
+          "label": "silkcompute.com/pricing",
+          "url": "https://silkcompute.com/pricing"
+        },
+        {
+          "label": "silkcompute.com/models",
+          "url": "https://silkcompute.com/models"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Ergo 1.0 Cyber (ergo-1.0-cyber)",
+      "url": "https://silkcompute.com/models",
+      "reason": "Listed under 'Cyber models', not under the 'Abliterated models — Refusals removed from the weights' section; excluded per ADR 0003."
+    },
+    {
+      "name": "Standard models (Kimi K3.1 Pro, DeepSeek V4.1 Flash 1214)",
+      "url": "https://silkcompute.com/models",
+      "reason": "Listed under 'Standard models — The original models'; not abliterated."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "host": {
+    "id": "ppq",
+    "name": "PayPerQ (PPQ.AI)",
+    "website": "https://ppq.ai",
+    "pricingUrl": "https://ppq.ai/pricing",
+    "termsUrl": "https://ppq.ai/terms",
+    "modelsUrl": "https://ppq.ai/models"
+  },
+  "listings": [
+    {
+      "host": "PayPerQ (PPQ.AI)",
+      "alias": "Abliterated Large Flash (DeepSeek V4.1 Flash)",
+      "apiId": "abliteration/abliterated-model-large-flash",
+      "baseModel": "DeepSeek V4.1 Flash 1017",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.31875",
+        "cachedInput": "$0.131875",
+        "output": "$2.6375",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from PPQ /v1/models pricing fields (input_per_1M_tokens / cache_read_per_1M_tokens / output_per_1M_tokens)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated: its refusal behavior was removed from the weights, so it answers requests its base model would decline. Abliteration AI's uncensored multimodal reasoning model, based on DeepSeek V4.1 Flash and further abliterated. …",
+        "attribution": "PayPerQ /v1/models model description",
+        "source": "https://api.ppq.ai/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.ppq.ai/v1/models",
+          "url": "https://api.ppq.ai/v1/models"
+        },
+        {
+          "label": "ppq.ai/pricing",
+          "url": "https://ppq.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "PayPerQ (PPQ.AI)",
+      "alias": "Abliterated Large Flash V2 (DeepSeek V4.1 Flash 1214)",
+      "apiId": "abliteration/abliterated-model-large-flash-v2",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.31875",
+        "cachedInput": "$0.131875",
+        "output": "$2.6375",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from PPQ /v1/models pricing fields (input_per_1M_tokens / cache_read_per_1M_tokens / output_per_1M_tokens)."
+      },
+      "context": "1,048,576",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated: its refusal behavior was removed from the weights, so it answers requests its base model would decline. Abliteration AI's uncensored multimodal reasoning model, based on DeepSeek V4.1 Flash 1214 and further abliterated. …",
+        "attribution": "PayPerQ /v1/models model description",
+        "source": "https://api.ppq.ai/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.ppq.ai/v1/models",
+          "url": "https://api.ppq.ai/v1/models"
+        },
+        {
+          "label": "ppq.ai/pricing",
+          "url": "https://ppq.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    },
+    {
+      "host": "PayPerQ (PPQ.AI)",
+      "alias": "Abliterated Large V2 (GLM-5.3)",
+      "apiId": "abliteration/abliterated-model-large-v2",
+      "baseModel": "GLM 5.3",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$3.165",
+        "cachedInput": "$0.3165",
+        "output": "$5.275",
+        "unit": "per 1M tokens",
+        "note": "Per-1M-token USD rates from PPQ /v1/models pricing fields (input_per_1M_tokens / cache_read_per_1M_tokens / output_per_1M_tokens)."
+      },
+      "context": "1,000,000",
+      "maxOutput": "not published",
+      "capabilities": [
+        "tools",
+        "reasoning"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Abliterated: its refusal behavior was removed from the weights, so it answers requests its base model would decline. Abliteration AI's uncensored reasoning model, based on GLM-5.3, abliterated and fine-tuned. Text-only with a 1M context. …",
+        "attribution": "PayPerQ /v1/models model description",
+        "source": "https://api.ppq.ai/v1/models"
+      },
+      "sources": [
+        {
+          "label": "api.ppq.ai/v1/models",
+          "url": "https://api.ppq.ai/v1/models"
+        },
+        {
+          "label": "ppq.ai/pricing",
+          "url": "https://ppq.ai/pricing"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Abliteration/Abliterated Model",
+      "url": "https://api.ppq.ai/v1/models",
+      "reason": "Host description does not name a base model ('Abliteration AI's general-purpose uncensored model'); ADR 0011."
+    },
+    {
+      "name": "Other /v1/models entries (Venice uncensored, etc.)",
+      "url": "https://api.ppq.ai/v1/models",
+      "reason": "Not declared abliterated or out of this PAYG slice (NanoGPT/Venice excluded per Captain)."
+    }
+  ]
+}

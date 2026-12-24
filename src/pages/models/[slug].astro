@@ -13,6 +13,15 @@ const release = slug ? getRelease(slug) : undefined;
 if (!release) Astro.response.status = 404;
 
 const dir = Astro.url.searchParams.get("d") === "d2" ? "d2" : "d1";
+const includeDeprecated = Astro.url.searchParams.get("deprecated") === "1";
+const deprecatedParams = new URLSearchParams(Astro.url.searchParams);
+deprecatedParams.delete("deprecated");
+deprecatedParams.delete("compare");
+if (!includeDeprecated) deprecatedParams.set("deprecated", "1");
+const deprecatedQuery = deprecatedParams.toString();
+const deprecatedHref = release
+  ? `/models/${release.slug}${deprecatedQuery ? `?${deprecatedQuery}` : ""}`
+  : "/";
 const title = release ? releaseTitle(release) : "Not found";
 ---
 
@@ -24,6 +33,14 @@ const title = release ? releaseTitle(release) : "Not found";
   noindex={!release}
 >
   <main class="dir-scope" data-dir={dir}>
-    {release ? <ReleaseBody release={release} /> : <NotFoundBody />}
+    {release ? (
+      <ReleaseBody
+        release={release}
+        includeDeprecated={includeDeprecated}
+        deprecatedHref={deprecatedHref}
+      />
+    ) : (
+      <NotFoundBody slug={slug} />
+    )}
   </main>
 </Base>

@@ -1,7 +1,7 @@
-import { defineConfig } from "cf/config";
+import { bindings, defineConfig } from "cf/config";
 
 // One Worker renders every page from the bundled catalog in src/data/catalog.json.
-// No bindings, no database: the catalog ships with the build.
+// ASSETS is the only binding; there is no database or secret.
 export default defineConfig({
   worker: {
     name: "nullpages",
@@ -9,5 +9,9 @@ export default defineConfig({
     compatibilityFlags: ["nodejs_compat"],
     observability: { enabled: true },
     previewUrls: false,
+    domains: ["nullpages.aeglelabs.dev"],
+    env: {
+      ASSETS: bindings.assets(),
+    },
   },
 });

@@ -1,0 +1,135 @@
+{
+  "host": {
+    "id": "logits",
+    "name": "Logits",
+    "operator": "Logits Inc.",
+    "website": "https://logits.com",
+    "pricingUrl": "https://logits.com/inference",
+    "termsUrl": "https://logits.com/terms",
+    "modelsUrl": "https://logits.com/inference",
+    "country": "United States",
+    "modelsEndpoint": "https://api.logits.com/models"
+  },
+  "listings": [
+    {
+      "host": "Logits",
+      "alias": "Kimi K3.1 Pro Abliterated",
+      "apiId": "logits/kimi-k3.1-pro-abliterated",
+      "baseModel": "Kimi K3.1 Pro",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$4.00",
+        "cachedInput": "$0.40",
+        "output": "$20.00",
+        "unit": "per 1M tokens"
+      },
+      "context": "1,048,576",
+      "maxOutput": "1,048,576",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "vision",
+        "video"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Our abliterated version of Kimi K3.1 Pro: we removed its refusal direction from the weights. Same API as the original.",
+        "attribution": "Logits model page",
+        "source": "https://logits.com/inference/kimi-k3.1-pro-abliterated"
+      },
+      "sources": [
+        {
+          "label": "logits.com/inference/kimi-k3.1-pro-abliterated",
+          "url": "https://logits.com/inference/kimi-k3.1-pro-abliterated"
+        },
+        {
+          "label": "logits.com/changelog",
+          "url": "https://logits.com/changelog"
+        },
+        {
+          "label": "api.logits.com/models",
+          "url": "https://api.logits.com/models"
+        },
+        {
+          "label": "api.logits.com/v1/models",
+          "url": "https://api.logits.com/v1/models"
+        },
+        {
+          "label": "logits.com/terms",
+          "url": "https://logits.com/terms"
+        },
+        {
+          "label": "huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated",
+          "url": "https://huggingface.co/logitshq/Kimi-K3.1-Pro-Abliterated"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file"
+      ]
+    },
+    {
+      "host": "Logits",
+      "alias": "DeepSeek V4.1 Flash Abliterated",
+      "apiId": "logits/deepseek-v4.1-flash-abliterated",
+      "baseModel": "DeepSeek V4.1 Flash 1214",
+      "type": "pay-as-you-go",
+      "price": {
+        "input": "$1.00",
+        "cachedInput": "$0.10",
+        "output": "$2.00",
+        "unit": "per 1M tokens",
+        "note": "Price from changelog: 'Model ID, aliases, limits and pricing ($1.00 input, $0.10 cached input and $2.00 output per million tokens) are unchanged.' Price from changelog: 'Model ID, aliases, limits and pricing ($1.00 input, $0.10 cached input and $2.00 output per million tokens) are unchanged.' From api.logits.com/models: prompt 0.000001, cached_prompt 0.0000001, completion 0.000002 USD per token"
+      },
+      "context": "1,048,576",
+      "maxOutput": "393,216",
+      "capabilities": [
+        "tools",
+        "reasoning",
+        "structured_output",
+        "streaming"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Our abliterated version of DeepSeek V4.1 Flash 1214: we removed its refusal direction from the weights. Same API as the original.",
+        "attribution": "Logits model page",
+        "source": "https://logits.com/inference/deepseek-v4.1-flash-abliterated"
+      },
+      "sources": [
+        {
+          "label": "logits.com/inference/deepseek-v4.1-flash-abliterated",
+          "url": "https://logits.com/inference/deepseek-v4.1-flash-abliterated"
+        },
+        {
+          "label": "logits.com/changelog",
+          "url": "https://logits.com/changelog"
+        },
+        {
+          "label": "api.logits.com/models",
+          "url": "https://api.logits.com/models"
+        },
+        {
+          "label": "api.logits.com/v1/models",
+          "url": "https://api.logits.com/v1/models"
+        },
+        {
+          "label": "logits.com/terms",
+          "url": "https://logits.com/terms"
+        },
+        {
+          "label": "huggingface.co/logitshq/DeepSeek-V4.1-Flash-Abliterated",
+          "url": "https://huggingface.co/logitshq/DeepSeek-V4.1-Flash-Abliterated"
+        }
+      ],
+      "readDate": "2026-12-22",
+      "modalities": [
+        "text",
+        "image"
+      ]
+    }
+  ],
+  "candidatesNotIncluded": []
+}

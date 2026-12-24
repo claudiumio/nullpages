@@ -1,0 +1,63 @@
+{
+  "host": {
+    "id": "inferway",
+    "name": "Inferway",
+    "operator": "GWMM LLC (operating as Inferway)",
+    "website": "https://inferway.ai",
+    "pricingUrl": "https://inferway.ai/pricing",
+    "termsUrl": "https://inferway.ai/terms",
+    "modelsUrl": "https://inferway.ai/model/qwen4-35b-a3b-uncensored"
+  },
+  "listings": [
+    {
+      "host": "Inferway",
+      "alias": "Qwen4 35B-A3B Uncensored",
+      "apiId": "qwen/qwen4-35b-a3b-uncensored",
+      "baseModel": "Qwen4 35B-A3B",
+      "type": "free tier",
+      "price": {
+        "input": "$0",
+        "output": "$0",
+        "headline": "Free tier",
+        "unit": "per token",
+        "note": "Registered free accounts: up to 1,500,000 token-equivalents a day on this model (reset at 00:00 UTC), with no separate request-rate or concurrency cap and no per-request input or output token cap. Anonymous playground: 500,000 tokens per rolling 24 hours per IP. Paid list rate: $0.048 input / $0.288 output / $0.0024 cached input per 1M tokens; context 1M, max output 256K."
+      },
+      "context": "1M",
+      "maxOutput": "256K",
+      "capabilities": [
+        "chat",
+        "streaming",
+        "tool calling",
+        "vision"
+      ],
+      "declaredAbliterated": true,
+      "quote": {
+        "text": "Qwen4 35B-A3B Uncensored is an abliterated model tuned to reduce unnecessary refusals.",
+        "attribution": "Inferway model page",
+        "source": "https://inferway.ai/model/qwen4-35b-a3b-uncensored"
+      },
+      "sources": [
+        {
+          "label": "inferway.ai/model/qwen4-35b-a3b-uncensored",
+          "url": "https://inferway.ai/model/qwen4-35b-a3b-uncensored"
+        },
+        {
+          "label": "inferway.ai/pricing",
+          "url": "https://inferway.ai/pricing"
+        },
+        {
+          "label": "inferway.ai/terms",
+          "url": "https://inferway.ai/terms"
+        }
+      ],
+      "readDate": "2026-12-22"
+    }
+  ],
+  "candidatesNotIncluded": [
+    {
+      "name": "Other Uncensored models (qwen3.8-27b-uncensored, deepseek-v4.1-uncensored, kimi-k3.1-pro-uncensored, glm-5.3-flash-uncensored)",
+      "url": "https://inferway.ai/pricing",
+      "reason": "No free-tier badge or published free allowance, and no abliterated declaration on the listing"
+    }
+  ]
+}
