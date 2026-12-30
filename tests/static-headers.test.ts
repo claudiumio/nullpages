@@ -12,9 +12,10 @@ describe("static asset headers", () => {
   it("match the headers on rendered pages", async () => {
     const rules = readFileSync("public/_headers", "utf8").split("\n");
     expect(rules[0]).toBe("/*");
+    const end = rules.indexOf("", 1);
     const assets = new Headers(
       rules
-        .slice(1)
+        .slice(1, end === -1 ? undefined : end)
         .filter(Boolean)
         .map((line) => {
           const at = line.indexOf(":");
