@@ -98,7 +98,7 @@ describe("deprecated listings outside the model page", () => {
     const tiles = (await renderBody(item, true)).split('<li class="tile"').slice(1);
     const badged = tiles.filter((tile) => tile.includes('class="tile-cheapest"'));
     expect(badged).toHaveLength(1);
-    expect(badged[0]).toContain('class="host-name">Live A<');
+    expect(badged[0]).toMatch(/class="host-name"[^>]*>Live A</);
   });
 });
 

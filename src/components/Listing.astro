@@ -21,6 +21,7 @@ interface Props {
 
 const { listing, title, hostPage, id, span, lead, cheapest, open, showType, showUnit, showRead } = Astro.props;
 const price = listing.price;
+const hostId = `${id ?? "tile"}-host`;
 const renamed = listing.alias && normalizeSearch(listing.alias) !== normalizeSearch(title);
 const features = [
   ...new Set([...listing.capabilities, ...(listing.modalities ?? [])].map((name) => name.toLowerCase())),
@@ -44,9 +45,9 @@ function attribution(text: string): string {
 <li class="tile" id={id} data-offer={listing.type} data-span={span} data-lead={lead ? "" : undefined} data-cheapest={cheapest ? "" : undefined} data-deprecated={listing.deprecated ? "true" : undefined}>
   <h3 class="visually-hidden">{listing.host}</h3>
   <details class="tile-fold" open={open || listing.type === "chat only"}>
-    <summary class="tile-head">
+    <summary class="tile-head" aria-labelledby={hostId}>
       {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
-      <h3 class="host-name">{listing.host}</h3>
+      <h3 class="host-name" id={hostId}>{listing.host}</h3>
       {listing.plan && <span class="plan">{listing.plan}</span>}
       {listing.br && <span class="tile-br" aria-hidden="true">Brazilian company</span>}
       {cheapest && <span class="tile-cheapest"><Lowest class="icon" aria-hidden="true" />Cheapest input</span>}
@@ -81,7 +82,7 @@ function attribution(text: string): string {
     {listing.apiId && listing.apiId !== title && <div><dt>API id</dt><dd><code>{listing.apiId}</code></dd></div>}
   </dl>
 
-  <a class="tile-link" href={hostPage} target="_blank" rel="noopener noreferrer">Check price at {listing.host}<ExternalLink class="icon" aria-hidden="true" /></a>
+  <a class="tile-link" href={hostPage} target="_blank" rel="noopener noreferrer">Check price at {listing.host}<ExternalLink class="icon" aria-hidden="true" /><span class="visually-hidden"> (opens in a new tab)</span></a>
 
   <details class="tile-more" open={open || listing.type === "chat only"}>
     <summary>Evidence, billing and sources<span class="visually-hidden"> for {listing.host}</span></summary>
@@ -90,7 +91,7 @@ function attribution(text: string): string {
         <blockquote>“{listing.abliteration.text}”</blockquote>
         <figcaption>
           {attribution(listing.abliteration.attribution)} ·{" "}
-          <a href={listing.abliteration.source.url} target="_blank" rel="noopener noreferrer">{listing.abliteration.source.label}</a>
+          <a href={listing.abliteration.source.url} target="_blank" rel="noopener noreferrer">{listing.abliteration.source.label}<span class="visually-hidden"> (opens in a new tab)</span></a>
         </figcaption>
       </figure>
     )}
@@ -99,7 +100,7 @@ function attribution(text: string): string {
         <blockquote>“{listing.quote.text}”</blockquote>
         <figcaption>
           Host terms · {attribution(listing.quote.attribution)} ·{" "}
-          <a href={listing.quote.source.url} target="_blank" rel="noopener noreferrer">{listing.quote.source.label}</a>
+          <a href={listing.quote.source.url} target="_blank" rel="noopener noreferrer">{listing.quote.source.label}<span class="visually-hidden"> (opens in a new tab)</span></a>
         </figcaption>
       </figure>
     )}
@@ -110,13 +111,13 @@ function attribution(text: string): string {
     {listing.br && (
       <p>
         {listing.br.entity} · CNPJ {listing.br.cnpj} · {listing.br.place} ·{" "}
-        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms</a>
+        <a href={listing.br.termsUrl} target="_blank" rel="noopener noreferrer">terms<span class="visually-hidden"> (opens in a new tab)</span></a>
       </p>
     )}
     <p class="source-links">
       Sources{showRead && ` read ${listing.readDate}`}:
       {listing.sources.map((source) => (
-        <a href={source.url} target="_blank" rel="noopener noreferrer">{labelFor(source)}</a>
+        <a href={source.url} target="_blank" rel="noopener noreferrer">{labelFor(source)}<span class="visually-hidden"> (opens in a new tab)</span></a>
       ))}
     </p>
   </details>
