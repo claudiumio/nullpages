@@ -2,8 +2,8 @@
 import Base from "../../layouts/Base.astro";
 import ReleaseBody from "../../components/ReleaseBody.astro";
 import NotFoundBody from "../../components/NotFoundBody.astro";
-import { getRelease, legacySlugs, releaseTitle } from "../../data/catalog";
-import { releaseDescription, releaseSchema } from "../../seo";
+import { getRelease, legacySlugs } from "../../data/catalog";
+import { releaseDescription, releasePageTitle, releaseSchema } from "../../seo";
 
 const { slug } = Astro.params;
 if (slug && Object.hasOwn(legacySlugs, slug)) {
@@ -22,11 +22,11 @@ const deprecatedQuery = deprecatedParams.toString();
 const deprecatedHref = release
   ? `/models/${release.slug}${deprecatedQuery ? `?${deprecatedQuery}` : ""}`
   : "/";
-const title = release ? releaseTitle(release) : "Not found";
+
 ---
 
 <Base
-  title={release ? `${title}: API hosts and prices — NullPages` : "Not found — NullPages"}
+  title={release ? releasePageTitle(release) : "Not found — NullPages"}
   dir={dir}
   description={release ? releaseDescription(release) : undefined}
   schema={release ? releaseSchema(release) : undefined}

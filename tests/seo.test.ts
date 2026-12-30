@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { releases, releaseTitle } from "../src/data/catalog";
-import { llmsTxt, releaseSchema, sitemapXml } from "../src/seo";
+import { llmsTxt, releaseDescription, releasePageTitle, releaseSchema, sitemapXml } from "../src/seo";
 
 const urls = releases.map((release) => `https://nullpages.aeglelabs.dev/models/${release.slug}`);
 
@@ -26,6 +26,13 @@ describe("search and agent discovery", () => {
       }
     }
     expect(text).not.toContain("undefined");
+  });
+
+  it("keeps every model title and meta description within SERP limits", () => {
+    for (const release of releases) {
+      expect(releasePageTitle(release).length, release.slug).toBeLessThanOrEqual(70);
+      expect(releaseDescription(release).length, release.slug).toBeLessThanOrEqual(160);
+    }
   });
 
   it("points robots.txt at the sitemap and describes a model page", () => {

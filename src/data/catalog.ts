@@ -363,11 +363,9 @@ export function filterDirectory(items: Release[], options: DirectoryFilters): Re
     );
   }
   if (options.sort === "providers") {
-    return [...filtered].sort(
-      (a, b) =>
-        new Set(activeListings(b).map((l) => l.host)).size -
-          new Set(activeListings(a).map((l) => l.host)).size || a.baseModel.localeCompare(b.baseModel, "en"),
-    );
+    const hosts = (release: Release) =>
+      new Set(matchingListings(release, { offer, host }).map((listing) => listing.host)).size;
+    return [...filtered].sort((a, b) => hosts(b) - hosts(a) || a.baseModel.localeCompare(b.baseModel, "en"));
   }
   return [...filtered].sort((a, b) => a.baseModel.localeCompare(b.baseModel, "en"));
 }
