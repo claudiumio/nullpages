@@ -395,7 +395,7 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
       </div>
 
       {chips.length > 0 && (
-        <div class="chips" aria-label="Active filters">
+        <div class="chips" role="group" aria-label="Active filters">
           {chips.map((chip) => (
             <a class="chip" href={chip.href}><span class="visually-hidden">Remove filter: </span>{chip.label} <Close class="icon" aria-hidden="true" /></a>
           ))}

@@ -86,6 +86,24 @@ test("the skip link moves keyboard focus to the main heading", async ({ page }) 
   await expect(page.locator("#main-content")).toBeFocused();
 });
 
+test("lands the skip link on the heading of a 404 and names the active filters", async ({ page }) => {
+  await page.goto("/models/nope");
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".skip-link")).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("h1#main-content")).toBeFocused();
+  await open(page, "/?q=kimi");
+  await expect(page.getByRole("group", { name: "Active filters" })).toBeVisible();
+});
+
+test("exposes every host tile as a heading beside its disclosure", async ({ page }) => {
+  await open(page, "/models/kimi-k3-1-pro-abliterated");
+  const headings = page.locator(".bento > .tile > h3");
+  await expect(headings.first()).toHaveText("NotHoly");
+  await expect(headings.nth(1)).toHaveText("Venice");
+  await expect(headings).toHaveCount(await page.locator(".bento > .tile").count());
+});
+
 test.describe("directory", () => {
   test("searches from the keyboard, opens a model and returns to the same results", async ({ page }) => {
     await open(page, "/");

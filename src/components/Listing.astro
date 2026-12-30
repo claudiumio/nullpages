@@ -42,6 +42,7 @@ function attribution(text: string): string {
 ---
 
 <li class="tile" id={id} data-offer={listing.type} data-span={span} data-lead={lead ? "" : undefined} data-cheapest={cheapest ? "" : undefined} data-deprecated={listing.deprecated ? "true" : undefined}>
+  <h3 class="visually-hidden">{listing.host}</h3>
   <details class="tile-fold" open={open || listing.type === "chat only"}>
     <summary class="tile-head">
       {listing.br && <BrSeal cnpj={listing.br.cnpj} />}

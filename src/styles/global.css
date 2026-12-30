@@ -566,7 +566,7 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   font-weight: 700;
   font-size: 30px;
   line-height: 1;
-  color: var(--line-strong);
+  color: var(--muted);
   padding-top: 3px;
 }
 .model-logo {
@@ -907,7 +907,8 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   .specs-grid { grid-template-columns: minmax(0, 1fr); }
   :root { --bar: 0px; }
   .topbar { position: static; padding: 4px 16px; }
-  .controls a { min-height: 40px; }
+  .brand { display: inline-flex; align-items: center; min-height: 44px; }
+  .controls a { min-height: 44px; }
   .page { padding: 20px 16px 44px; }
   .release-page { padding-top: 0; }
   .page-title { font-size: 25px; }
@@ -951,8 +952,8 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   .search__key, .term-cmd { display: none; }
   .model-name { display: contents; }
   .model-name .title-dot { display: none; }
-  .dir-scope .sort-links a { min-height: 40px; }
-  .chip { min-height: 36px; }
+  .dir-scope .sort-links a { min-height: 44px; }
+  .chip { min-height: 44px; }
   .rail-form .rail-apply { grid-column: 1 / -1; }
   .rail .facet-links { display: none; }
   .listings { padding-right: 0; }
@@ -962,7 +963,8 @@ span.facet__row .facet__box { border-color: var(--line-strong); }
   .model-arrow { display: none; }
   .model-initial { font-size: 24px; }
   .thumb { position: static; flex-direction: row; flex-wrap: wrap; border-left: 0; border-top: 1px solid var(--line-strong); margin-top: 16px; }
-  .thumb a, .thumb span { min-height: 44px; min-width: 34px; flex: 1 0 34px; border-bottom: 0; border-right: 1px solid var(--line); }
+  .thumb a, .thumb span { min-height: 44px; min-width: 44px; flex: 1 0 44px; border-bottom: 0; border-right: 1px solid var(--line); }
+  .dir-scope .tile-link, .tile-more summary, .fineprint summary, .guide-sources summary { min-height: 44px; align-items: center; }
   .dir-search-btn { padding: 0 16px; letter-spacing: 0.06em; }
   .search__icon { padding-left: 14px; }
   .dir-search-input { padding: 8px 12px; }
