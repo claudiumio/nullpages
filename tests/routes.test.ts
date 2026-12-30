@@ -328,6 +328,18 @@ describe("model route", () => {
     expect(abliterationShown.html).toContain("<code>abliterated-model-large</code>");
   });
 
+  it("folds host tiles behind summaries and labels the method note", async () => {
+    const { html } = await renderModel("deepseek-v4-1-flash-1214-abliterated");
+    const folds = html.match(/<details class="tile-fold"[^>]*>/g) ?? [];
+    expect(folds.length).toBeGreaterThan(1);
+    expect(folds[0]).toContain(" open");
+    expect(folds.slice(1).some((tag) => !tag.includes(" open"))).toBe(true);
+    expect(html).toContain('<details class="fineprint">');
+    expect(html).toContain("<summary>How to read these specs</summary>");
+    expect(html).toContain("<dt>Literal prices</dt>");
+    expect(html).toContain("<dt>Brazilian flag</dt>");
+  });
+
   it("keeps direction alongside the deprecated toggle and strips retired compare", async () => {
     const defaults = await renderModel("glm-5-3-abliterated", "/models/glm-5-3-abliterated?d=d2");
     expect(defaults.html).toContain('data-dir="d2"');

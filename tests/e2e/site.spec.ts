@@ -145,6 +145,20 @@ test.describe("model page", () => {
     await page.locator("[data-deprecated-toggle]").click();
     await expect(page.locator('[data-deprecated="true"]')).toHaveCount(0);
   });
+
+  test("folds the host list into an index and opens the method note on demand", async ({ page }) => {
+    await open(page, "/models/deepseek-v4-1-flash-1214-abliterated");
+    const fold = page.locator("#listing-2 .tile-fold");
+    await expect(page.locator("#listing-1 .tile-fold")).toHaveAttribute("open", "");
+    await expect(fold).not.toHaveAttribute("open", "");
+    await page.locator("#listing-2 > details > summary").click();
+    await expect(fold).toHaveAttribute("open", "");
+    const note = page.locator("details.fineprint");
+    await expect(note).not.toHaveAttribute("open", "");
+    await note.locator("summary").click();
+    await expect(note).toHaveAttribute("open", "");
+    await expect(note).toContainText("Literal prices");
+  });
 });
 
 test.describe("theme", () => {
