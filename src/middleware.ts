@@ -8,6 +8,10 @@ const SECURITY_HEADERS: Record<string, string> = {
   "X-Frame-Options": "DENY",
 };
 
+// HTML depends on the full URL, query string included (theme, filters, deprecated toggle),
+// so shared caches must key on it rather than strip it. Browsers always revalidate.
+const HTML_CACHE_CONTROL = "public, max-age=0, s-maxage=300";
+
 // Astro emits the hash-based Content-Security-Policy header itself (security.csp in astro.config.mjs).
 // This middleware sets headers Astro does not own and adds a per-response CSP nonce so Cloudflare can
 // nonce the challenge script it injects at the edge (Bot Fight Mode JavaScript Detections).
@@ -23,6 +27,8 @@ function secure(response: Response): Response {
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
   }
+  const isHtml = response.headers.get("content-type")?.includes("text/html") ?? false;
+  if (response.status === 200 && isHtml) headers.set("cache-control", HTML_CACHE_CONTROL);
   const csp = headers.get("content-security-policy");
   if (csp) {
     const nonce = makeNonce();

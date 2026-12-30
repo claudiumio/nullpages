@@ -37,6 +37,18 @@ test.describe("HTTP", () => {
     expect(location.pathname + location.search).toBe("/models/kimi-k3-1-pro-abliterated?d=d2");
   });
 
+  test("caches HTML on the shared cache and keeps each query state separate", async ({ request }) => {
+    const green = await request.get("/");
+    const amber = await request.get("/?d=d2");
+    for (const response of [green, amber, await request.get("/?compare=1"), await request.get("/?q=kimi")]) {
+      expect(response.headers()["cache-control"]).toBe("public, max-age=0, s-maxage=300");
+    }
+    expect(await green.text()).toContain('data-dir="d1"');
+    expect(await amber.text()).toContain('data-dir="d2"');
+    const deprecated = await request.get("/models/glm-5-3-abliterated?deprecated=1");
+    expect(deprecated.headers()["cache-control"]).toBe("public, max-age=0, s-maxage=300");
+  });
+
   test("answers 404 and 405 with the security headers", async ({ request }) => {
     const missing = await request.get("/models/nope");
     expect(missing.status()).toBe(404);

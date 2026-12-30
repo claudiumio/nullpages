@@ -73,6 +73,43 @@ describe("security middleware", () => {
     expect(response.headers.get("strict-transport-security")).toContain("max-age=31536000");
   });
 
+  it("caches HTML per full URL so query state stays separate", async () => {
+    const html = () =>
+      new Response("<!doctype html>", {
+        status: 200,
+        headers: { "content-type": "text/html; charset=utf-8" },
+      });
+    const paths = [
+      "/",
+      "/?d=d2",
+      "/?compare=1",
+      "/?d=d2&q=Kimi",
+      "/models/kimi-k3-1-pro-abliterated?deprecated=1",
+    ];
+    for (const path of paths) {
+      const response = await handler(
+        { request: new Request(`https://nullpages.aeglelabs.dev${path}`, { method: "GET" }) },
+        async () => html(),
+      );
+      expect(response.headers.get("cache-control"), path).toBe("public, max-age=0, s-maxage=300");
+    }
+  });
+
+  it("does not cache non-HTML, error or redirect responses", async () => {
+    const cases = [
+      new Response("ok", { status: 200, headers: { "content-type": "text/plain" } }),
+      new Response("<!doctype html>", { status: 404, headers: { "content-type": "text/html" } }),
+      new Response(null, { status: 301, headers: { location: "/" } }),
+    ];
+    for (const response of cases) {
+      const result = await call("GET", async () => response);
+      expect(
+        result.headers.get("cache-control"),
+        `${response.status} ${response.headers.get("content-type")}`,
+      ).toBeNull();
+    }
+  });
+
   it("keeps status, redirect location and headers on redirect responses", async () => {
     const response = await call(
       "GET",
