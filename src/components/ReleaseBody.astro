@@ -90,7 +90,7 @@ const crumbHref = viewHref("/", Astro.url.search, { dir: crumbDir });
   </div>
 
   <header class="mhead">
-    <h1 class="page-title" id="main-content">
+    <h1 class="page-title" id="main-content" tabindex="-1">
       <span class="title-base">{titleParts.base}</span>{" "}
       {titleParts.tokens.map((token, index) => (
         <>{index > 0 && " "}<span class="title-part">{token}</span></>

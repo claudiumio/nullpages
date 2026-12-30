@@ -30,6 +30,13 @@ test.describe("HTTP", () => {
     }
   });
 
+  test("redirects a trailing-slash URL to the canonical path", async ({ request, baseURL }) => {
+    const response = await request.get("/models/kimi-k3-1-pro-abliterated/?d=d2", { maxRedirects: 0 });
+    expect(response.status()).toBe(301);
+    const location = new URL(response.headers().location, baseURL);
+    expect(location.pathname + location.search).toBe("/models/kimi-k3-1-pro-abliterated?d=d2");
+  });
+
   test("answers 404 and 405 with the security headers", async ({ request }) => {
     const missing = await request.get("/models/nope");
     expect(missing.status()).toBe(404);
@@ -69,6 +76,14 @@ test("every page loads without errors, dead anchors, duplicate ids or sideways s
     expect(found, path).toEqual({ duplicateIds: [], deadAnchors: [], overflow: 0 });
   }
   expect(problems).toEqual([]);
+});
+
+test("the skip link moves keyboard focus to the main heading", async ({ page }) => {
+  await open(page, "/");
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".skip-link")).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#main-content")).toBeFocused();
 });
 
 test.describe("directory", () => {

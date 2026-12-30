@@ -37,8 +37,14 @@ function secure(response: Response): Response {
 }
 
 export const onRequest = defineMiddleware(async (context, next) => {
-  if (context.request.method !== "GET" && context.request.method !== "HEAD") {
+  const { request } = context;
+  if (request.method !== "GET" && request.method !== "HEAD") {
     return secure(new Response("Method Not Allowed", { status: 405, headers: { Allow: "GET, HEAD" } }));
+  }
+  const url = new URL(request.url);
+  if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
+    const location = url.pathname.replace(/\/+$/, "") + url.search;
+    return secure(new Response(null, { status: 301, headers: { Location: location } }));
   }
   return secure(await next());
 });

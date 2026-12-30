@@ -512,6 +512,32 @@ describe("query preservation, labels and document metadata", () => {
     expect(model.html).not.toContain("Amber Mainframe");
   });
 
+  it("ignores filter values that are not real hosts or initials", async () => {
+    const { html } = await renderIndex("/?host=zzz&letter=ZZ");
+    expect(html).toContain("models in the directory");
+    expect(html).not.toContain("Remove filter");
+    expect(html).not.toContain("Clear all");
+  });
+
+  it("does not treat sorting as an active filter", async () => {
+    const { html } = await renderIndex("/?sort=name");
+    expect(html).toContain("in the directory");
+    expect(html).not.toContain("matching these filters");
+  });
+
+  it("omits canonical and og:url on the 404 while keeping noindex", async () => {
+    const { status, html } = await renderModel("does-not-exist");
+    expect(status).toBe(404);
+    expect(html).toContain('name="robots" content="noindex"');
+    expect(html).not.toContain('rel="canonical"');
+    expect(html).not.toContain('property="og:url"');
+  });
+
+  it("makes each skip target focusable", async () => {
+    expect((await renderIndex()).html).toContain('id="main-content" tabindex="-1"');
+    expect((await renderModel("qwen4-35b-abliterated")).html).toContain('id="main-content" tabindex="-1"');
+  });
+
   it("renders a styled HTML 404 with home link and proper color-scheme and canonical", async () => {
     const missing = await renderModel("does-not-exist", "/models/does-not-exist?d=d2");
     expect(missing.status).toBe(404);

@@ -46,7 +46,7 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
     <meta property="og:site_name" content="NullPages" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />

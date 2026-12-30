@@ -12,7 +12,7 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
 ---
 
 <div class="page">
-  <div class="not-found" id="main-content">
+  <div class="not-found" id="main-content" tabindex="-1">
     <h1 class="page-title">Not found</h1>
     <p>
       {slug ? (
