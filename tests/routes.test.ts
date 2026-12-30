@@ -135,6 +135,27 @@ describe("directory route", () => {
     expect(html).toContain('id="browse"');
   });
 
+  it("shows row host counts and offer types from the filtered listings only", async () => {
+    const { html } = await renderIndex("/?host=NotHoly");
+    const listHtml = html.split('class="dir-list"')[1]?.split("</ul>")[0] ?? "";
+    const hostRows = listHtml.split('<li class="model-row">').slice(1);
+    expect(hostRows.length).toBeGreaterThan(0);
+    for (const row of hostRows) expect(row).toContain('<span class="subs"><b>1</b> host</span>');
+
+    const free = await renderIndex("/?offer=free+tier&sort=providers");
+    const freeList = free.html.split('class="dir-list"')[1]?.split("</ul>")[0] ?? "";
+    const freeRows = freeList.split('<li class="model-row">').slice(1);
+    expect(freeRows.length).toBeGreaterThan(0);
+    for (const row of freeRows) {
+      expect(row).toContain("<span>free tier</span>");
+      expect(row).not.toContain("pay-as-you-go");
+      expect(row).not.toContain("subscription");
+    }
+    expect(directorySlugs(free.html)).toEqual(
+      filterDirectory(releases, { offer: "free tier", sort: "providers" }).map((release) => release.slug),
+    );
+  });
+
   it("renders the Amber theme from the query without JavaScript", async () => {
     const { html } = await renderIndex("/?d=d2");
     expect(html).toContain('data-dir="d2"');

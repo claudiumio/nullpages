@@ -89,6 +89,16 @@ describe("merged directory helpers", () => {
       expect(matchingListings(release, { offer: "chat only" }).length).toBeGreaterThan(0);
   });
 
+  it("orders most hosts by the listings left after the offer filter", () => {
+    for (const offer of ["free tier", "pay-as-you-go", "subscription"]) {
+      const sorted = filterDirectory(releases, { offer, sort: "providers" });
+      const counts = sorted.map(
+        (release) => new Set(matchingListings(release, { offer }).map((listing) => listing.host)).size,
+      );
+      expect(counts, offer).toEqual([...counts].sort((a, b) => b - a));
+    }
+  });
+
   it("filters by quick-view tab and initial letter and formats context labels", () => {
     const ctx = filterDirectory(releases, { tab: "ctx1m" });
     expect(ctx.length).toBeGreaterThan(0);

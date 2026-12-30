@@ -185,11 +185,12 @@ if (activeReleased) chips.push({ key: "released", label: `Released: ${releasedLa
 if (activeTab !== "all") chips.push({ key: "tab", label: tabLabels[activeTab], href: hrefWith({ tab: "" }) });
 
 const rows = matched.map((release) => {
-  const priced = listingsCheapestFirst({
+  const scoped = {
     ...release,
     listings: matchingListings(release, { offer: activeOffer, host: activeHost }),
-  });
-  return { release, price: priced[0].price, several: priced.length > 1 };
+  };
+  const priced = listingsCheapestFirst(scoped);
+  return { release: scoped, price: priced[0].price, several: priced.length > 1 };
 });
 const priceUnit = commonValue(rows.map(({ price }) => price.unit));
 
@@ -430,7 +431,7 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
             const parts = releaseTitleParts(release);
             const providers = releaseHostCount(release);
             const caps = displayCaps(release);
-            const types = [...new Set(activeListings(release).map((l) => l.type))];
+            const types = [...new Set(release.listings.map((l) => l.type))];
             const initial = release.baseModel.trim()[0]?.toUpperCase() ?? "#";
             const lab = labForModel(release.baseModel);
             return (

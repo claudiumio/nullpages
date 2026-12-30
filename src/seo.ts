@@ -22,9 +22,26 @@ const lastRead = (release: Release) =>
     .sort()
     .at(-1) as string;
 
+export const TITLE_MAX = 70;
+export const DESCRIPTION_MAX = 160;
+
+export function releasePageTitle(release: Release): string {
+  const title = releaseTitle(release);
+  const full = `${title}: API hosts and prices — NullPages`;
+  return full.length <= TITLE_MAX ? full : `${title} — NullPages`;
+}
+
 export function releaseDescription(release: Release): string {
+  const title = releaseTitle(release);
   const hosts = hostsOf(release);
-  return `${releaseTitle(release)} by API${hosts.length > 0 ? ` from ${hosts.join(", ")}` : ""}: prices, context limits and a dated source for each listing.`;
+  const tail = ": prices, context limits and a dated source for each listing.";
+  const full = `${title} by API${hosts.length > 0 ? ` from ${hosts.join(", ")}` : ""}${tail}`;
+  if (full.length <= DESCRIPTION_MAX) return full;
+  for (let shown = hosts.length - 1; shown >= 1; shown--) {
+    const clipped = `${title} by API from ${hosts.slice(0, shown).join(", ")} and ${hosts.length - shown} more${tail}`;
+    if (clipped.length <= DESCRIPTION_MAX) return clipped;
+  }
+  return `${title} by API${tail}`;
 }
 
 export function homeSchema() {

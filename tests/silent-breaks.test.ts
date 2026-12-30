@@ -48,11 +48,24 @@ describe("deprecated listings outside the model page", () => {
     expect(releaseDescription(release("deepseek-v4-1-flash-abliterated"))).not.toContain("NotHoly");
     const retired = withListings("glm-5-3-abliterated", [{ host: "Gone", deprecated: true }]);
     for (const item of [...releases, retired]) {
-      const named = releaseDescription(item).match(/ by API(?: from (.+?))?: prices/);
+      const description = releaseDescription(item);
+      expect(description.length, item.slug).toBeLessThanOrEqual(160);
+      const named = description.match(/ by API(?: from (.+?))?: prices/);
       expect(named, item.slug).not.toBeNull();
-      const names = named?.[1]?.split(", ") ?? [];
-      expect(new Set(names), item.slug).toEqual(new Set(activeListings(item).map((listing) => listing.host)));
+      const names = (named?.[1] ?? "")
+        .replace(/ and \d+ more$/, "")
+        .split(", ")
+        .filter(Boolean);
+      const active = new Set(activeListings(item).map((listing) => listing.host));
+      for (const name of names) expect(active.has(name), item.slug).toBe(true);
+      if (active.size === 0) expect(names).toEqual([]);
     }
+  });
+
+  it("clips long host lists in the meta description and counts the rest", () => {
+    const description = releaseDescription(release("deepseek-v4-1-flash-1214-abliterated"));
+    expect(description.length).toBeLessThanOrEqual(160);
+    expect(description).toMatch(/ and \d+ more: prices/);
   });
 
   it("describes a model whose listings are all deprecated without naming a host", () => {
