@@ -42,14 +42,17 @@ function attribution(text: string): string {
 ---
 
 <li class="tile" id={id} data-offer={listing.type} data-span={span} data-lead={lead ? "" : undefined} data-cheapest={cheapest ? "" : undefined} data-deprecated={listing.deprecated ? "true" : undefined}>
-  <div class="tile-head">
-    {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
-    <h3 class="host-name">{listing.host}</h3>
-    {listing.plan && <span class="plan">{listing.plan}</span>}
-    {listing.br && <span class="tile-br" aria-hidden="true">Brazilian company</span>}
-    {cheapest && <span class="tile-cheapest"><Lowest class="icon" aria-hidden="true" />Cheapest input</span>}
-    {showType && <OfferTag type={listing.type} />}
-  </div>
+  <details class="tile-fold" open={open || listing.type === "chat only"}>
+    <summary class="tile-head">
+      {listing.br && <BrSeal cnpj={listing.br.cnpj} />}
+      <h3 class="host-name">{listing.host}</h3>
+      {listing.plan && <span class="plan">{listing.plan}</span>}
+      {listing.br && <span class="tile-br" aria-hidden="true">Brazilian company</span>}
+      {cheapest && <span class="tile-cheapest"><Lowest class="icon" aria-hidden="true" />Cheapest input</span>}
+      {showType && <OfferTag type={listing.type} />}
+      <span class="tile-peek">{price.input ? <>input <b>{price.input}</b></> : <b>{price.headline}</b>}</span>
+    </summary>
+    <div class="tile-body">
   {listing.deprecated && (
     <p class="tile-deprecated">
       deprecated{listing.replacement && <> · replacement <code>{listing.replacement}</code></>}
@@ -115,5 +118,7 @@ function attribution(text: string): string {
         <a href={source.url} target="_blank" rel="noopener noreferrer">{labelFor(source)}</a>
       ))}
     </p>
+  </details>
+    </div>
   </details>
 </li>
