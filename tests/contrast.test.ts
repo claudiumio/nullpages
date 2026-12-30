@@ -79,6 +79,13 @@ describe("theme tokens and AA contrast", () => {
   });
 
   for (const dir of ["d1", "d2"] as const) {
+    it(`${dir} keeps the fallback model initial at large-text contrast`, () => {
+      const t = tokens(dir);
+      const token = css.match(/\.model-initial \{[^}]*color: var\(--([a-z0-9-]+)\)/)?.[1];
+      expect(token, "model-initial color token").toBeTruthy();
+      expect(contrast(t[token as string], t.panel), "initial on panel").toBeGreaterThanOrEqual(3);
+    });
+
     it(`${dir} keeps text, muted, links and promo accents at AA or better`, () => {
       const t = tokens(dir);
       for (const surface of ["bg", "panel", "panel-2"]) {

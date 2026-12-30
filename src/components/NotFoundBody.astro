@@ -12,8 +12,8 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
 ---
 
 <div class="page">
-  <div class="not-found" id="main-content" tabindex="-1">
-    <h1 class="page-title">Not found</h1>
+  <div class="not-found">
+    <h1 class="page-title" id="main-content" tabindex="-1">Not found</h1>
     <p>
       {slug ? (
         <>No release lives at <code>/models/{slug}</code>. Every page is named by its base model: <code>&lt;base&gt;-abliterated</code>.</>
