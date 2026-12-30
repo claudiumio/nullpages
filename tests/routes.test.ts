@@ -3,6 +3,7 @@ import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   activeListings,
+  directoryNote,
   filterDirectory,
   getRelease,
   legacySlugs,
@@ -463,6 +464,20 @@ describe("model route", () => {
       expect(status).toBe(301);
       expect(headers.get("location")).toBe(`/models/${target}?d=d2`);
     }
+  });
+});
+
+describe("directory sources", () => {
+  it("keeps the source list collapsed behind a summary with every source link", async () => {
+    const { html } = await renderIndex();
+    const guide = html.split('class="guide-sources"')[1]?.split("</section>")[0] ?? "";
+    expect(guide).toContain("<details>");
+    expect(guide).toContain(
+      `<span class="guide-sources-count">${directoryNote.sources.length}</span> pages read`,
+    );
+    const links =
+      guide.match(/<li><a href="https:\/\/[^"]+" target="_blank" rel="noopener noreferrer">/g) ?? [];
+    expect(links).toHaveLength(directoryNote.sources.length);
   });
 });
 
