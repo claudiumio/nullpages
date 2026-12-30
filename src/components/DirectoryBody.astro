@@ -50,11 +50,16 @@ const {
   released = "",
 } = Astro.props;
 
+const allHosts = [
+  ...new Set(releases.flatMap((release) => activeListings(release).map((l) => l.host))),
+].sort((a, b) => a.localeCompare(b, "en"));
+
 const query = q.trim();
 const activeOffer = OFFER_TYPES.includes(offer as OfferType) ? offer : "";
-const activeHost = host.trim();
+const activeHost = allHosts.includes(host.trim()) ? host.trim() : "";
 const activeTab: DirectoryTab = DIRECTORY_TABS.includes(tab) ? tab : "all";
-const activeLetter = letter.trim().toUpperCase();
+const rawLetter = letter.trim().toUpperCase();
+const activeLetter = /^[A-Z]$|^#$/.test(rawLetter) ? rawLetter : "";
 const activeSort = sort;
 const activeReleased = RELEASED_WITHIN.includes(released) ? released : "";
 const releasedLabel = (days: string) => `Last ${days} days`;
@@ -68,10 +73,6 @@ const matched = filterDirectory(releases, {
   letter: activeLetter,
   releasedSince: activeReleased && isoDaysAgo(Number(activeReleased)),
 });
-
-const allHosts = [
-  ...new Set(releases.flatMap((release) => activeListings(release).map((l) => l.host))),
-].sort((a, b) => a.localeCompare(b, "en"));
 
 function countWith(overrides: DirectoryFilters): number {
   return filterDirectory(releases, {
@@ -116,7 +117,7 @@ if (!thumbLetters.includes("#")) {
 
 const hostCount = allHosts.length;
 const totalListings = releases.reduce((sum, release) => sum + activeListings(release).length, 0);
-const isFiltered = Boolean(query || activeOffer || activeHost || activeLetter || activeReleased || activeTab !== "all" || activeSort !== "newest");
+const isFiltered = Boolean(query || activeOffer || activeHost || activeLetter || activeReleased || activeTab !== "all");
 
 function hrefWith(overrides: Record<string, string>, clear: string[] = []): string {
   const params = new URLSearchParams();
@@ -230,7 +231,7 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
 <div class="page dir-page">
   <header class="masthead">
     <div class="masthead-main">
-      <h1 class="page-title" id="main-content">
+      <h1 class="page-title" id="main-content" tabindex="-1">
         See who serves each abliterated model and what it costs.
       </h1>
       <p class="lead">

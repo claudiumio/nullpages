@@ -59,6 +59,20 @@ describe("security middleware", () => {
     expect(patched).toContain("object-src 'none'");
   });
 
+  it("redirects trailing-slash URLs to the canonical path and keeps the query", async () => {
+    const response = await handler(
+      {
+        request: new Request("https://nullpages.aeglelabs.dev/models/kimi-k3-1-pro-abliterated/?d=d2", {
+          method: "GET",
+        }),
+      },
+      async () => new Response("ok"),
+    );
+    expect(response.status).toBe(301);
+    expect(response.headers.get("location")).toBe("/models/kimi-k3-1-pro-abliterated?d=d2");
+    expect(response.headers.get("strict-transport-security")).toContain("max-age=31536000");
+  });
+
   it("keeps status, redirect location and headers on redirect responses", async () => {
     const response = await call(
       "GET",
