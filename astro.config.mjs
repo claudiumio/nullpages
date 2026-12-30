@@ -1,5 +1,4 @@
 import cloudflare from "@astrojs/cloudflare";
-import react from "@astrojs/react";
 import { defineConfig } from "astro/config";
 
 // Vitest loads this config through getViteConfig; the Cloudflare plugin cannot run
@@ -8,7 +7,6 @@ const adapter = process.env.VITEST ? {} : { adapter: cloudflare({ imageService: 
 
 export default defineConfig({
   site: "https://nullpages.aeglelabs.dev",
-  integrations: [react()],
   ...adapter,
   output: "server",
   session: false,

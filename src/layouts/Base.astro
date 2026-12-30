@@ -4,8 +4,12 @@ import "@fontsource/ibm-plex-mono/latin-600.css";
 import "@fontsource/ibm-plex-sans/latin-400.css";
 import "@fontsource/ibm-plex-sans/latin-600.css";
 import "@fontsource/departure-mono/latin-400.css";
+import plexMono500 from "@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2?url";
+import plexMono600 from "@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2?url";
+import plexSans400 from "@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2?url";
+import departure400 from "@fontsource/departure-mono/files/departure-mono-latin-400-normal.woff2?url";
 import "../styles/global.css";
-import DirectionControls from "../components/DirectionControls.tsx";
+import DirectionControls from "../components/DirectionControls.astro";
 import { viewHref } from "../display";
 import { SITE_DESCRIPTION } from "../seo";
 
@@ -28,6 +32,7 @@ const site = Astro.site ?? new URL("https://nullpages.aeglelabs.dev");
 const canonical = new URL(Astro.url.pathname.replace(/(.)\/+$/, "$1"), site).href;
 const image = new URL("/og.png", site).href;
 const homeHref = viewHref("/", Astro.url.search, { dir });
+const isModelPage = Astro.url.pathname.startsWith("/models/");
 ---
 
 <!doctype html>
@@ -40,6 +45,10 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" as="font" type="font/woff2" href={plexMono500} crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href={plexMono600} crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href={plexSans400} crossorigin />
+    {isModelPage && <link rel="preload" as="font" type="font/woff2" href={departure400} crossorigin />}
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <title>{title}</title>
     <meta property="og:type" content="website" />
@@ -63,7 +72,6 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
         <span class="brand-tag">Abliterated model API index</span>
       </div>
       <DirectionControls
-        client:load
         dir={dir}
         pathname={Astro.url.pathname}
         search={Astro.url.search}
@@ -73,6 +81,7 @@ const homeHref = viewHref("/", Astro.url.search, { dir });
     <script>
       import "../scripts/browse";
       import "../scripts/heading-glitch";
+      import "../scripts/direction";
     </script>
   </body>
 </html>

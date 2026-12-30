@@ -1,0 +1,31 @@
+---
+import { DISPLAY_LABEL, DISPLAY_SHORT, type Direction, viewHref } from "../display";
+
+interface Props {
+  dir: Direction;
+  pathname: string;
+  search: string;
+}
+
+const { dir, pathname, search } = Astro.props;
+---
+
+<nav class="controls" aria-label="Appearance">
+  <span class="visually-hidden">Appearance</span>
+  <a
+    href={viewHref(pathname, search, { dir: "d1" })}
+    title={DISPLAY_LABEL.d1}
+    data-dir="d1"
+    aria-current={dir === "d1" ? "true" : undefined}
+  >
+    {DISPLAY_SHORT.d1}
+  </a>
+  <a
+    href={viewHref(pathname, search, { dir: "d2" })}
+    title={DISPLAY_LABEL.d2}
+    data-dir="d2"
+    aria-current={dir === "d2" ? "true" : undefined}
+  >
+    {DISPLAY_SHORT.d2}
+  </a>
+</nav>

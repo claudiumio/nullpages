@@ -1,4 +1,3 @@
-import reactRenderer from "@astrojs/react/server.js";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import {
@@ -17,7 +16,6 @@ import ModelPage from "../src/pages/models/[slug].astro";
 
 async function renderIndex(path = "/") {
   const container = await AstroContainer.create();
-  container.addServerRenderer({ renderer: reactRenderer });
   const response = await container.renderToResponse(IndexPage, {
     request: new Request(`http://localhost${path}`),
   });
@@ -26,7 +24,6 @@ async function renderIndex(path = "/") {
 
 async function renderModel(slug: string, path = `/models/${slug}`) {
   const container = await AstroContainer.create();
-  container.addServerRenderer({ renderer: reactRenderer });
   const response = await container.renderToResponse(ModelPage, {
     request: new Request(`http://localhost${path}`),
     params: { slug },
@@ -471,7 +468,6 @@ describe("model route", () => {
 
   it("renders the 404 page route with status 404 and home link", async () => {
     const container = await AstroContainer.create();
-    container.addServerRenderer({ renderer: reactRenderer });
     const NotFour = (await import("../src/pages/404.astro")).default;
     const response = await container.renderToResponse(NotFour, {
       request: new Request("http://localhost/does-not-exist?d=d2"),
