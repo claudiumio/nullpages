@@ -444,7 +444,7 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
                     <div class="name-row">
                       <span class="model-name">
                         <span class="title-base">{parts.base}</span>{" "}
-                        <span class="title-part">· abliterated</span>
+                        <span class="title-part"><span class="title-dot">· </span>abliterated</span>
                       </span>
                       <span class="row-facts">
                       <span class="row-price">
@@ -523,14 +523,16 @@ function displayCaps(release: (typeof releases)[number]): (keyof typeof capIcons
       <div><dt>release date</dt><dd>The day the base model's maker announced it. The abliterated version can come later.</dd></div>
       <div><dt>Brazilian flag</dt><dd>The host's own terms name a Brazilian company, with its CNPJ and registered address.</dd></div>
     </dl>
-    <p class="guide-sources">
-      Each listing keeps the day its host page was read; the latest is {formatDate(directoryNote.readDate)}. Sources:{" "}
-      {directoryNote.sources.map((source, sourceIndex) => (
-        <>
-          {sourceIndex > 0 && " · "}
-          <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
-        </>
-      ))}
-    </p>
+    <div class="guide-sources">
+      <p>Each listing keeps the day its host page was read; the latest is {formatDate(directoryNote.readDate)}.</p>
+      <details>
+        <summary>Sources <span class="guide-sources-count">{directoryNote.sources.length}</span> pages read</summary>
+        <ul class="guide-source-list">
+          {directoryNote.sources.map((source) => (
+            <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>
+          ))}
+        </ul>
+      </details>
+    </div>
   </section>
 </div>
