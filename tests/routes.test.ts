@@ -454,7 +454,7 @@ describe("model route", () => {
       const { html } = await renderModel(release.slug);
       const lead = html.split('id="listing-1"')[1].split("</li>")[0];
       const expectedHost = listingsBrazilianFirst({ ...release, listings: active })[0].host;
-      expect(lead, release.slug).toContain(`class="host-name">${expectedHost}<`);
+      expect(lead, release.slug).toContain(`class="host-name" id="listing-1-host">${expectedHost}<`);
       const hostCount = new Set(active.map((listing) => listing.host)).size;
       expect(html.split('class="tile-cheapest"').length - 1, release.slug).toBe(hostCount > 1 ? 1 : 0);
     }

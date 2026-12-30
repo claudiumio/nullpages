@@ -104,6 +104,44 @@ test("exposes every host tile as a heading beside its disclosure", async ({ page
   await expect(headings).toHaveCount(await page.locator(".bento > .tile").count());
 });
 
+test("names each host disclosure with just the host name", async ({ page }) => {
+  await open(page, "/models/kimi-k3-1-pro-abliterated");
+  await expect(page.locator("#listing-1 .tile-head")).toHaveAccessibleName("NotHoly");
+});
+
+test("keeps the jump nav collapsed behind one control", async ({ page }) => {
+  await open(page, "/models/kimi-k3-1-pro-abliterated");
+  const jump = page.locator("details.jump");
+  await expect(jump).not.toHaveAttribute("open", "");
+  await expect(jump.locator("nav")).toBeHidden();
+  await jump.locator("summary").click();
+  await expect(jump.locator("nav")).toBeVisible();
+  const links = jump.locator("nav a");
+  expect(await links.count()).toBeGreaterThan(10);
+  await links.first().click();
+  await expect(page).toHaveURL(/#listing-1$/);
+});
+
+test("says external links open in a new tab", async ({ page }) => {
+  await open(page, "/models/kimi-k3-1-pro-abliterated");
+  const external = page.locator('a[target="_blank"]');
+  expect(await external.count()).toBeGreaterThan(0);
+  expect(
+    await external.evaluateAll((links) =>
+      links.every((link) => link.textContent?.includes("opens in a new tab")),
+    ),
+  ).toBe(true);
+  for (const link of await page.locator('a[target="_blank"]:visible').all())
+    await expect(link).toHaveAccessibleName(/opens in a new tab/);
+});
+
+test("gives inline source links a 44px tap target on mobile", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "tap targets apply to touch layouts");
+  await open(page, "/models/kimi-k3-1-pro-abliterated");
+  const box = await page.locator(".weights-source-list a").first().boundingBox();
+  expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+});
+
 test.describe("directory", () => {
   test("searches from the keyboard, opens a model and returns to the same results", async ({ page }) => {
     await open(page, "/");
