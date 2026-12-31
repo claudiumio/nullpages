@@ -198,7 +198,8 @@
           "url": "https://nano-gpt.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     },
     {
       "host": "NanoGPT",
@@ -207,11 +208,11 @@
       "baseModel": "DeepSeek V4.1 Flash 1017",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.375",
-        "cachedInput": "$0.0075",
-        "output": "$1.5",
+        "input": "$0.188",
+        "cachedInput": "$0.0038",
+        "output": "$0.75",
         "unit": "per 1M tokens",
-        "note": "Input $0.375/m, Cached input $0.0075/m, Output $1.50/m"
+        "note": "Input $0.188/m, Cached input $0.0038/m, Output $0.75/m"
       },
       "context": "1M",
       "maxOutput": "131,072",
@@ -235,7 +236,7 @@
           "url": "https://nano-gpt.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "NanoGPT",
@@ -280,11 +281,11 @@
       "baseModel": "DeepSeek V4.1 Flash 1214",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.3",
-        "cachedInput": "$0.055",
-        "output": "$1.25",
+        "input": "$0.10",
+        "cachedInput": "$0.03",
+        "output": "$0.55",
         "unit": "per 1M tokens",
-        "note": "Input $0.30/m, Cached input $0.055/m, Output $1.25/m"
+        "note": "Input $0.10/m, Cached input $0.03/m, Output $0.55/m"
       },
       "context": "1,048,576",
       "maxOutput": "131,072",
@@ -310,7 +311,7 @@
           "url": "https://nano-gpt.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "NanoGPT",
@@ -385,7 +386,8 @@
           "url": "https://nano-gpt.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     },
     {
       "host": "NanoGPT",
@@ -421,7 +423,8 @@
           "url": "https://nano-gpt.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     },
     {
       "host": "NanoGPT",
@@ -1350,9 +1353,9 @@
       "price": {
         "input": "$0.429",
         "cachedInput": "$0.165",
-        "output": "$1.452",
+        "output": "$1.45",
         "unit": "per 1M tokens",
-        "note": "Input $0.429/m, Cached input $0.165/m, Output $1.452/m"
+        "note": "Input $0.429/m, Cached input $0.165/m, Output $1.45/m"
       },
       "context": "262,144",
       "maxOutput": "128,000",
@@ -1376,7 +1379,7 @@
           "url": "https://nano-gpt.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "NanoGPT",

@@ -16,7 +16,7 @@
       "type": "pay-as-you-go",
       "price": {
         "input": "$0.24",
-        "cachedInput": "$0.038",
+        "cachedInput": "$0.042",
         "output": "$0.90",
         "unit": "per 1M tokens",
         "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
@@ -42,7 +42,7 @@
           "url": "https://silkcompute.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Silk Compute",

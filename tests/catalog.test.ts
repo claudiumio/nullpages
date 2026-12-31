@@ -157,11 +157,24 @@ describe("catalog helpers", () => {
     const all = releases.flatMap((release) => release.listings);
     const deprecated = all.filter((listing) => listing.deprecated);
     expect(all).toHaveLength(384);
-    expect(activeListings(all)).toHaveLength(381);
+    expect(activeListings(all)).toHaveLength(368);
     expect(deprecated.map((listing) => listing.id).sort()).toEqual([
       "abliteration-abliterated-model-large",
+      "nanogpt-dealignai-qwen4-35b-a3b-abliterated",
+      "nanogpt-deepseek-deepseek-v4-1-flash-abliterated",
+      "nanogpt-deepseek-deepseek-v4-1-flash-abliterated-pro-subscription",
       "notholy-vector-1214",
       "notholy-wisp",
+      "openuncensored-ergo-uncensored",
+      "openuncensored-kimi-k3-1-pro-uncensored",
+      "uncensoredllm-deepseek-r1-distill-llama-70b-abliterated",
+      "uncensoredllm-deepseek-r1-distill-llama-70b-abliterated-plus-subscription",
+      "uncensoredllm-llama-3-3-70b-abliterated",
+      "uncensoredllm-llama-3-3-70b-abliterated-plus-subscription",
+      "uncensoredllm-qwen2-5-32b-abliterated",
+      "uncensoredllm-qwen2-5-32b-abliterated-plus-subscription",
+      "wildwest-inkling-2-mini-outlaw",
+      "wildwest-ling-3-2-flash-outlaw",
     ]);
     for (const release of releases) {
       const active = activeListings(release);

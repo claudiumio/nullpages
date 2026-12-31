@@ -14,8 +14,8 @@
       "baseModel": "DeepSeek V4.1 Flash 1214",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$1.70",
-        "output": "$3.40",
+        "input": "$1.44",
+        "output": "$2.88",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -41,7 +41,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",
@@ -87,8 +87,8 @@
       "baseModel": "Qwen4 35B-A3B",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.085",
-        "output": "$0.27",
+        "input": "$0.10",
+        "output": "$0.32",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -113,7 +113,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",
@@ -158,8 +158,8 @@
       "baseModel": "Qwen4",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.42",
-        "output": "$2.55",
+        "input": "$0.44",
+        "output": "$2.65",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -184,7 +184,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",
@@ -229,8 +229,8 @@
       "baseModel": "Qwen3.8 27B",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$1.70",
-        "output": "$5.09",
+        "input": "$1.77",
+        "output": "$5.30",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -255,7 +255,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",
@@ -300,8 +300,8 @@
       "baseModel": "DeepSeek V4.1 Flash 1017",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.53",
-        "output": "$1.78",
+        "input": "$0.56",
+        "output": "$1.85",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -326,7 +326,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",
@@ -371,8 +371,8 @@
       "baseModel": "MiMo V2.6 Flash",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.85",
-        "output": "$2.55",
+        "input": "$0.88",
+        "output": "$2.65",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -397,7 +397,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",
@@ -442,8 +442,8 @@
       "baseModel": "GLM 5.3",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.73",
-        "output": "$2.47",
+        "input": "$0.76",
+        "output": "$2.56",
         "unit": "per 1M tokens",
         "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
       },
@@ -468,7 +468,7 @@
           "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "unbottled.ai",

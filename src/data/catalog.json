@@ -1,5 +1,5 @@
 {
-  "readDate": "2026-12-24",
+  "readDate": "2026-12-31",
   "hosts": [
     {
       "id": "abliteratedllm",
@@ -1412,8 +1412,8 @@
     {
       "slug": "amazon-ergo-abliterated",
       "baseModel": "Amazon Ergo",
-      "summary": "7 hosts · 7 listings",
-      "tagline": "7 hosts · 7 listings",
+      "summary": "6 hosts · 6 listings",
+      "tagline": "6 hosts · 6 listings",
       "listings": [
         {
           "id": "nanogpt-lyber-ergo-abliterated",
@@ -1478,9 +1478,10 @@
               "url": "https://openuncensored.com/models"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Ergo Uncensored",
           "apiId": "ergo-uncensored",
+          "deprecated": true,
           "abliteration": {
             "text": "\"base_model\": \"Amazon-FMR/Ergo\", \"abliteration_method\": \"abliteration\"",
             "attribution": "OpenUncensored /v1/models JSON",
@@ -1529,50 +1530,6 @@
           }
         },
         {
-          "id": "obscurify-lyber-ergo-abliterated-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$1.29",
-            "cachedInput": "$0.39",
-            "output": "$3.90",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "1,048,576",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/lyber/ergo-abliterated",
-              "url": "https://obscurify.ai/models/lyber/ergo-abliterated"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "Ergo Abliterated",
-          "apiId": "lyber/ergo-abliterated",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            }
-          }
-        },
-        {
           "id": "unlid-ergo-abliterated",
           "host": "Unlid",
           "type": "pay-as-you-go",
@@ -1607,6 +1564,50 @@
             "source": {
               "label": "unlid.ai/models",
               "url": "https://unlid.ai/models"
+            }
+          }
+        },
+        {
+          "id": "obscurify-lyber-ergo-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$1.95",
+            "cachedInput": "$1.17",
+            "output": "$5.85",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "1,048,576",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/lyber/ergo-abliterated",
+              "url": "https://obscurify.ai/models/lyber/ergo-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Ergo Abliterated",
+          "apiId": "lyber/ergo-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
             }
           }
         },
@@ -1738,8 +1739,8 @@
     {
       "slug": "deepseek-r1-distill-llama-70b-abliterated",
       "baseModel": "DeepSeek R1 Distill Llama 70B",
-      "summary": "2 hosts · 4 listings",
-      "tagline": "2 hosts · 4 listings",
+      "summary": "1 host · 2 listings",
+      "tagline": "1 host · 2 listings",
       "listings": [
         {
           "id": "nanogpt-huihui-ai-deepseek-r1-distill-llama-70b-abliterated",
@@ -1803,9 +1804,10 @@
               "url": "https://uncensoredllm.ai/models/deepseek-r1-distill-llama-70b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek R1 Distill Llama 70B Abliterated",
           "apiId": "deepseek-r1-distill-llama-70b-abliterated",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -1840,10 +1842,11 @@
               "url": "https://uncensoredllm.ai/models/deepseek-r1-distill-llama-70b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek R1 Distill Llama 70B Abliterated",
           "apiId": "deepseek-r1-distill-llama-70b-abliterated",
           "plan": "Plus",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -2283,9 +2286,9 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.97",
-            "cachedInput": "$0.097",
-            "output": "$3.88",
+            "input": "$2.0952",
+            "cachedInput": "$0.2095",
+            "output": "$8.3808",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
           "context": "1,000,000",
@@ -2303,7 +2306,7 @@
               "url": "https://uncensoredllm.ai/models/deepseek-v4-pro-abliterated"
             }
           ],
-          "readDate": "2026-12-24",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek V4 Pro Abliterated",
           "apiId": "deepseek-v4-pro-abliterated",
           "abliteration": {
@@ -2392,7 +2395,7 @@
     {
       "slug": "deepseek-v4-1-flash-abliterated",
       "baseModel": "DeepSeek V4.1 Flash",
-      "summary": "5 hosts · 10 listings",
+      "summary": "4 hosts · 8 listings",
       "tagline": "DeepSeek V4.1 Flash as the host lists it, with no checkpoint named.",
       "listings": [
         {
@@ -2555,9 +2558,10 @@
               "url": "https://nano-gpt.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek V4.1 Flash Abliterated",
           "apiId": "deepseek/deepseek-v4.1-flash-abliterated",
+          "deprecated": true,
           "abliteration": {
             "text": "An experimental abliterated (refusal-removed) version of DeepSeek V4.1 Flash, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. …",
             "attribution": "NanoGPT model directory",
@@ -2792,10 +2796,11 @@
               "url": "https://nano-gpt.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek V4.1 Flash Abliterated",
           "apiId": "deepseek/deepseek-v4.1-flash-abliterated",
           "plan": "Pro",
+          "deprecated": true,
           "abliteration": {
             "text": "An experimental abliterated (refusal-removed) version of DeepSeek V4.1 Flash, hosted by UncensuredAI. It always reasons, with low, high or max effort, and supports tool calling. Text only. …",
             "attribution": "NanoGPT model directory",
@@ -2961,6 +2966,89 @@
           }
         },
         {
+          "id": "nanogpt-deepseek-deepseek-v4-1-flash-1017-abliterated",
+          "host": "NanoGPT",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.188",
+            "cachedInput": "$0.0038",
+            "output": "$0.75",
+            "note": "Input $0.188/m, Cached input $0.0038/m, Output $0.75/m"
+          },
+          "context": "1M",
+          "maxOutput": "131,072",
+          "capabilities": [
+            "reasoning",
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated",
+              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
+            },
+            {
+              "label": "nano-gpt.com/pricing",
+              "url": "https://nano-gpt.com/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+          "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "abliteration": {
+            "text": "An abliterated (refusal-removed) version of DeepSeek V4.1 Flash 1017. Text only, with tool calling, optional reasoning and up to a 1M-token context window.",
+            "attribution": "NanoGPT model directory",
+            "source": {
+              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated",
+              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
+            }
+          }
+        },
+        {
+          "id": "obscurify-deepseek-deepseek-v4-1-flash-1017-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.19",
+            "cachedInput": "$0.013",
+            "output": "$0.78",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "1,048,576",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated",
+              "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+          "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            }
+          }
+        },
+        {
           "id": "near-deepseek-ai-deepseek-v4-1-flash-1017-abliterated",
           "host": "NEAR AI Cloud",
           "type": "pay-as-you-go",
@@ -3078,89 +3166,6 @@
           }
         },
         {
-          "id": "obscurify-jcartu-deepseek-v4-1-flash-1017-abliterated-lossless-csf-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.37",
-            "cachedInput": "$0.025",
-            "output": "$1.23",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "1,048,576",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
-              "url": "https://obscurify.ai/models/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)",
-          "apiId": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            }
-          }
-        },
-        {
-          "id": "nanogpt-deepseek-deepseek-v4-1-flash-1017-abliterated",
-          "host": "NanoGPT",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.375",
-            "cachedInput": "$0.0075",
-            "output": "$1.5",
-            "note": "Input $0.375/m, Cached input $0.0075/m, Output $1.50/m"
-          },
-          "context": "1M",
-          "maxOutput": "131,072",
-          "capabilities": [
-            "reasoning",
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated",
-              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
-            },
-            {
-              "label": "nano-gpt.com/pricing",
-              "url": "https://nano-gpt.com/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
-          "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
-          "abliteration": {
-            "text": "An abliterated (refusal-removed) version of DeepSeek V4.1 Flash 1017. Text only, with tool calling, optional reasoning and up to a 1M-token context window.",
-            "attribution": "NanoGPT model directory",
-            "source": {
-              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated",
-              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1017-abliterated"
-            }
-          }
-        },
-        {
           "id": "venice-e2ee-deepseek-v4-1-flash-1017-abliterated",
           "host": "Venice",
           "type": "pay-as-you-go",
@@ -3205,26 +3210,26 @@
           }
         },
         {
-          "id": "obscurify-deepseek-deepseek-v4-1-flash-1017-abliterated-pro-dev-or-max-subscription",
+          "id": "obscurify-jcartu-deepseek-v4-1-flash-1017-abliterated-lossless-csf-pro-dev-or-max-subscription",
           "host": "Obscurify.ai",
           "type": "subscription",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.44",
-            "cachedInput": "$0.0088",
-            "output": "$1.75",
+            "input": "$0.41",
+            "cachedInput": "$0.027",
+            "output": "$1.37",
             "headline": "Pro $39/month",
             "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
           },
-          "context": "1,000,000",
+          "context": "1,048,576",
           "maxOutput": "not published",
           "capabilities": [
             "tools"
           ],
           "sources": [
             {
-              "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated",
-              "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1017-abliterated"
+              "label": "obscurify.ai/models/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+              "url": "https://obscurify.ai/models/jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
             },
             {
               "label": "obscurify.ai/abliterated-models",
@@ -3235,9 +3240,9 @@
               "url": "https://obscurify.ai/pricing"
             }
           ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
-          "apiId": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)",
+          "apiId": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
           "plan": "Pro, Dev, or Max",
           "abliteration": {
             "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
@@ -3339,8 +3344,8 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.53",
-            "output": "$1.78",
+            "input": "$0.56",
+            "output": "$1.85",
             "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
           },
           "context": "1,048,576",
@@ -3358,7 +3363,7 @@
               "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek V4.1 Flash Abliterated CSF",
           "apiId": "deepseek-v4.1-flash-1017-abliterated-csf",
           "abliteration": {
@@ -3409,44 +3414,6 @@
             "source": {
               "label": "outrun.to/uncensored",
               "url": "https://outrun.to/uncensored"
-            }
-          }
-        },
-        {
-          "id": "uncensoredllm-deepseek-v4-1-flash-1017-abliterated",
-          "host": "UncensoredLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.705",
-            "cachedInput": "$0.1293",
-            "output": "$2.9375",
-            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
-          },
-          "context": "1,000,000",
-          "maxOutput": "not published",
-          "capabilities": [
-            "not published"
-          ],
-          "sources": [
-            {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            },
-            {
-              "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated",
-              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
-            }
-          ],
-          "readDate": "2026-12-24",
-          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
-          "apiId": "deepseek-v4.1-flash-1017-abliterated",
-          "abliteration": {
-            "text": "Abliterated",
-            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
-            "source": {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
             }
           }
         },
@@ -3806,6 +3773,44 @@
             "source": {
               "label": "api.ppq.ai/v1/models",
               "url": "https://api.ppq.ai/v1/models"
+            }
+          }
+        },
+        {
+          "id": "uncensoredllm-deepseek-v4-1-flash-1017-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$1.5228",
+            "cachedInput": "$0.2792",
+            "output": "$6.345",
+            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+          },
+          "context": "1,000,000",
+          "maxOutput": "not published",
+          "capabilities": [
+            "not published"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            },
+            {
+              "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated",
+              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1017-abliterated"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1017 Abliterated",
+          "apiId": "deepseek-v4.1-flash-1017-abliterated",
+          "abliteration": {
+            "text": "Abliterated",
+            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+            "source": {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
             }
           }
         },
@@ -4551,6 +4556,47 @@
           }
         },
         {
+          "id": "nanogpt-deepseek-deepseek-v4-1-flash-1214-abliterated",
+          "host": "NanoGPT",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.10",
+            "cachedInput": "$0.03",
+            "output": "$0.55",
+            "note": "Input $0.10/m, Cached input $0.03/m, Output $0.55/m"
+          },
+          "context": "1,048,576",
+          "maxOutput": "131,072",
+          "capabilities": [
+            "vision",
+            "reasoning",
+            "tools",
+            "structured_output"
+          ],
+          "sources": [
+            {
+              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
+              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
+            },
+            {
+              "label": "nano-gpt.com/pricing",
+              "url": "https://nano-gpt.com/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+          "abliteration": {
+            "text": "An abliterated (refusal-removed) variant of DeepSeek V4.1 Flash 1214 with a 1M-token context window, 131K output limit, text and image input, default reasoning (can be disabled), tool calling, parallel tools, and structured …",
+            "attribution": "NanoGPT model directory",
+            "source": {
+              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
+              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
+            }
+          }
+        },
+        {
           "id": "refuseless-deepseek-v4-1-flash-abliterated",
           "host": "Refuseless",
           "type": "pay-as-you-go",
@@ -4593,7 +4639,7 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.12",
+            "input": "$0.11",
             "cachedInput": "$0.020",
             "output": "$0.41",
             "note": "Per-1M-token rates as printed in the Unlid models table; prepaid balance, pay per token."
@@ -4615,7 +4661,7 @@
               "url": "https://unlid.ai/legal"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek V4.1 Flash 1214 · Abliterated",
           "apiId": "deepseek-v4.1-flash-abliterated",
           "abliteration": {
@@ -4769,6 +4815,48 @@
           }
         },
         {
+          "id": "anonrouter-deepseek-deepseek-v4-1-flash-1214-uncensored",
+          "host": "AnonRouter",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.13",
+            "cachedInput": "$0.021",
+            "output": "$0.46",
+            "note": "PAYG prepaid credits. Model page cheapest/base route price; providers table lists multiple routes."
+          },
+          "context": "1M",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools",
+            "reasoning",
+            "vision",
+            "structured_outputs",
+            "streaming"
+          ],
+          "sources": [
+            {
+              "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored",
+              "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
+            },
+            {
+              "label": "anonrouter.ai/collections/uncensored",
+              "url": "https://anonrouter.ai/collections/uncensored"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1214 Uncensored",
+          "apiId": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+          "abliteration": {
+            "text": "DeepSeek V4.1 Flash 1214 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1214, with the refusal behavior of the standard model removed.",
+            "attribution": "AnonRouter model page",
+            "source": {
+              "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored",
+              "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
+            }
+          }
+        },
+        {
           "id": "unlid-deepseek-v4-1-flash-abliterated-fast",
           "host": "Unlid",
           "type": "pay-as-you-go",
@@ -4843,48 +4931,6 @@
             "source": {
               "label": "inference.dagon.so/v1/models",
               "url": "https://inference.dagon.so/v1/models"
-            }
-          }
-        },
-        {
-          "id": "anonrouter-deepseek-deepseek-v4-1-flash-1214-uncensored",
-          "host": "AnonRouter",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.14",
-            "cachedInput": "$0.022",
-            "output": "$0.52",
-            "note": "PAYG prepaid credits. Model page cheapest/base route price; providers table lists multiple routes."
-          },
-          "context": "1M",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools",
-            "reasoning",
-            "vision",
-            "structured_outputs",
-            "streaming"
-          ],
-          "sources": [
-            {
-              "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored",
-              "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
-            },
-            {
-              "label": "anonrouter.ai/collections/uncensored",
-              "url": "https://anonrouter.ai/collections/uncensored"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1214 Uncensored",
-          "apiId": "deepseek/deepseek-v4.1-flash-1214-uncensored",
-          "abliteration": {
-            "text": "DeepSeek V4.1 Flash 1214 Uncensored is an abliterated, uncensored variant of DeepSeek V4.1 Flash 1214, with the refusal behavior of the standard model removed.",
-            "attribution": "AnonRouter model page",
-            "source": {
-              "label": "anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored",
-              "url": "https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored"
             }
           }
         },
@@ -4998,13 +5044,57 @@
           }
         },
         {
+          "id": "obscurify-deepseek-deepseek-v4-1-flash-1214-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.19",
+            "cachedInput": "$0.013",
+            "output": "$0.78",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "1,048,576",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1214-abliterated",
+              "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1214-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            }
+          }
+        },
+        {
           "id": "silkcompute-deepseek-v4-1-flash-1214-uncensored",
           "host": "Silk Compute",
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.24",
-            "cachedInput": "$0.038",
+            "cachedInput": "$0.042",
             "output": "$0.90",
             "note": "Per-1M-token rates from Silk Compute models page ('Abliterated models' section); PAYG credits from $5, never expire."
           },
@@ -5023,7 +5113,7 @@
               "url": "https://silkcompute.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "apiId": "deepseek-v4.1-flash-1214-uncensored",
           "abliteration": {
             "text": "Abliterated open-weight models, served without added content filters.",
@@ -5115,47 +5205,6 @@
           }
         },
         {
-          "id": "nanogpt-deepseek-deepseek-v4-1-flash-1214-abliterated",
-          "host": "NanoGPT",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.3",
-            "cachedInput": "$0.055",
-            "output": "$1.25",
-            "note": "Input $0.30/m, Cached input $0.055/m, Output $1.25/m"
-          },
-          "context": "1,048,576",
-          "maxOutput": "131,072",
-          "capabilities": [
-            "vision",
-            "reasoning",
-            "tools",
-            "structured_output"
-          ],
-          "sources": [
-            {
-              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
-              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
-            },
-            {
-              "label": "nano-gpt.com/pricing",
-              "url": "https://nano-gpt.com/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
-          "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
-          "abliteration": {
-            "text": "An abliterated (refusal-removed) variant of DeepSeek V4.1 Flash 1214 with a 1M-token context window, 131K output limit, text and image input, default reasoning (can be disabled), tool calling, parallel tools, and structured …",
-            "attribution": "NanoGPT model directory",
-            "source": {
-              "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
-              "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
-            }
-          }
-        },
-        {
           "id": "openuncensored-deepseek-v4-1-flash-1214-uncensored",
           "host": "OpenUncensored",
           "type": "pay-as-you-go",
@@ -5231,50 +5280,6 @@
           }
         },
         {
-          "id": "obscurify-lyber-deepseek-v4-1-flash-1214-abliterated-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.35",
-            "cachedInput": "$0.023",
-            "output": "$1.40",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "1,048,576",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated",
-              "url": "https://obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign)",
-          "apiId": "lyber/deepseek-v4.1-flash-1214-abliterated",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            }
-          }
-        },
-        {
           "id": "obscurify-lyber-deepseek-v4-1-flash-1214-abliterated-thinking-pro-dev-or-max-subscription",
           "host": "Obscurify.ai",
           "type": "subscription",
@@ -5320,88 +5325,6 @@
           }
         },
         {
-          "id": "obscurify-deepseek-deepseek-v4-1-flash-1214-abliterated-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.35",
-            "cachedInput": "$0.064",
-            "output": "$1.46",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "1,048,576",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/deepseek/deepseek-v4.1-flash-1214-abliterated",
-              "url": "https://obscurify.ai/models/deepseek/deepseek-v4.1-flash-1214-abliterated"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
-          "apiId": "deepseek/deepseek-v4.1-flash-1214-abliterated",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            }
-          }
-        },
-        {
-          "id": "uncensoredllm-deepseek-v4-1-flash-1214-abliterated",
-          "host": "UncensoredLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.3638",
-            "cachedInput": "$0.1455",
-            "output": "$0.3638",
-            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
-          },
-          "context": "1,000,000",
-          "maxOutput": "not published",
-          "capabilities": [
-            "not published"
-          ],
-          "sources": [
-            {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            },
-            {
-              "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated",
-              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
-            }
-          ],
-          "readDate": "2026-12-24",
-          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
-          "apiId": "deepseek-v4.1-flash-1214-abliterated",
-          "abliteration": {
-            "text": "Abliterated",
-            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
-            "source": {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            }
-          }
-        },
-        {
           "id": "unlid-deepseek-v4-1-flash-1214-abliterated-thinking",
           "host": "Unlid",
           "type": "pay-as-you-go",
@@ -5437,6 +5360,50 @@
             "source": {
               "label": "unlid.ai/models",
               "url": "https://unlid.ai/models"
+            }
+          }
+        },
+        {
+          "id": "obscurify-lyber-deepseek-v4-1-flash-1214-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.39",
+            "cachedInput": "$0.026",
+            "output": "$1.56",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "1,048,576",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated",
+              "url": "https://obscurify.ai/models/lyber/deepseek-v4.1-flash-1214-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign)",
+          "apiId": "lyber/deepseek-v4.1-flash-1214-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
             }
           }
         },
@@ -5764,6 +5731,44 @@
           }
         },
         {
+          "id": "uncensoredllm-deepseek-v4-1-flash-1214-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.7614",
+            "cachedInput": "$0.3046",
+            "output": "$0.7614",
+            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+          },
+          "context": "1,000,000",
+          "maxOutput": "not published",
+          "capabilities": [
+            "not published"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            },
+            {
+              "label": "uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated",
+              "url": "https://uncensoredllm.ai/models/deepseek-v4.1-flash-1214-abliterated"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "apiId": "deepseek-v4.1-flash-1214-abliterated",
+          "abliteration": {
+            "text": "Abliterated",
+            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+            "source": {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            }
+          }
+        },
+        {
           "id": "abliteration-abliterated-model-large-flash-v2",
           "host": "Abliteration",
           "type": "pay-as-you-go",
@@ -5955,8 +5960,8 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$1.70",
-            "output": "$3.40",
+            "input": "$1.44",
+            "output": "$2.88",
             "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
           },
           "context": "1,000,000",
@@ -5975,7 +5980,7 @@
               "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Abliterated Large Flash v2",
           "apiId": "abliterated-large-flash-v2",
           "abliteration": {
@@ -6785,9 +6790,9 @@
           "type": "subscription",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.14",
-            "cachedInput": "$0.070",
-            "output": "$0.44",
+            "input": "$0.40",
+            "cachedInput": "$0.20",
+            "output": "$0.40",
             "headline": "Pro $39/month",
             "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
           },
@@ -6810,7 +6815,7 @@
               "url": "https://obscurify.ai/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Gemma 4 26B A4B Chimera X Heretic",
           "apiId": "google/gemma-4-26b-a4b-it-chimeraxheretic",
           "plan": "Pro, Dev, or Max",
@@ -6829,7 +6834,7 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.484",
+            "input": "$0.48",
             "output": "$1.52",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -6848,7 +6853,7 @@
               "url": "https://uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Gemma 4 26B-A4B ChimeraX Heretic",
           "apiId": "gemma-4-26b-a4b-chimerax-heretic",
           "abliteration": {
@@ -6866,7 +6871,7 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.484",
+            "input": "$0.48",
             "output": "$1.52",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
@@ -6885,7 +6890,7 @@
               "url": "https://uncensoredllm.ai/models/gemma-4-26b-a4b-chimerax-heretic-uncensored"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Uncensored Gemma 4 26B-A4B ChimeraX Heretic",
           "apiId": "gemma-4-26b-a4b-chimerax-heretic-uncensored",
           "abliteration": {
@@ -7177,43 +7182,6 @@
           }
         },
         {
-          "id": "uncensoredllm-gemma-4-31b-it-gembrain-heretic",
-          "host": "UncensoredLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.4",
-            "output": "$1.76",
-            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
-          },
-          "context": "262,144",
-          "maxOutput": "not published",
-          "capabilities": [
-            "not published"
-          ],
-          "sources": [
-            {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            },
-            {
-              "label": "uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic",
-              "url": "https://uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "Gemma 4 31B GemBrain Heretic",
-          "apiId": "gemma-4-31b-it-gembrain-heretic",
-          "abliteration": {
-            "text": "Abliterated",
-            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
-            "source": {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            }
-          }
-        },
-        {
           "id": "uncensoredllm-gemma-4-31b-it-gembrain-heretic-uncensored",
           "host": "UncensoredLLM",
           "type": "pay-as-you-go",
@@ -7290,6 +7258,80 @@
           }
         },
         {
+          "id": "uncensoredllm-gemma-4-31b-gembrain-heretic",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.765",
+            "output": "$0.765",
+            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+          },
+          "context": "262,144",
+          "maxOutput": "not published",
+          "capabilities": [
+            "not published"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            },
+            {
+              "label": "uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic",
+              "url": "https://uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Gemma 4 31B Gembrain Heretic",
+          "apiId": "gemma-4-31b-gembrain-heretic",
+          "abliteration": {
+            "text": "Abliterated",
+            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+            "source": {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            }
+          }
+        },
+        {
+          "id": "uncensoredllm-gemma-4-31b-it-gembrain-heretic",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.765",
+            "output": "$0.765",
+            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+          },
+          "context": "262,144",
+          "maxOutput": "not published",
+          "capabilities": [
+            "not published"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            },
+            {
+              "label": "uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic",
+              "url": "https://uncensoredllm.ai/models/gemma-4-31b-it-gembrain-heretic"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Gemma 4 31B GemBrain Heretic",
+          "apiId": "gemma-4-31b-it-gembrain-heretic",
+          "abliteration": {
+            "text": "Abliterated",
+            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+            "source": {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            }
+          }
+        },
+        {
           "id": "uncensoredllm-gemma-4-31b-cognitive-unshackled",
           "host": "UncensoredLLM",
           "type": "pay-as-you-go",
@@ -7317,43 +7359,6 @@
           "readDate": "2026-12-22",
           "alias": "Gemma 4 31B Cognitive Unshackled",
           "apiId": "gemma-4-31b-cognitive-unshackled",
-          "abliteration": {
-            "text": "Abliterated",
-            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
-            "source": {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            }
-          }
-        },
-        {
-          "id": "uncensoredllm-gemma-4-31b-gembrain-heretic",
-          "host": "UncensoredLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$1.224",
-            "output": "$1.224",
-            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
-          },
-          "context": "262,144",
-          "maxOutput": "not published",
-          "capabilities": [
-            "not published"
-          ],
-          "sources": [
-            {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            },
-            {
-              "label": "uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic",
-              "url": "https://uncensoredllm.ai/models/gemma-4-31b-gembrain-heretic"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "Gemma 4 31B Gembrain Heretic",
-          "apiId": "gemma-4-31b-gembrain-heretic",
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -8521,8 +8526,8 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$1.4",
-            "output": "$5.25",
+            "input": "$1.60",
+            "output": "$6.00",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
           "context": "131,072",
@@ -8540,7 +8545,7 @@
               "url": "https://uncensoredllm.ai/models/glm-4.6-derestricted-v5"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "GLM-4.6 Derestricted v5",
           "apiId": "glm-4.6-derestricted-v5",
           "abliteration": {
@@ -8949,8 +8954,8 @@
             "unit": "per 1M tokens",
             "input": "$0.429",
             "cachedInput": "$0.165",
-            "output": "$1.452",
-            "note": "Input $0.429/m, Cached input $0.165/m, Output $1.452/m"
+            "output": "$1.45",
+            "note": "Input $0.429/m, Cached input $0.165/m, Output $1.45/m"
           },
           "context": "262,144",
           "maxOutput": "128,000",
@@ -8968,7 +8973,7 @@
               "url": "https://nano-gpt.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "GLM 5.3 Abliterated",
           "apiId": "z-ai/glm-5.3-abliterated",
           "abliteration": {
@@ -9024,8 +9029,8 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.73",
-            "output": "$2.47",
+            "input": "$0.76",
+            "output": "$2.56",
             "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
           },
           "context": "262,144",
@@ -9043,7 +9048,7 @@
               "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "GLM 5.3 Abliterated",
           "apiId": "glm-5.3-abliterated",
           "abliteration": {
@@ -9341,9 +9346,9 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$1.49",
+            "input": "$1.4155",
             "cachedInput": "$0.225",
-            "output": "$2.95"
+            "output": "$2.8025"
           },
           "context": "1,048,576",
           "maxOutput": "131,072",
@@ -9365,7 +9370,7 @@
               "url": "https://api.notholy.com/v1/models"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "NotHoly Specter",
           "apiId": "notholy-specter",
           "br": {
@@ -9507,44 +9512,6 @@
             "source": {
               "label": "orthollm.com/pricing",
               "url": "https://orthollm.com/pricing"
-            }
-          }
-        },
-        {
-          "id": "uncensoredllm-glm-5-3-abliterated",
-          "host": "UncensoredLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "USD per 1M tokens",
-            "input": "$2.328",
-            "cachedInput": "$0.7275",
-            "output": "$4.656"
-          },
-          "context": "131K",
-          "maxOutput": "not published",
-          "capabilities": [
-            "text generation"
-          ],
-          "sources": [
-            {
-              "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated"
-            },
-            {
-              "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/models/glm-5.3-abliterated"
-            }
-          ],
-          "readDate": "2026-12-24",
-          "alias": "GLM-5.3 Abliterated",
-          "apiId": "glm-5.3-abliterated",
-          "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
-          "abliteration": {
-            "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
-            "attribution": "UncensoredLLM models page (read 2026-12-24)",
-            "source": {
-              "label": "uncensoredllm.ai/abliterated",
-              "url": "https://uncensoredllm.ai/abliterated"
             }
           }
         },
@@ -9912,6 +9879,44 @@
             "source": {
               "label": "inference.dagon.so/v1/models",
               "url": "https://inference.dagon.so/v1/models"
+            }
+          }
+        },
+        {
+          "id": "uncensoredllm-glm-5-3-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "USD per 1M tokens",
+            "input": "$4.136",
+            "cachedInput": "$1.2925",
+            "output": "$4.512"
+          },
+          "context": "131K",
+          "maxOutput": "not published",
+          "capabilities": [
+            "text generation"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
+            },
+            {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/models/glm-5.3-abliterated"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "GLM-5.3 Abliterated",
+          "apiId": "glm-5.3-abliterated",
+          "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
+          "abliteration": {
+            "text": "The stock model with its refusal direction removed from the weights. Nothing is retrained and no prompt is added: the direction the model uses to decline a request is projected out, so it answers prompts the stock model declines while the rest of its behaviour stays close to the original.",
+            "attribution": "UncensoredLLM models page (read 2026-12-24)",
+            "source": {
+              "label": "uncensoredllm.ai/abliterated",
+              "url": "https://uncensoredllm.ai/abliterated"
             }
           }
         },
@@ -10289,9 +10294,9 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.095",
-            "cachedInput": "$0.019",
-            "output": "$0.32",
+            "input": "$0.072",
+            "cachedInput": "$0.0093",
+            "output": "$0.31",
             "note": "PAYG prepaid credits. Model page cheapest route price."
           },
           "context": "1M",
@@ -10313,7 +10318,7 @@
               "url": "https://anonrouter.ai/collections/uncensored"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "GLM 5.3 Flash Uncensored",
           "apiId": "z-ai/glm-5.3-flash-uncensored",
           "abliteration": {
@@ -10911,9 +10916,9 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.4512",
-            "cachedInput": "$0.1504",
-            "output": "$1.88",
+            "input": "$0.6091",
+            "cachedInput": "$0.203",
+            "output": "$2.538",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
           "context": "1,048,576",
@@ -10931,7 +10936,7 @@
               "url": "https://uncensoredllm.ai/models/glm-5.3-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-24",
+          "readDate": "2026-12-31",
           "alias": "GLM-5.3 Flash Abliterated",
           "apiId": "glm-5.3-flash-abliterated",
           "abliteration": {
@@ -11530,8 +11535,8 @@
     {
       "slug": "inkling-2-mini-abliterated",
       "baseModel": "Inkling 2 Mini",
-      "summary": "2 hosts · 2 listings",
-      "tagline": "2 hosts · 2 listings",
+      "summary": "1 host · 1 listing",
+      "tagline": "1 host · 1 listing",
       "listings": [
         {
           "id": "magmarouter-inkling-2-mini-xploded",
@@ -11601,9 +11606,10 @@
               "url": "https://wildwestapi.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Inkling 2 Mini Outlaw",
           "apiId": "inkling-2-mini-outlaw",
+          "deprecated": true,
           "abliteration": {
             "text": "\"abliterated\":true",
             "attribution": "Wild West /v1/models field for inkling-2-mini-outlaw",
@@ -11680,7 +11686,7 @@
     {
       "slug": "kimi-k3-1-pro-abliterated",
       "baseModel": "Kimi K3.1 Pro",
-      "summary": "20 hosts · 31 listings",
+      "summary": "19 hosts · 30 listings",
       "tagline": "Long context and image input. Input prices differ sharply between hosts, so compare before you pick.",
       "listings": [
         {
@@ -11996,9 +12002,9 @@
           "type": "subscription",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$1.91",
-            "cachedInput": "$0.19",
-            "output": "$3.82",
+            "input": "$1.82",
+            "cachedInput": "$0.18",
+            "output": "$3.64",
             "headline": "Pro $39/month",
             "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
           },
@@ -12021,7 +12027,7 @@
               "url": "https://obscurify.ai/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Kimi K3.1 Pro Abliterated (YetaLabs)",
           "apiId": "yetalabs/kimi-k3.1-pro-abliterated",
           "plan": "Pro, Dev, or Max",
@@ -12179,9 +12185,10 @@
               "url": "https://openuncensored.com/models"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Kimi K3.1 Pro Uncensored",
           "apiId": "kimi-k3.1-pro-uncensored",
+          "deprecated": true,
           "abliteration": {
             "text": "\"base_model\": \"moonshotai/Kimi-K3.1-Pro\", \"abliteration_method\": \"abliteration\"",
             "attribution": "OpenUncensored /v1/models JSON",
@@ -12643,9 +12650,9 @@
           "type": "subscription",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$4.68",
-            "cachedInput": "$0.47",
-            "output": "$17.55",
+            "input": "$5.20",
+            "cachedInput": "$0.52",
+            "output": "$19.50",
             "headline": "Pro $39/month",
             "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
           },
@@ -12668,7 +12675,7 @@
               "url": "https://obscurify.ai/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Kimi K3.1 Pro Abliterated",
           "apiId": "lyber/kimi-k3.1-pro-abliterated",
           "plan": "Pro, Dev, or Max",
@@ -13168,9 +13175,9 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$1.16",
-            "cachedInput": "$1.16",
-            "output": "$3.96",
+            "input": "$1.4152",
+            "cachedInput": "$0.1415",
+            "output": "$4.8312",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
           "context": "1,048,576",
@@ -13188,7 +13195,7 @@
               "url": "https://uncensoredllm.ai/models/ling-3.1-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-24",
+          "readDate": "2026-12-31",
           "alias": "Ling 3.1 Flash Abliterated",
           "apiId": "ling-3.1-flash-abliterated",
           "abliteration": {
@@ -13298,8 +13305,8 @@
     {
       "slug": "ling-3-2-flash-abliterated",
       "baseModel": "Ling 3.2 Flash",
-      "summary": "4 hosts · 5 listings",
-      "tagline": "4 hosts · 5 listings",
+      "summary": "3 hosts · 4 listings",
+      "tagline": "3 hosts · 4 listings",
       "listings": [
         {
           "id": "dagon-lyber-ling-3-2-flash-abliterated",
@@ -13407,9 +13414,10 @@
               "url": "https://wildwestapi.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Ling 3.2 Flash Outlaw",
           "apiId": "ling-3.2-flash-outlaw",
+          "deprecated": true,
           "abliteration": {
             "text": "\"abliterated\":true",
             "attribution": "Wild West /v1/models field for ling-3.2-flash-outlaw",
@@ -13425,8 +13433,9 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.928",
-            "output": "$3.168",
+            "input": "$1.1322",
+            "cachedInput": "$0.1132",
+            "output": "$3.865",
             "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
           },
           "context": "1,048,576",
@@ -13444,7 +13453,7 @@
               "url": "https://uncensoredllm.ai/models/ling-3.2-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Ling 3.2 Flash Abliterated",
           "apiId": "ling-3.2-flash-abliterated",
           "abliteration": {
@@ -14004,8 +14013,8 @@
     {
       "slug": "llama-3-3-70b-instruct-abliterated",
       "baseModel": "Llama 3.3 70B Instruct",
-      "summary": "3 hosts · 6 listings",
-      "tagline": "3 hosts · 6 listings",
+      "summary": "2 hosts · 4 listings",
+      "tagline": "2 hosts · 4 listings",
       "listings": [
         {
           "id": "featherless-huihui-ai-llama-3-3-70b-instruct-abliterated",
@@ -14107,9 +14116,10 @@
               "url": "https://uncensoredllm.ai/models/llama-3.3-70b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Llama 3.3 70B Abliterated",
           "apiId": "llama-3.3-70b-abliterated",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -14144,10 +14154,11 @@
               "url": "https://uncensoredllm.ai/models/llama-3.3-70b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Llama 3.3 70B Abliterated",
           "apiId": "llama-3.3-70b-abliterated",
           "plan": "Plus",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -14378,50 +14389,6 @@
           }
         },
         {
-          "id": "obscurify-xiaomi-mimo-v2-6-flash-abliterated-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.58",
-            "cachedInput": "$0.32",
-            "output": "$1.75",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "1,048,576",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/xiaomi/mimo-v2.6-flash-abliterated",
-              "url": "https://obscurify.ai/models/xiaomi/mimo-v2.6-flash-abliterated"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "MiMo V2.6 Flash Abliterated",
-          "apiId": "xiaomi/mimo-v2.6-flash-abliterated",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            }
-          }
-        },
-        {
           "id": "unlid-mimo-v2-6-flash-abliterated",
           "host": "Unlid",
           "type": "pay-as-you-go",
@@ -14462,13 +14429,57 @@
           }
         },
         {
+          "id": "obscurify-xiaomi-mimo-v2-6-flash-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.65",
+            "cachedInput": "$0.36",
+            "output": "$1.95",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "1,048,576",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/xiaomi/mimo-v2.6-flash-abliterated",
+              "url": "https://obscurify.ai/models/xiaomi/mimo-v2.6-flash-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "MiMo V2.6 Flash Abliterated",
+          "apiId": "xiaomi/mimo-v2.6-flash-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            }
+          }
+        },
+        {
           "id": "unbottled-mimo-v2-6-flash-abliterated",
           "host": "unbottled.ai",
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.85",
-            "output": "$2.55",
+            "input": "$0.88",
+            "output": "$2.65",
             "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
           },
           "context": "1,048,576",
@@ -14486,7 +14497,7 @@
               "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "MiMo V2.6 Flash Abliterated",
           "apiId": "mimo-v2.6-flash-abliterated",
           "abliteration": {
@@ -14629,7 +14640,7 @@
           "price": {
             "unit": "USD per 1M tokens",
             "input": "$2.00",
-            "cachedInput": "$1.10",
+            "cachedInput": "$1.08",
             "output": "$6.00"
           },
           "context": "1.05M",
@@ -14647,7 +14658,7 @@
               "url": "https://uncensoredllm.ai/models/mimo-v2.6-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-24",
+          "readDate": "2026-12-31",
           "alias": "MiMo V2.6 Flash Abliterated",
           "apiId": "mimo-v2.6-flash-abliterated",
           "billing": "One API key for all builds · OpenAI SDK at https://api.uncensoredllm.ai/v1 · pay per token",
@@ -15641,8 +15652,8 @@
     {
       "slug": "qwen2-5-32b-instruct-abliterated",
       "baseModel": "Qwen2.5 32B Instruct",
-      "summary": "2 hosts · 4 listings",
-      "tagline": "2 hosts · 4 listings",
+      "summary": "1 host · 2 listings",
+      "tagline": "1 host · 2 listings",
       "listings": [
         {
           "id": "nanogpt-huihui-ai-qwen2-5-32b-instruct-abliterated",
@@ -15706,9 +15717,10 @@
               "url": "https://uncensoredllm.ai/models/qwen2.5-32b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen 2.5 32B Abliterated",
           "apiId": "qwen2.5-32b-abliterated",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -15743,10 +15755,11 @@
               "url": "https://uncensoredllm.ai/models/qwen2.5-32b-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen 2.5 32B Abliterated",
           "apiId": "qwen2.5-32b-abliterated",
           "plan": "Plus",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated",
             "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
@@ -17835,44 +17848,6 @@
           }
         },
         {
-          "id": "uncensoredllm-qwen3-8-27b-abliterated",
-          "host": "UncensoredLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$1.0037",
-            "cachedInput": "$0.132",
-            "output": "$4.5326",
-            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
-          },
-          "context": "262,000",
-          "maxOutput": "not published",
-          "capabilities": [
-            "not published"
-          ],
-          "sources": [
-            {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            },
-            {
-              "label": "uncensoredllm.ai/models/qwen3.8-27b-abliterated",
-              "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
-            }
-          ],
-          "readDate": "2026-12-24",
-          "alias": "Qwen3.8 27B Abliterated",
-          "apiId": "qwen3.8-27b-abliterated",
-          "abliteration": {
-            "text": "Abliterated",
-            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
-            "source": {
-              "label": "uncensoredllm.ai/pricing",
-              "url": "https://uncensoredllm.ai/pricing"
-            }
-          }
-        },
-        {
           "id": "outrun-qwen3-8-27b-abliterated",
           "host": "Outrun",
           "type": "pay-as-you-go",
@@ -17914,6 +17889,44 @@
             "source": {
               "label": "outrun.to/uncensored",
               "url": "https://outrun.to/uncensored"
+            }
+          }
+        },
+        {
+          "id": "uncensoredllm-qwen3-8-27b-abliterated",
+          "host": "UncensoredLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$1.355",
+            "cachedInput": "$0.1782",
+            "output": "$6.1191",
+            "note": "Prepaid credit from $5; credit never expires; optional monthly usage plans also exist."
+          },
+          "context": "262,000",
+          "maxOutput": "not published",
+          "capabilities": [
+            "not published"
+          ],
+          "sources": [
+            {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
+            },
+            {
+              "label": "uncensoredllm.ai/models/qwen3.8-27b-abliterated",
+              "url": "https://uncensoredllm.ai/models/qwen3.8-27b-abliterated"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Qwen3.8 27B Abliterated",
+          "apiId": "qwen3.8-27b-abliterated",
+          "abliteration": {
+            "text": "Abliterated",
+            "attribution": "UncensoredLLM model listing build tag 'Abliterated'",
+            "source": {
+              "label": "uncensoredllm.ai/pricing",
+              "url": "https://uncensoredllm.ai/pricing"
             }
           }
         },
@@ -18118,8 +18131,8 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$1.70",
-            "output": "$5.09",
+            "input": "$1.77",
+            "output": "$5.30",
             "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
           },
           "context": "1,048,576",
@@ -18137,7 +18150,7 @@
               "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen 3.8 27B Abliterated (Heabsy)",
           "apiId": "qwen3.8-27b-abliterated-heabsy",
           "abliteration": {
@@ -18531,6 +18544,50 @@
       "tagline": "4 hosts · 5 listings",
       "listings": [
         {
+          "id": "obscurify-routerhub-qwen4-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.078",
+            "cachedInput": "$0.0039",
+            "output": "$0.47",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "262,144",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/routerhub/qwen4-abliterated",
+              "url": "https://obscurify.ai/models/routerhub/qwen4-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Qwen4 Abliterated",
+          "apiId": "routerhub/qwen4-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            }
+          }
+        },
+        {
           "id": "nanogpt-routerhub-qwen4-abliterated",
           "host": "NanoGPT",
           "type": "pay-as-you-go",
@@ -18567,50 +18624,6 @@
             "source": {
               "label": "nano-gpt.com/models/text/routerhub/qwen4-abliterated",
               "url": "https://nano-gpt.com/models/text/routerhub/qwen4-abliterated"
-            }
-          }
-        },
-        {
-          "id": "obscurify-routerhub-qwen4-abliterated-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.29",
-            "cachedInput": "$0.029",
-            "output": "$1.75",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "1,000,000",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/routerhub/qwen4-abliterated",
-              "url": "https://obscurify.ai/models/routerhub/qwen4-abliterated"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "Qwen4 Abliterated",
-          "apiId": "routerhub/qwen4-abliterated",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
             }
           }
         },
@@ -18658,8 +18671,8 @@
           "type": "pay-as-you-go",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.42",
-            "output": "$2.55",
+            "input": "$0.44",
+            "output": "$2.65",
             "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
           },
           "context": "1,000,000",
@@ -18677,7 +18690,7 @@
               "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen4 Abliterated (RouterHub)",
           "apiId": "qwen4-abliterated-routerhub",
           "abliteration": {
@@ -18750,7 +18763,7 @@
     {
       "slug": "qwen4-35b-abliterated",
       "baseModel": "Qwen4 35B",
-      "summary": "19 hosts · 30 listings",
+      "summary": "19 hosts · 29 listings",
       "tagline": "Low input prices and image input. NotHoly lets you turn reasoning off.",
       "listings": [
         {
@@ -18959,9 +18972,10 @@
               "url": "https://nano-gpt.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
           "apiId": "dealignai/qwen4-35b-a3b-abliterated",
+          "deprecated": true,
           "abliteration": {
             "text": "DealignAI's abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), listed as FP8 (vendor-stated, unverified; public checkpoint reference is mixed-precision NVFP4). …",
             "attribution": "NanoGPT model directory",
@@ -19131,9 +19145,9 @@
           "type": "subscription",
           "price": {
             "unit": "per 1M tokens",
-            "input": "$0.059",
-            "cachedInput": "$0.0088",
-            "output": "$0.19",
+            "input": "$0.078",
+            "cachedInput": "$0.0039",
+            "output": "$0.47",
             "headline": "Pro $39/month",
             "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
           },
@@ -19156,7 +19170,7 @@
               "url": "https://obscurify.ai/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
           "apiId": "dealignai/qwen4-35b-a3b-abliterated",
           "plan": "Pro, Dev, or Max",
@@ -19220,43 +19234,6 @@
             "source": {
               "label": "notholy.com/en/models",
               "url": "https://notholy.com/en/models"
-            }
-          }
-        },
-        {
-          "id": "unbottled-qwen4-35b-a3b-dealignai",
-          "host": "unbottled.ai",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.085",
-            "output": "$0.27",
-            "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
-          },
-          "context": "262,144",
-          "maxOutput": "not published",
-          "capabilities": [
-            "not published"
-          ],
-          "sources": [
-            {
-              "label": "unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai",
-              "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
-            },
-            {
-              "label": "unbottled.ai/en-GLOBAL/subscription/overview",
-              "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
-          "apiId": "qwen4-35b-a3b-dealignai",
-          "abliteration": {
-            "text": "The base model’s weights were modified to reduce refusals.",
-            "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
-            "source": {
-              "label": "unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai",
-              "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
             }
           }
         },
@@ -19338,6 +19315,43 @@
             "source": {
               "label": "silkcompute.com/models",
               "url": "https://silkcompute.com/models"
+            }
+          }
+        },
+        {
+          "id": "unbottled-qwen4-35b-a3b-dealignai",
+          "host": "unbottled.ai",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.10",
+            "output": "$0.32",
+            "note": "Credit packs: Top up any plan: $5 for 500 credits. Never expire. Rates shown on model page; 'Rates shown for NanoGPT' is printed in the reference-message note."
+          },
+          "context": "262,144",
+          "maxOutput": "not published",
+          "capabilities": [
+            "not published"
+          ],
+          "sources": [
+            {
+              "label": "unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai",
+              "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
+            },
+            {
+              "label": "unbottled.ai/en-GLOBAL/subscription/overview",
+              "url": "https://unbottled.ai/en-GLOBAL/subscription/overview"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Qwen4 35B A3B Abliterated (DealignAI)",
+          "apiId": "qwen4-35b-a3b-dealignai",
+          "abliteration": {
+            "text": "The base model’s weights were modified to reduce refusals.",
+            "attribution": "Unbottled model page 'Kind of uncensored' (label: Abliterated)",
+            "source": {
+              "label": "unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai",
+              "url": "https://unbottled.ai/en-GLOBAL/models/qwen4-35b-a3b-dealignai"
             }
           }
         },
@@ -19505,50 +19519,6 @@
           }
         },
         {
-          "id": "obscurify-qwen-qwen4-35b-a3b-abliterated-pro-dev-or-max-subscription",
-          "host": "Obscurify.ai",
-          "type": "subscription",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.23",
-            "cachedInput": "$0.023",
-            "output": "$1.40",
-            "headline": "Pro $39/month",
-            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
-          },
-          "context": "524,288",
-          "maxOutput": "not published",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "obscurify.ai/models/qwen/qwen4-35b-a3b-abliterated",
-              "url": "https://obscurify.ai/models/qwen/qwen4-35b-a3b-abliterated"
-            },
-            {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            },
-            {
-              "label": "obscurify.ai/pricing",
-              "url": "https://obscurify.ai/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "Qwen4 35B A3B Abliterated",
-          "apiId": "qwen/qwen4-35b-a3b-abliterated",
-          "plan": "Pro, Dev, or Max",
-          "abliteration": {
-            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
-            "attribution": "Obscurify.ai 'Abliterated Models' page",
-            "source": {
-              "label": "obscurify.ai/abliterated-models",
-              "url": "https://obscurify.ai/abliterated-models"
-            }
-          }
-        },
-        {
           "id": "unlid-qwen4-35b-a3b-abliterated",
           "host": "Unlid",
           "type": "pay-as-you-go",
@@ -19663,6 +19633,50 @@
             "source": {
               "label": "wildwestapi /v1/models",
               "url": "https://wildwestapi.com/v1/models"
+            }
+          }
+        },
+        {
+          "id": "obscurify-qwen-qwen4-35b-a3b-abliterated-pro-dev-or-max-subscription",
+          "host": "Obscurify.ai",
+          "type": "subscription",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.26",
+            "cachedInput": "$0.026",
+            "output": "$1.56",
+            "headline": "Pro $39/month",
+            "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
+          },
+          "context": "524,288",
+          "maxOutput": "not published",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "obscurify.ai/models/qwen/qwen4-35b-a3b-abliterated",
+              "url": "https://obscurify.ai/models/qwen/qwen4-35b-a3b-abliterated"
+            },
+            {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
+            },
+            {
+              "label": "obscurify.ai/pricing",
+              "url": "https://obscurify.ai/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "Qwen4 35B A3B Abliterated",
+          "apiId": "qwen/qwen4-35b-a3b-abliterated",
+          "plan": "Pro, Dev, or Max",
+          "abliteration": {
+            "text": "Abliterated models are open-weight LLMs that have had refusals removed from the model weights.",
+            "attribution": "Obscurify.ai 'Abliterated Models' page",
+            "source": {
+              "label": "obscurify.ai/abliterated-models",
+              "url": "https://obscurify.ai/abliterated-models"
             }
           }
         },

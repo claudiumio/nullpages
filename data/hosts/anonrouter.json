@@ -96,9 +96,9 @@
       "baseModel": "DeepSeek V4.1 Flash 1214",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.14",
-        "cachedInput": "$0.022",
-        "output": "$0.52",
+        "input": "$0.13",
+        "cachedInput": "$0.021",
+        "output": "$0.46",
         "unit": "per 1M tokens",
         "note": "PAYG prepaid credits. Model page cheapest/base route price; providers table lists multiple routes."
       },
@@ -127,7 +127,7 @@
           "url": "https://anonrouter.ai/collections/uncensored"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "AnonRouter",
@@ -332,9 +332,9 @@
       "baseModel": "GLM 5.3 Flash",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.095",
-        "cachedInput": "$0.019",
-        "output": "$0.32",
+        "input": "$0.072",
+        "cachedInput": "$0.0093",
+        "output": "$0.31",
         "unit": "per 1M tokens",
         "note": "PAYG prepaid credits. Model page cheapest route price."
       },
@@ -363,7 +363,7 @@
           "url": "https://anonrouter.ai/collections/uncensored"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "AnonRouter",
