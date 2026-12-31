@@ -63,8 +63,8 @@
         "unit": "per token",
         "note": "Free service run by volunteer workers; no paid tier. Omit the API key to use anonymous key 0000000000 with lowest queue priority. Ordinary submit limits: 2/second and 90/minute per address. OpenAI-compatible chat front: 5 concurrent open requests per source (max_inflight 1,000; max_inflight_per_source 5), nonstream timeout 300 s, stream timeout 600 s. Free text allowances depend on queue: at <=1 minute estimated backlog up to 4,096 output and 16,384 input tokens; at 5 minutes backlog the floors are 512 output and 4,096 input tokens, falling linearly between. No daily request cap published. Worker-declared max_length: 16,384."
       },
-      "context": "131,072",
-      "maxOutput": "16,384",
+      "context": "32,768",
+      "maxOutput": "2,048",
       "capabilities": [
         "tools",
         "vision",
@@ -90,7 +90,7 @@
           "url": "https://haidra-org.github.io/AI-Horde/reference/service_limits/"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "AI Horde",

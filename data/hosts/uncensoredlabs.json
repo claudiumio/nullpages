@@ -70,7 +70,7 @@
         "note": "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output); prepaid credits unlock full 1M context and higher RPM. Pricing page: 'Free at $0 balance or via mistral-5-nano-abliterated:free'. Paid rates (base ID with prepaid credits): $0.060 input / $0.006 cached / $0.240 output per 1M tokens. New accounts get one-time $0.10 usage credit.",
         "promo": "Limited time: free at $0 balance (email-verified, no daily cap)"
       },
-      "context": "256K",
+      "context": "128K",
       "maxOutput": "32K",
       "capabilities": [
         "chat",
@@ -98,7 +98,7 @@
           "url": "https://uncensoredlabs.dev/terms"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     }
   ],
   "candidatesNotIncluded": [

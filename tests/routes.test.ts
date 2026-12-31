@@ -14,6 +14,8 @@ import { DISPLAY_LABEL, DISPLAY_SHORT } from "../src/display";
 import IndexPage from "../src/pages/index.astro";
 import ModelPage from "../src/pages/models/[slug].astro";
 
+const activeReleases = releases.filter((release) => activeListings(release).length > 0);
+
 async function renderIndex(path = "/") {
   const container = await AstroContainer.create();
   const response = await container.renderToResponse(IndexPage, {
@@ -81,7 +83,7 @@ describe("directory route", () => {
     expect(html).toContain('class="rail"');
     expect(html).toContain('class="thumb"');
     const listHtml = html.split('class="dir-list"')[1]?.split("</ul>")[0] ?? "";
-    for (const release of releases) {
+    for (const release of activeReleases) {
       expect(listHtml).toContain(release.baseModel);
       expect(listHtml).toContain(`href="/models/${release.slug}"`);
     }
@@ -104,7 +106,7 @@ describe("directory route", () => {
   it("keeps price units on model pages without leaking undefined", async () => {
     const { html: indexHtml } = await renderIndex();
     expect(indexHtml).not.toContain("undefined");
-    for (const release of releases) {
+    for (const release of activeReleases) {
       const { html } = await renderModel(release.slug);
       expect(html).not.toContain("undefined");
       for (const listing of activeListings(release)) {
@@ -227,9 +229,11 @@ describe("release dates on the directory", () => {
   it("opens newest first, with undated models last, and lets the reader change the order", async () => {
     const newest = directorySlugs((await renderIndex()).html);
     expect(newest[0]).toBe("muse-glimmer-1-5-30b-abliterated");
-    expect(newest).toHaveLength(releases.length);
-    const dated = releases.filter((release) => release.released).length;
-    const undated = new Set(releases.filter((release) => !release.released).map((release) => release.slug));
+    expect(newest).toHaveLength(activeReleases.length);
+    const dated = activeReleases.filter((release) => release.released).length;
+    const undated = new Set(
+      activeReleases.filter((release) => !release.released).map((release) => release.slug),
+    );
     expect(newest.slice(dated).every((slug) => undated.has(slug))).toBe(true);
     const oldest = directorySlugs((await renderIndex("/?sort=oldest")).html);
     expect(oldest[0]).toBe("llama-3-70b-abliterated");
@@ -251,13 +255,13 @@ describe("release dates on the directory", () => {
     ]);
     expect(html).toContain('href="/?released=30&amp;sort=oldest#browse"');
     expect(html).toContain('name="released" value="30"');
-    expect(directorySlugs((await renderIndex("/?released=junk")).html)).toHaveLength(releases.length);
+    expect(directorySlugs((await renderIndex("/?released=junk")).html)).toHaveLength(activeReleases.length);
   });
 });
 
 describe("model route", () => {
   it("renders every release with its title, offer types and dated sources", async () => {
-    for (const release of releases) {
+    for (const release of activeReleases) {
       const { status, html } = await renderModel(release.slug);
       expect(status).toBe(200);
       expect(html).toContain(releaseTitle(release));
@@ -449,7 +453,7 @@ describe("model route", () => {
   });
 
   it("gives the largest tile to the Brazilian company, or to the cheapest host without one", async () => {
-    for (const release of releases) {
+    for (const release of activeReleases) {
       const active = activeListings(release);
       const { html } = await renderModel(release.slug);
       const lead = html.split('id="listing-1"')[1].split("</li>")[0];

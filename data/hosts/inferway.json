@@ -20,7 +20,7 @@
         "output": "$0",
         "headline": "Free tier",
         "unit": "per token",
-        "note": "Registered free accounts: up to 1,500,000 token-equivalents a day on this model (reset at 00:00 UTC), with no separate request-rate or concurrency cap and no per-request input or output token cap. Anonymous playground: 500,000 tokens per rolling 24 hours per IP. Paid list rate: $0.048 input / $0.288 output / $0.0024 cached input per 1M tokens; context 1M, max output 256K."
+        "note": "Registered free accounts: up to 1,500,000 token-equivalents a day on this model (reset at 00:00 UTC), with no separate request-rate or concurrency cap and no per-request input or output token cap. Anonymous playground: 500,000 tokens per rolling 24 hours per IP. Paid list rate: $0.048 input / $0.288 output / $0.0045 cached input per 1M tokens; context 1M, max output 256K."
       },
       "context": "1M",
       "maxOutput": "256K",
@@ -50,7 +50,7 @@
           "url": "https://inferway.ai/terms"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     }
   ],
   "candidatesNotIncluded": [

@@ -88,8 +88,8 @@
       "baseModel": "DeepSeek V4.1 Flash 1214",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$0.45",
-        "output": "$1.875",
+        "input": "$0.15",
+        "output": "$0.825",
         "unit": "per 1M tokens",
         "note": "Cached input printed as '—'."
       },
@@ -116,7 +116,7 @@
           "url": "https://unlockedcore.com/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "UnlockedCORE",
