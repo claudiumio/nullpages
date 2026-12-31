@@ -2153,11 +2153,11 @@
             "input": "$0",
             "output": "$0",
             "headline": "Free 1M tokens/day",
-            "note": "Free daily quota: 1,000,000 free tokens/day (in + out) on eligible accounts, applies first on standard pool models before prepaid USDC list rates. Docs: GitHub accounts, instant email keys, active wallets, and wallets with any $1+ deposit get 1,000,000 free tokens/day (empty new wallets start in prepaid mode). Model page: '1M/day Mac Pool Free daily tokens with GitHub or wallet sign-in (subject to live slots), then USDC Base x402'. Paid list rates: $0.12 input / $0.48 output / $0.024 cached input per 1M tokens.",
+            "note": "Free daily quota: 1,000,000 free tokens/day (in + out) on eligible accounts, applies first on standard pool models before prepaid USDC list rates. Docs: GitHub accounts, instant email keys, active wallets, and wallets with any $1+ deposit get 1,000,000 free tokens/day (empty new wallets start in prepaid mode). Model page: '1M/day Mac Pool Free daily tokens with GitHub or wallet sign-in (subject to live slots), then USDC Base x402'. Paid list rates: $0.12 input / $0.48 output / $0.024 cached input per 1M tokens. Context and max output are not printed on the model page.",
             "promo": "1M free tokens/day on eligible accounts"
           },
-          "context": "131K",
-          "maxOutput": "32.8K",
+          "context": "not published",
+          "maxOutput": "not published",
           "capabilities": [
             "tools",
             "reasoning"
@@ -2180,7 +2180,7 @@
               "url": "https://malibu.tech/terms"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "DeepSeek V4 Flash Uncensored",
           "apiId": "deepseek-v4-flash-abliterated",
           "abliteration": {
@@ -4556,6 +4556,43 @@
           }
         },
         {
+          "id": "refuseless-deepseek-v4-1-flash-abliterated",
+          "host": "Refuseless",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.10",
+            "cachedInput": "$0.013",
+            "output": "$0.38"
+          },
+          "context": "1,048,576",
+          "maxOutput": "131,072",
+          "capabilities": [
+            "tools"
+          ],
+          "sources": [
+            {
+              "label": "refuseless.com/models/deepseek-v4.1-flash-abliterated",
+              "url": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated"
+            },
+            {
+              "label": "refuseless.com/pricing",
+              "url": "https://refuseless.com/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "apiId": "deepseek-v4.1-flash-abliterated",
+          "abliteration": {
+            "text": "DeepSeek V4.1 Flash 1214 Abliterated is DeepSeek's DeepSeek-V4.1-Flash with the refusal behavior removed from the weights by abliteration.",
+            "attribution": "Refuseless model page",
+            "source": {
+              "label": "refuseless.com/models/deepseek-v4.1-flash-abliterated",
+              "url": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated"
+            }
+          }
+        },
+        {
           "id": "nanogpt-deepseek-deepseek-v4-1-flash-1214-abliterated",
           "host": "NanoGPT",
           "type": "pay-as-you-go",
@@ -4593,43 +4630,6 @@
             "source": {
               "label": "nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated",
               "url": "https://nano-gpt.com/models/text/deepseek/deepseek-v4.1-flash-1214-abliterated"
-            }
-          }
-        },
-        {
-          "id": "refuseless-deepseek-v4-1-flash-abliterated",
-          "host": "Refuseless",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.11",
-            "cachedInput": "$0.019",
-            "output": "$0.38"
-          },
-          "context": "1,048,576",
-          "maxOutput": "131,072",
-          "capabilities": [
-            "tools"
-          ],
-          "sources": [
-            {
-              "label": "refuseless.com/models/deepseek-v4.1-flash-abliterated",
-              "url": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated"
-            },
-            {
-              "label": "refuseless.com/pricing",
-              "url": "https://refuseless.com/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "DeepSeek V4.1 Flash 1214 Abliterated",
-          "apiId": "deepseek-v4.1-flash-abliterated",
-          "abliteration": {
-            "text": "DeepSeek V4.1 Flash 1214 Abliterated is DeepSeek's DeepSeek-V4.1-Flash with the refusal behavior removed from the weights by abliteration.",
-            "attribution": "Refuseless model page",
-            "source": {
-              "label": "refuseless.com/models/deepseek-v4.1-flash-abliterated",
-              "url": "https://refuseless.com/models/deepseek-v4.1-flash-abliterated"
             }
           }
         },
@@ -5040,6 +5040,44 @@
             "source": {
               "label": "notholy.com/en/models",
               "url": "https://notholy.com/en/models"
+            }
+          }
+        },
+        {
+          "id": "unlockedcore-uc-deepseek-v41-flash-1214",
+          "host": "UnlockedCORE",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.15",
+            "output": "$0.825",
+            "note": "Cached input printed as '—'."
+          },
+          "context": "1,048,576",
+          "maxOutput": "131,072",
+          "capabilities": [
+            "tools",
+            "vision",
+            "reasoning"
+          ],
+          "sources": [
+            {
+              "label": "unlockedcore.com/models/uc-deepseek-v41-flash-1214",
+              "url": "https://unlockedcore.com/models/uc-deepseek-v41-flash-1214"
+            },
+            {
+              "label": "unlockedcore.com/pricing",
+              "url": "https://unlockedcore.com/pricing"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "apiId": "uc-deepseek-v41-flash-1214",
+          "abliteration": {
+            "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
+            "attribution": "UnlockedCORE model page",
+            "source": {
+              "label": "unlockedcore.com/models/uc-deepseek-v41-flash-1214",
+              "url": "https://unlockedcore.com/models/uc-deepseek-v41-flash-1214"
             }
           }
         },
@@ -5526,44 +5564,6 @@
           }
         },
         {
-          "id": "unlockedcore-uc-deepseek-v41-flash-1214",
-          "host": "UnlockedCORE",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.45",
-            "output": "$1.875",
-            "note": "Cached input printed as '—'."
-          },
-          "context": "1,048,576",
-          "maxOutput": "131,072",
-          "capabilities": [
-            "tools",
-            "vision",
-            "reasoning"
-          ],
-          "sources": [
-            {
-              "label": "unlockedcore.com/models/uc-deepseek-v41-flash-1214",
-              "url": "https://unlockedcore.com/models/uc-deepseek-v41-flash-1214"
-            },
-            {
-              "label": "unlockedcore.com/pricing",
-              "url": "https://unlockedcore.com/pricing"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "apiId": "uc-deepseek-v41-flash-1214",
-          "abliteration": {
-            "text": "This abliterated chat model accepts text and images and replies with text. Supports tool calls.",
-            "attribution": "UnlockedCORE model page",
-            "source": {
-              "label": "unlockedcore.com/models/uc-deepseek-v41-flash-1214",
-              "url": "https://unlockedcore.com/models/uc-deepseek-v41-flash-1214"
-            }
-          }
-        },
-        {
           "id": "chutes-dealignai-deepseek-v4-1-flash-1214-uncensored-tee",
           "host": "Chutes",
           "type": "pay-as-you-go",
@@ -5780,7 +5780,7 @@
             "note": "Docs table: 'Abliterated Large Flash v2 (DeepSeek V4.1-Flash-1214)'. Text and image input."
           },
           "context": "1,048,576",
-          "maxOutput": "262,144",
+          "maxOutput": "393,216",
           "capabilities": [
             "tools",
             "reasoning",
@@ -5801,7 +5801,7 @@
               "url": "https://abliteration.ai/terms"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Abliterated Large Flash v2",
           "apiId": "abliterated-model-large-flash-v2",
           "abliteration": {
@@ -6322,7 +6322,7 @@
             "note": "Developer $20/month: $20 in API credits each month, 2.5% off API usage, all generally available models, Policy Gateway access, OpenAI- and Anthropic-compatible APIs, community support. Growth $50/month: $50 in API credits each month, 5% off API usage, everything in Developer, higher usage limits, larger image limits. Pro $200/month: included usage that refills every 7 days, higher production capacity, priority support. Max $500/month: 2.5x the included usage of Pro, 2.5x the weekly refill of Pro, priority support. Enterprise custom. When a Pro/Max limit is reached, eligible requests use prepaid balance at standard API rates."
           },
           "context": "1,048,576",
-          "maxOutput": "262,144",
+          "maxOutput": "393,216",
           "capabilities": [
             "tools",
             "reasoning",
@@ -6343,7 +6343,7 @@
               "url": "https://abliteration.ai/terms"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Abliterated Large Flash v2",
           "apiId": "abliterated-model-large-flash-v2",
           "plan": "Developer",
@@ -6618,8 +6618,8 @@
             "headline": "free",
             "note": "Free service run by volunteer workers; no paid tier. Omit the API key to use anonymous key 0000000000 with lowest queue priority. Ordinary submit limits: 2/second and 90/minute per address. OpenAI-compatible chat front: 5 concurrent open requests per source (max_inflight 1,000; max_inflight_per_source 5), nonstream timeout 300 s, stream timeout 600 s. Free text allowances depend on queue: at <=1 minute estimated backlog up to 4,096 output and 16,384 input tokens; at 5 minutes backlog the floors are 512 output and 4,096 input tokens, falling linearly between. No daily request cap published. Worker-declared max_length: 16,384."
           },
-          "context": "131,072",
-          "maxOutput": "16,384",
+          "context": "32,768",
+          "maxOutput": "2,048",
           "capabilities": [
             "tools",
             "vision",
@@ -6639,7 +6639,7 @@
               "url": "https://haidra-org.github.io/AI-Horde/reference/service_limits/"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "G4-MeroMero-26B-A4B-it-uncensored-heretic",
           "apiId": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
           "abliteration": {
@@ -9341,6 +9341,49 @@
           }
         },
         {
+          "id": "orthollm-glm-5-3-uncensored",
+          "host": "OrthoLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$1.40",
+            "cachedInput": "$0.38",
+            "output": "$3.80",
+            "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 81.8%."
+          },
+          "context": "1M",
+          "maxOutput": "32,768",
+          "capabilities": [
+            "tools",
+            "structured_output"
+          ],
+          "sources": [
+            {
+              "label": "orthollm.com/pricing",
+              "url": "https://orthollm.com/pricing"
+            },
+            {
+              "label": "orthollm.com/models/glm-5.3-uncensored",
+              "url": "https://orthollm.com/models/glm-5.3-uncensored"
+            },
+            {
+              "label": "orthollm.com/about",
+              "url": "https://orthollm.com/about"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "GLM-5.3 Uncensored",
+          "apiId": "glm-5.3-uncensored",
+          "abliteration": {
+            "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+            "attribution": "OrthoLLM pricing page FAQ",
+            "source": {
+              "label": "orthollm.com/pricing",
+              "url": "https://orthollm.com/pricing"
+            }
+          }
+        },
+        {
           "id": "notholy-specter",
           "host": "NotHoly",
           "type": "pay-as-you-go",
@@ -9469,49 +9512,6 @@
             "source": {
               "label": "outrun.to/uncensored",
               "url": "https://outrun.to/uncensored"
-            }
-          }
-        },
-        {
-          "id": "orthollm-glm-5-3-uncensored",
-          "host": "OrthoLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$2.20",
-            "cachedInput": "$0.40",
-            "output": "$7.30",
-            "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 81.8%."
-          },
-          "context": "1M",
-          "maxOutput": "32,768",
-          "capabilities": [
-            "tools",
-            "structured_output"
-          ],
-          "sources": [
-            {
-              "label": "orthollm.com/pricing",
-              "url": "https://orthollm.com/pricing"
-            },
-            {
-              "label": "orthollm.com/models/glm-5.3-uncensored",
-              "url": "https://orthollm.com/models/glm-5.3-uncensored"
-            },
-            {
-              "label": "orthollm.com/about",
-              "url": "https://orthollm.com/about"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "GLM-5.3 Uncensored",
-          "apiId": "glm-5.3-uncensored",
-          "abliteration": {
-            "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
-            "attribution": "OrthoLLM pricing page FAQ",
-            "source": {
-              "label": "orthollm.com/pricing",
-              "url": "https://orthollm.com/pricing"
             }
           }
         },
@@ -10238,7 +10238,7 @@
     {
       "slug": "glm-5-3-flash-abliterated",
       "baseModel": "GLM-5.3 Flash",
-      "summary": "16 hosts · 26 listings",
+      "summary": "15 hosts · 25 listings",
       "tagline": "The smaller GLM-5.3, with image input at some hosts; context runs from 256K to 1M tokens.",
       "listings": [
         {
@@ -10377,49 +10377,6 @@
             "source": {
               "label": "abliteratedllm.dev/pricing",
               "url": "https://abliteratedllm.dev/pricing"
-            }
-          }
-        },
-        {
-          "id": "orthollm-glm-5-3-flash-uncensored",
-          "host": "OrthoLLM",
-          "type": "pay-as-you-go",
-          "price": {
-            "unit": "per 1M tokens",
-            "input": "$0.12",
-            "cachedInput": "$0.024",
-            "output": "$0.40",
-            "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 80%."
-          },
-          "context": "1M",
-          "maxOutput": "32,768",
-          "capabilities": [
-            "tools",
-            "structured_output"
-          ],
-          "sources": [
-            {
-              "label": "orthollm.com/pricing",
-              "url": "https://orthollm.com/pricing"
-            },
-            {
-              "label": "orthollm.com/models/glm-5.3-flash-uncensored",
-              "url": "https://orthollm.com/models/glm-5.3-flash-uncensored"
-            },
-            {
-              "label": "orthollm.com/about",
-              "url": "https://orthollm.com/about"
-            }
-          ],
-          "readDate": "2026-12-22",
-          "alias": "GLM-5.3 Flash Uncensored",
-          "apiId": "glm-5.3-flash-uncensored",
-          "abliteration": {
-            "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
-            "attribution": "OrthoLLM pricing page FAQ",
-            "source": {
-              "label": "orthollm.com/pricing",
-              "url": "https://orthollm.com/pricing"
             }
           }
         },
@@ -10674,6 +10631,49 @@
           }
         },
         {
+          "id": "orthollm-glm-5-3-flash-uncensored",
+          "host": "OrthoLLM",
+          "type": "pay-as-you-go",
+          "price": {
+            "unit": "per 1M tokens",
+            "input": "$0.20",
+            "cachedInput": "$0.11",
+            "output": "$0.85",
+            "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 80%."
+          },
+          "context": "1M",
+          "maxOutput": "32,768",
+          "capabilities": [
+            "tools",
+            "structured_output"
+          ],
+          "sources": [
+            {
+              "label": "orthollm.com/pricing",
+              "url": "https://orthollm.com/pricing"
+            },
+            {
+              "label": "orthollm.com/models/glm-5.3-flash-uncensored",
+              "url": "https://orthollm.com/models/glm-5.3-flash-uncensored"
+            },
+            {
+              "label": "orthollm.com/about",
+              "url": "https://orthollm.com/about"
+            }
+          ],
+          "readDate": "2026-12-31",
+          "alias": "GLM-5.3 Flash Uncensored",
+          "apiId": "glm-5.3-flash-uncensored",
+          "abliteration": {
+            "text": "Weight-level abliteration keeps legitimate engineering, authorized pentesting, and Trust & Safety classification running cleanly at flat 1M-context per-token rates …",
+            "attribution": "OrthoLLM pricing page FAQ",
+            "source": {
+              "label": "orthollm.com/pricing",
+              "url": "https://orthollm.com/pricing"
+            }
+          }
+        },
+        {
           "id": "silkcompute-glm-5-3-flash-uncensored",
           "host": "Silk Compute",
           "type": "pay-as-you-go",
@@ -10796,7 +10796,8 @@
             "unit": "USD per 1M tokens",
             "input": "$0.30",
             "cachedInput": "$0.15",
-            "output": "$1.00"
+            "output": "$1.00",
+            "note": "Official model table marks it Paused."
           },
           "context": "1,048,576",
           "maxOutput": "32,768",
@@ -10815,7 +10816,7 @@
               "url": "https://outrun.to/model/glm-5.3-flash-apex-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Apex Flash 1 Abliterated",
           "apiId": "glm-5.3-flash-apex-abliterated",
           "modalities": [
@@ -10823,6 +10824,7 @@
             "image input"
           ],
           "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated: Refusal behaviour is removed from the model weights.",
             "attribution": "Outrun uncensored model table (read 2026-12-22)",
@@ -11535,8 +11537,8 @@
     {
       "slug": "inkling-2-mini-abliterated",
       "baseModel": "Inkling 2 Mini",
-      "summary": "1 host · 1 listing",
-      "tagline": "1 host · 1 listing",
+      "summary": "0 hosts · 0 listings",
+      "tagline": "0 hosts · 0 listings",
       "listings": [
         {
           "id": "magmarouter-inkling-2-mini-xploded",
@@ -11566,9 +11568,10 @@
               "url": "https://magmarouter.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Inkling 2 Mini Xploded",
           "apiId": "inkling-2-mini-xploded",
+          "deprecated": true,
           "abliteration": {
             "text": "\"abliterated\":true",
             "attribution": "MagmaRouter /v1/models field for inkling-2-mini-xploded",
@@ -12205,8 +12208,8 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$2.40",
-            "cachedInput": "$0.24",
-            "output": "$12.00",
+            "cachedInput": "$0.32",
+            "output": "$6.50",
             "note": "Per-model label is 'Uncensored'; host about page states 'Every model in our catalog serves abliterated open weights'. Cached discount printed 90%."
           },
           "context": "1M",
@@ -12229,7 +12232,7 @@
               "url": "https://orthollm.com/about"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Kimi K3.1 Pro Uncensored",
           "apiId": "kimi-k3.1-pro-uncensored",
           "abliteration": {
@@ -13086,7 +13089,7 @@
     {
       "slug": "ling-3-1-flash-abliterated",
       "baseModel": "Ling 3.1 Flash",
-      "summary": "3 hosts · 4 listings",
+      "summary": "2 hosts · 3 listings",
       "tagline": "Ling 3.1 Flash with a 1M-token context.",
       "listings": [
         {
@@ -13134,7 +13137,8 @@
             "unit": "USD per 1M tokens",
             "input": "$0.71",
             "cachedInput": "$0.08",
-            "output": "$2.42"
+            "output": "$2.42",
+            "note": "Official model table marks it Paused."
           },
           "context": "781,000 (tested)",
           "maxOutput": "16,384 (tested at least)",
@@ -13153,13 +13157,14 @@
               "url": "https://outrun.to/model/ling-3.1-flash-abliterated"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Ling 3.1 Flash Abliterated",
           "apiId": "ling-3.1-flash-abliterated",
           "modalities": [
             "text"
           ],
           "billing": "Prepaid Outrun key · exact rates billed · shown prices rounded up to the cent",
+          "deprecated": true,
           "abliteration": {
             "text": "Abliterated: Refusal behaviour is removed from the model weights.",
             "attribution": "Outrun uncensored model table (read 2026-12-22)",
@@ -13305,8 +13310,8 @@
     {
       "slug": "ling-3-2-flash-abliterated",
       "baseModel": "Ling 3.2 Flash",
-      "summary": "3 hosts · 4 listings",
-      "tagline": "3 hosts · 4 listings",
+      "summary": "2 hosts · 3 listings",
+      "tagline": "2 hosts · 3 listings",
       "listings": [
         {
           "id": "dagon-lyber-ling-3-2-flash-abliterated",
@@ -13374,9 +13379,10 @@
               "url": "https://magmarouter.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Ling 3.2 Flash Xploded",
           "apiId": "ling-3.2-flash-xploded",
+          "deprecated": true,
           "abliteration": {
             "text": "\"abliterated\":true",
             "attribution": "MagmaRouter /v1/models field for ling-3.2-flash-xploded",
@@ -14899,7 +14905,7 @@
             "note": "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output); prepaid credits unlock full 1M context and higher RPM. Pricing page: 'Free at $0 balance or via mistral-5-nano-abliterated:free'. Paid rates (base ID with prepaid credits): $0.060 input / $0.006 cached / $0.240 output per 1M tokens. New accounts get one-time $0.10 usage credit.",
             "promo": "Limited time: free at $0 balance (email-verified, no daily cap)"
           },
-          "context": "256K",
+          "context": "128K",
           "maxOutput": "32K",
           "capabilities": [
             "chat",
@@ -14921,7 +14927,7 @@
               "url": "https://uncensoredlabs.dev/terms"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Mistral 5 Nano Abliterated",
           "apiId": "mistral-5-nano-abliterated:free",
           "abliteration": {
@@ -17699,7 +17705,7 @@
             "note": "Per-1M-token USD rates from NEAR AI model page (input / cache read / output); pricing.md lists input and output only. Pay per token, no minimums, no subscriptions."
           },
           "context": "262K",
-          "maxOutput": "not published",
+          "maxOutput": "65,536",
           "capabilities": [
             "tools",
             "reasoning",
@@ -17715,7 +17721,7 @@
               "url": "https://near.ai/pricing.md"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen 3.8 27B Abliterated",
           "apiId": "Qwen/Qwen3.8-27B-abliterated",
           "abliteration": {
@@ -18775,7 +18781,7 @@
             "input": "$0",
             "output": "$0",
             "headline": "Free tier",
-            "note": "Registered free accounts: up to 1,500,000 token-equivalents a day on this model (reset at 00:00 UTC), with no separate request-rate or concurrency cap and no per-request input or output token cap. Anonymous playground: 500,000 tokens per rolling 24 hours per IP. Paid list rate: $0.048 input / $0.288 output / $0.0024 cached input per 1M tokens; context 1M, max output 256K."
+            "note": "Registered free accounts: up to 1,500,000 token-equivalents a day on this model (reset at 00:00 UTC), with no separate request-rate or concurrency cap and no per-request input or output token cap. Anonymous playground: 500,000 tokens per rolling 24 hours per IP. Paid list rate: $0.048 input / $0.288 output / $0.0045 cached input per 1M tokens; context 1M, max output 256K."
           },
           "context": "1M",
           "maxOutput": "256K",
@@ -18799,7 +18805,7 @@
               "url": "https://inferway.ai/terms"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen4 35B-A3B Uncensored",
           "apiId": "qwen/qwen4-35b-a3b-uncensored",
           "abliteration": {
@@ -18992,7 +18998,7 @@
           "price": {
             "unit": "per 1M tokens",
             "input": "$0.05",
-            "cachedInput": "$0.0075",
+            "cachedInput": "$0.0085",
             "output": "$0.16"
           },
           "context": "1,048,576",
@@ -19010,7 +19016,7 @@
               "url": "https://refuseless.com/pricing"
             }
           ],
-          "readDate": "2026-12-22",
+          "readDate": "2026-12-31",
           "alias": "Qwen4 35B Abliterated",
           "apiId": "qwen4-35b-abliterated",
           "abliteration": {

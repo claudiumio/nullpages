@@ -23,7 +23,7 @@
         "note": "Docs table: 'Abliterated Large Flash v2 (DeepSeek V4.1-Flash-1214)'. Text and image input."
       },
       "context": "1,048,576",
-      "maxOutput": "262,144",
+      "maxOutput": "393,216",
       "capabilities": [
         "tools",
         "reasoning",
@@ -50,7 +50,7 @@
           "url": "https://abliteration.ai/terms"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Abliteration",
@@ -150,7 +150,7 @@
         "note": "Developer $20/month: $20 in API credits each month, 2.5% off API usage, all generally available models, Policy Gateway access, OpenAI- and Anthropic-compatible APIs, community support. Growth $50/month: $50 in API credits each month, 5% off API usage, everything in Developer, higher usage limits, larger image limits. Pro $200/month: included usage that refills every 7 days, higher production capacity, priority support. Max $500/month: 2.5x the included usage of Pro, 2.5x the weekly refill of Pro, priority support. Enterprise custom. When a Pro/Max limit is reached, eligible requests use prepaid balance at standard API rates."
       },
       "context": "1,048,576",
-      "maxOutput": "262,144",
+      "maxOutput": "393,216",
       "capabilities": [
         "tools",
         "reasoning",
@@ -177,7 +177,7 @@
           "url": "https://abliteration.ai/terms"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Abliteration",

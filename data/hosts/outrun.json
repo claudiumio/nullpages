@@ -153,7 +153,8 @@
         "input": "$0.30",
         "cachedInput": "$0.15",
         "output": "$1.00",
-        "unit": "USD per 1M tokens"
+        "unit": "USD per 1M tokens",
+        "note": "Official model table marks it Paused."
       },
       "context": "1,048,576",
       "maxOutput": "32,768",
@@ -186,7 +187,8 @@
           "url": "https://outrun.to/model/glm-5.3-flash-apex-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     },
     {
       "host": "Outrun",
@@ -375,7 +377,8 @@
         "input": "$0.71",
         "cachedInput": "$0.08",
         "output": "$2.42",
-        "unit": "USD per 1M tokens"
+        "unit": "USD per 1M tokens",
+        "note": "Official model table marks it Paused."
       },
       "context": "781,000 (tested)",
       "maxOutput": "16,384 (tested at least)",
@@ -407,7 +410,8 @@
           "url": "https://outrun.to/model/ling-3.1-flash-abliterated"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     }
   ]
 }

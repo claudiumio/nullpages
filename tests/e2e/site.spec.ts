@@ -3,6 +3,7 @@ import { expect, type Page, test } from "@playwright/test";
 import type { Catalog } from "../../src/data/types";
 
 const { legacySlugs, releases }: Catalog = JSON.parse(readFileSync("src/data/catalog.json", "utf8"));
+const activeReleases = releases.filter((release) => release.listings.some((listing) => !listing.deprecated));
 
 const rows = (page: Page) => page.locator(".model-card");
 const count = (page: Page) => page.locator(".lhead-count b");
@@ -187,7 +188,7 @@ test.describe("directory", () => {
     expect(filtered).toBeLessThan(releases.length);
     await expect(rows(page)).toHaveCount(filtered);
     await page.locator(".chip-clear").click();
-    await expect(rows(page)).toHaveCount(releases.length);
+    await expect(rows(page)).toHaveCount(activeReleases.length);
   });
 
   test("says so when a search made only of symbols matches nothing", async ({ page }) => {

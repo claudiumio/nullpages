@@ -157,9 +157,11 @@ describe("catalog helpers", () => {
     const all = releases.flatMap((release) => release.listings);
     const deprecated = all.filter((listing) => listing.deprecated);
     expect(all).toHaveLength(384);
-    expect(activeListings(all)).toHaveLength(368);
+    expect(activeListings(all)).toHaveLength(364);
     expect(deprecated.map((listing) => listing.id).sort()).toEqual([
       "abliteration-abliterated-model-large",
+      "magmarouter-inkling-2-mini-xploded",
+      "magmarouter-ling-3-2-flash-xploded",
       "nanogpt-dealignai-qwen4-35b-a3b-abliterated",
       "nanogpt-deepseek-deepseek-v4-1-flash-abliterated",
       "nanogpt-deepseek-deepseek-v4-1-flash-abliterated-pro-subscription",
@@ -167,6 +169,8 @@ describe("catalog helpers", () => {
       "notholy-wisp",
       "openuncensored-ergo-uncensored",
       "openuncensored-kimi-k3-1-pro-uncensored",
+      "outrun-glm-5-3-flash-apex-abliterated",
+      "outrun-ling-3-1-flash-abliterated",
       "uncensoredllm-deepseek-r1-distill-llama-70b-abliterated",
       "uncensoredllm-deepseek-r1-distill-llama-70b-abliterated-plus-subscription",
       "uncensoredllm-llama-3-3-70b-abliterated",

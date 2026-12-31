@@ -109,7 +109,9 @@ describe("search input the normalizer cannot read", () => {
   });
 
   it("still treats a blank query as no filter", () => {
-    expect(filterDirectory(releases, { query: "  " })).toHaveLength(releases.length);
+    expect(filterDirectory(releases, { query: "  " })).toHaveLength(
+      releases.filter((item) => activeListings(item).length > 0).length,
+    );
   });
 });
 

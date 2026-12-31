@@ -19,11 +19,11 @@
         "output": "$0",
         "headline": "Free 1M tokens/day",
         "unit": "per token",
-        "note": "Free daily quota: 1,000,000 free tokens/day (in + out) on eligible accounts, applies first on standard pool models before prepaid USDC list rates. Docs: GitHub accounts, instant email keys, active wallets, and wallets with any $1+ deposit get 1,000,000 free tokens/day (empty new wallets start in prepaid mode). Model page: '1M/day Mac Pool Free daily tokens with GitHub or wallet sign-in (subject to live slots), then USDC Base x402'. Paid list rates: $0.12 input / $0.48 output / $0.024 cached input per 1M tokens.",
+        "note": "Free daily quota: 1,000,000 free tokens/day (in + out) on eligible accounts, applies first on standard pool models before prepaid USDC list rates. Docs: GitHub accounts, instant email keys, active wallets, and wallets with any $1+ deposit get 1,000,000 free tokens/day (empty new wallets start in prepaid mode). Model page: '1M/day Mac Pool Free daily tokens with GitHub or wallet sign-in (subject to live slots), then USDC Base x402'. Paid list rates: $0.12 input / $0.48 output / $0.024 cached input per 1M tokens. Context and max output are not printed on the model page.",
         "promo": "1M free tokens/day on eligible accounts"
       },
-      "context": "131K",
-      "maxOutput": "32.8K",
+      "context": "not published",
+      "maxOutput": "not published",
       "capabilities": [
         "tools",
         "reasoning"
@@ -52,7 +52,7 @@
           "url": "https://malibu.tech/terms"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Malibu",
