@@ -17,9 +17,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.35",
-        "cachedInput": "$0.023",
-        "output": "$1.40",
+        "input": "$0.39",
+        "cachedInput": "$0.026",
+        "output": "$1.56",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -49,7 +49,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -102,9 +102,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.35",
-        "cachedInput": "$0.064",
-        "output": "$1.46",
+        "input": "$0.19",
+        "cachedInput": "$0.013",
+        "output": "$0.78",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -134,7 +134,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -144,9 +144,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$1.29",
-        "cachedInput": "$0.39",
-        "output": "$3.90",
+        "input": "$1.95",
+        "cachedInput": "$1.17",
+        "output": "$5.85",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -176,7 +176,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -186,9 +186,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.059",
-        "cachedInput": "$0.0088",
-        "output": "$0.19",
+        "input": "$0.078",
+        "cachedInput": "$0.0039",
+        "output": "$0.47",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -218,7 +218,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -228,14 +228,14 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.29",
-        "cachedInput": "$0.029",
-        "output": "$1.75",
+        "input": "$0.078",
+        "cachedInput": "$0.0039",
+        "output": "$0.47",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
       },
-      "context": "1,000,000",
+      "context": "262,144",
       "maxOutput": "not published",
       "capabilities": [
         "tools"
@@ -260,7 +260,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -270,9 +270,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.23",
-        "cachedInput": "$0.023",
-        "output": "$1.40",
+        "input": "$0.26",
+        "cachedInput": "$0.026",
+        "output": "$1.56",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -302,7 +302,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -312,9 +312,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$1.91",
-        "cachedInput": "$0.19",
-        "output": "$3.82",
+        "input": "$1.82",
+        "cachedInput": "$0.18",
+        "output": "$3.64",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -344,7 +344,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -354,9 +354,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.37",
-        "cachedInput": "$0.025",
-        "output": "$1.23",
+        "input": "$0.41",
+        "cachedInput": "$0.027",
+        "output": "$1.37",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -386,7 +386,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -396,14 +396,14 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.44",
-        "cachedInput": "$0.0088",
-        "output": "$1.75",
+        "input": "$0.19",
+        "cachedInput": "$0.013",
+        "output": "$0.78",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
       },
-      "context": "1,000,000",
+      "context": "1,048,576",
       "maxOutput": "not published",
       "capabilities": [
         "tools"
@@ -428,7 +428,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -481,9 +481,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$4.68",
-        "cachedInput": "$0.47",
-        "output": "$17.55",
+        "input": "$5.20",
+        "cachedInput": "$0.52",
+        "output": "$19.50",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -513,7 +513,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -523,9 +523,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.14",
-        "cachedInput": "$0.070",
-        "output": "$0.44",
+        "input": "$0.40",
+        "cachedInput": "$0.20",
+        "output": "$0.40",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -555,7 +555,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     },
     {
       "host": "Obscurify.ai",
@@ -565,9 +565,9 @@
       "type": "subscription",
       "plan": "Pro, Dev, or Max",
       "price": {
-        "input": "$0.58",
-        "cachedInput": "$0.32",
-        "output": "$1.75",
+        "input": "$0.65",
+        "cachedInput": "$0.36",
+        "output": "$1.95",
         "headline": "Pro $39/month",
         "unit": "per 1M tokens",
         "note": "Requires Pro ($39/month, $50 usage included), Dev or Max plan; Basic $29/month excludes uncensored. Per-1M-token prices from model page (input, output, cached input); cache write also printed on model pages. Charged from included monthly usage first, then balance."
@@ -597,7 +597,7 @@
           "url": "https://obscurify.ai/pricing"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31"
     }
   ],
   "candidatesNotIncluded": [

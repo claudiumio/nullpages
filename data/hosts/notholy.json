@@ -24,9 +24,9 @@
       "baseModel": "GLM 5.3",
       "type": "pay-as-you-go",
       "price": {
-        "input": "$1.49",
+        "input": "$1.4155",
         "cachedInput": "$0.225",
-        "output": "$2.95",
+        "output": "$2.8025",
         "unit": "per 1M tokens"
       },
       "context": "1,048,576",
@@ -55,7 +55,7 @@
           "url": "https://api.notholy.com/v1/models"
         }
       ],
-      "readDate": "2026-12-22",
+      "readDate": "2026-12-31",
       "billing": "Prepaid credits · no subscription · credits do not expire · one balance for chat and API",
       "modalities": [
         "text"

@@ -322,7 +322,7 @@ describe("model route", () => {
 
     const wisp = await renderModel("deepseek-v4-1-flash-abliterated");
     expect(wisp.html).not.toContain("notholy-wisp");
-    expect(wisp.html).toContain("1 deprecated listing hidden");
+    expect(wisp.html).toContain("3 deprecated listings hidden");
     const wispShown = await renderModel(
       "deepseek-v4-1-flash-abliterated",
       "/models/deepseek-v4-1-flash-abliterated?deprecated=1",

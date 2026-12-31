@@ -322,7 +322,8 @@
           "url": "https://openuncensored.com/models"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     },
     {
       "host": "OpenUncensored",
@@ -427,7 +428,8 @@
           "url": "https://openuncensored.com/models"
         }
       ],
-      "readDate": "2026-12-22"
+      "readDate": "2026-12-31",
+      "deprecated": true
     }
   ],
   "candidatesNotIncluded": [
